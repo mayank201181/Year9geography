@@ -2,8 +2,8 @@ import type { Paper } from "../../types.ts";
 
 export const mcqPapers: Paper[] = [
   // =========================================================================
-  // PAPER 1: Foundations of Climate Science & Evidence (15 MCQs)
-  // answerIndex spread target: 0:4, 1:4, 2:4, 3:3
+  // PAPER 1: Foundations of Climate Science & Evidence (20 MCQs)
+  // answerIndex spread target: 0:5, 1:5, 2:5, 3:5
   // =========================================================================
   {
     id: "climate-change-science-impacts-m1",
@@ -309,12 +309,112 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Climate injustice describes the unfair mismatch where LICs and small island states with minimal historical emissions suffer severe climate hazards while lacking financial capacity to adapt. Saying every country faces identical risk ignores sharp geographic and economic inequalities.",
       },
+      {
+        id: "climate-change-science-impacts-m1-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "greenhouse-effect-causes",
+        question: "Venus is nearly twice as far from the Sun as Mercury, yet Venus averages 465 °C — hotter than Mercury's sunlit side (430 °C). What explains Venus's extreme heat?",
+        options: [
+          "Venus rotates far more slowly than Earth so solar tides heat its rocky mantle directly.",
+          "Venus has a massive stratospheric ozone hole letting ultraviolet rays warm its surface.",
+          "Venus receives twice as much incoming short-wave sunlight per square metre as Mercury.",
+          "Venus has a dense 96% CO₂ atmosphere that traps outgoing long-wave infrared heat.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compare the composition of Venus's atmosphere with Mercury's near-vacuum.",
+          "Think about how a super-thick layer of greenhouse gas interacts with outgoing heat.",
+        ],
+        explanation:
+          "Venus is wrapped in a crushing 96% CO₂ atmosphere that absorbs and re-emits outgoing long-wave infrared radiation, creating a runaway greenhouse effect of 465 °C. Being nearly twice as far from the Sun means Venus receives less incoming solar light than Mercury, not twice as much, and ozone holes involve UV radiation rather than greenhouse warming.",
+      },
+      {
+        id: "climate-change-science-impacts-m1-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "greenhouse-effect-causes",
+        question: "Which pair of gases occurs naturally in Earth's atmosphere and directly powers the natural greenhouse effect that keeps Earth at +15 °C?",
+        options: [
+          "Nitrogen (N₂) and oxygen (O₂)",
+          "Water vapour (H₂O) and carbon dioxide (CO₂)",
+          "Chlorofluorocarbons (CFCs) and argon (Ar)",
+          "Sulphur dioxide (SO₂) and helium (He)",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Be careful: the two most abundant gases in dry air (99% combined) are transparent to infrared heat.",
+          "Look for naturally occurring three-atom greenhouse gas molecules.",
+        ],
+        explanation:
+          "Water vapour (H₂O) and carbon dioxide (CO₂) — alongside CH₄ and N₂O — occur naturally and absorb outgoing long-wave infrared radiation to keep Earth habitable (+15 °C). Choosing nitrogen and oxygen is a classic trap: although they make up 99% of dry air, their symmetric two-atom molecules do not trap infrared heat.",
+      },
+      {
+        id: "climate-change-science-impacts-m1-q18",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "evidence-climate-change",
+        question: "According to tide gauges and satellite altimeters, by approximately how much has global mean sea level risen since 1900?",
+        options: [
+          "Roughly 1–2 centimetres",
+          "Roughly 1.5–2.0 metres",
+          "Roughly 5–6 metres",
+          "Roughly 20–24 centimetres",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Think of a height roughly the length of a standard school pencil or ruler (less than a foot).",
+          "It is measured in tens of centimetres, though the rate has now accelerated past 3.6–4.5 mm/year.",
+        ],
+        explanation:
+          "Tide gauges and satellite altimeters show global mean sea level has risen roughly 20–24 cm since 1900, and the rate has more than doubled to over 3.6–4.5 mm/year recently. Choosing 1.5–2.0 metres confuses observed 20th-century rise with potential future multi-century projections.",
+      },
+      {
+        id: "climate-change-science-impacts-m1-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evidence-climate-change",
+        question: "Besides testing CO₂ inside trapped air bubbles, how do Antarctic ice cores let scientists reconstruct ancient global temperatures?",
+        options: [
+          "By measuring oxygen and hydrogen isotope ratios preserved inside the frozen ice layers.",
+          "By reading glass mercury thermometers buried by explorers deep inside polar ice sheets.",
+          "By counting dark annual bark rings inside trees frozen along the Antarctic shoreline.",
+          "By weighing volcanic lava pebbles erupted directly underneath Antarctic glacier shelves.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Air bubbles give past gas concentrations; the frozen water molecules themselves preserve temperature clues.",
+          "Think of chemical variations (isotopes) of the atoms making up H₂O in snow and ice.",
+        ],
+        explanation:
+          "Scientists analyse oxygen and hydrogen isotope ratios in the frozen ice itself to reconstruct past temperatures over 800,000 years, matching them against CO₂ inside trapped air bubbles. Thermometer records only began around 1850, and Antarctica has no modern temperate forests for tree rings.",
+      },
+      {
+        id: "climate-change-science-impacts-m1-q20",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evidence-climate-change",
+        question: "According to continuous satellite observations since 1979, at roughly what rate has Arctic late-summer sea-ice extent been shrinking?",
+        options: [
+          "Roughly 1–2% per century",
+          "Roughly 50–60% every single year",
+          "Roughly 12–13% per decade",
+          "Roughly 0.5% per decade",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Satellite sea-ice records span roughly four decades since 1979.",
+          "Each ten-year period has lost just over one-tenth of late-summer Arctic sea-ice extent.",
+        ],
+        explanation:
+          "Satellite records since 1979 show Arctic late-summer sea-ice extent declining by roughly 12–13% per decade — rapid cryosphere loss amplified by the ice–albedo feedback. Claiming 50–60% every year exaggerates the pace and would have wiped out all sea ice within a few years.",
+      },
     ],
   },
 
   // =========================================================================
-  // PAPER 2: Physical Feedbacks, Data & Global Case Studies (15 MCQs)
-  // answerIndex spread target: 0:4, 1:4, 2:3, 3:4
+  // PAPER 2: Physical Feedbacks, Data & Global Case Studies (20 MCQs)
+  // answerIndex spread target: 0:5, 1:5, 2:5, 3:5
   // =========================================================================
   {
     id: "climate-change-science-impacts-m2",
@@ -620,12 +720,112 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Vulnerability depends on adaptive capacity as well as physical exposure. As a wealthy HIC city-state, Singapore can fund multi-billion-dollar sea walls, barrages and coastal reclamation, whereas rural Bangladesh has far less capital per person and vast low-lying agricultural deltas.",
       },
+      {
+        id: "climate-change-science-impacts-m2-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Approximately what proportion of the excess thermal energy trapped by human greenhouse gases has been absorbed by Earth's oceans?",
+        options: [
+          "Less than 10% of the excess trapped heat",
+          "Roughly 25–30% of the excess trapped heat",
+          "Over 90% of the excess trapped heat",
+          "Roughly 50% of the excess trapped heat",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think about why thermal expansion contributes 40–50% of sea-level rise and why Argo ocean floats are vital.",
+          "Be careful not to confuse the share of CO₂ oceans absorb (~25–30%) with the share of excess HEAT oceans absorb!",
+        ],
+        explanation:
+          "Earth's oceans absorb over 90% of the excess heat trapped by greenhouse gases, driving thermal expansion and marine heatwaves. Selecting 25–30% falls into the common trap of confusing ocean CO₂ absorption (25–30%) with ocean heat absorption (>90%).",
+      },
+      {
+        id: "climate-change-science-impacts-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Roughly how much ancient organic carbon is currently locked inside Arctic permafrost across Siberia, Alaska and northern Canada?",
+        options: [
+          "About 1,400–1,600 billion tonnes of organic carbon",
+          "About 14–16 billion tonnes of organic carbon",
+          "About 140–160 million tonnes of organic carbon",
+          "Less than 1 billion tonnes of organic carbon",
+        ],
+        answerIndex: 0,
+        hints: [
+          "It is an enormous reserve — far larger than a single year of human fossil-fuel emissions (~37 billion tonnes CO₂).",
+          "Recall the figure in the thousands of billions of tonnes from Section 3.",
+        ],
+        explanation:
+          "Arctic permafrost locks away an estimated 1,400–1,600 billion tonnes of ancient organic carbon, which is why widespread thawing risks a dangerous permafrost–methane positive feedback loop. Smaller figures in the millions or tens of billions dramatically understate the polar carbon store.",
+      },
+      {
+        id: "climate-change-science-impacts-m2-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Which sea-surface temperature threshold is typically required to supply the intense evaporation and latent heat that fuel tropical cyclones?",
+        options: [
+          "Above 10.0 °C",
+          "Above 15.0 °C",
+          "Above 40.0 °C",
+          "Above 26.5 °C",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Tropical cyclones only form over warm tropical oceans, not cool temperate seas.",
+          "Remember the classic geography storm threshold just above twenty-six degrees Celsius.",
+        ],
+        explanation:
+          "Tropical cyclones (hurricanes and typhoons) draw energy from warm ocean water above 26.5 °C, so warmer seas fuel stronger winds and heavier rainfall. Choosing 15.0 °C reflects Earth's global average surface temperature rather than warm tropical sea thresholds.",
+      },
+      {
+        id: "climate-change-science-impacts-m2-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "With 80% of its coral islands below 1 metre elevation, what costly coastal engineering project did the Maldives build at Hulhumalé?",
+        options: [
+          "A deep undersea railway tunnel linking every coral atoll directly to highland Sri Lanka.",
+          "A chain of concrete hydroelectric dams built across steep volcanic mountain valleys.",
+          "An artificial island raised roughly 2 metres above sea level using pumped seabed sand.",
+          "A barrier of floating sea-ice blocks towed north from the Antarctic Peninsula.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Coral atolls have no high ground inland, so engineers had to create higher land artificially.",
+          "Sand was dredged from the seabed to lift this new urban island above current sea level.",
+        ],
+        explanation:
+          "The Maldives pumped seabed sand to construct Hulhumalé, an artificial island raised roughly 2 metres above sea level to house tens of thousands of people — showing how costly adaptation is for SIDS. The Maldives consists of flat coral atolls with no volcanic mountain valleys.",
+      },
+      {
+        id: "climate-change-science-impacts-m2-q20",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "As regional temperatures climb, which disease vector is spreading malaria uphill into previously cool East African highland communities?",
+        options: [
+          "Aedes mosquitoes expanding from temperate Arctic tundra rivers",
+          "Anopheles mosquitoes expanding uphill into warmer highland zones",
+          "Zooxanthellae algae drifting inland during severe coastal droughts",
+          "Alpine pikas migrating downward from retreating glacial valleys",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Distinguish carefully between the mosquito genus that spreads dengue in Southeast Asia and the genus that spreads malaria in Africa.",
+          "One starts with 'Ae-' (dengue) and the other starts with 'An-' (malaria).",
+        ],
+        explanation:
+          "Warmer highland temperatures allow Anopheles mosquitoes to survive and breed at higher altitudes, spreading malaria into previously cool East African communities. Selecting Aedes confuses malaria with dengue fever, which is spread by Aedes mosquitoes in Singapore and Southeast Asia.",
+      },
     ],
   },
 
   // =========================================================================
-  // PAPER 3: Mastery, Multi-Step Data & Synoptic Climate Reasoning (15 MCQs)
-  // answerIndex spread target: 0:3, 1:4, 2:4, 3:4
+  // PAPER 3: Mastery, Multi-Step Data & Synoptic Climate Reasoning (20 MCQs)
+  // answerIndex spread target: 0:5, 1:5, 2:5, 3:5
   // =========================================================================
   {
     id: "climate-change-science-impacts-m3",
@@ -930,6 +1130,1339 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "Synthetic nitrogen fertilisers emit nitrous oxide (N₂O), a potent greenhouse gas (~273× CO₂) that absorbs and re-emits outgoing long-wave infrared heat. Coal power stations emit CO₂ (not ozone) and greenhouse gases trap outgoing infrared rather than blocking incoming short-wave light.",
+      },
+      {
+        id: "climate-change-science-impacts-m3-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "greenhouse-effect-causes",
+        question: "Why does the Keeling Curve measured at Mauna Loa, Hawaii display a regular yearly 'sawtooth' zigzag superimposed on its steep upward climb since 1958?",
+        options: [
+          "Northern Hemisphere forests absorb CO₂ during summer growth and release it in winter decay.",
+          "Mauna Loa erupts every August, injecting identical annual spikes of volcanic CO₂ into air.",
+          "Earth's orbital eccentricity shifts sharply between January and July every calendar year.",
+          "Coal power stations worldwide shut down completely for six months during every summer.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Most of Earth's landmass and seasonal forests sit in the Northern Hemisphere.",
+          "Think about photosynthesis in spring/summer versus leaf fall and decay in autumn/winter.",
+        ],
+        explanation:
+          "Because the Northern Hemisphere holds most of Earth's forests, vigorous spring–summer photosynthesis draws atmospheric CO₂ down slightly each year, while autumn–winter decomposition releases it back — creating the sawtooth cycle atop the relentless human fossil-fuel climb. Mauna Loa sits high above local vents, and orbital eccentricity shifts over ~100,000 years, not annually.",
+      },
+      {
+        id: "climate-change-science-impacts-m3-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "evidence-climate-change",
+        question: "A geography student argues that Kyoto's 1,200-year cherry blossom record shifting from mid-April to late March proves global warming on its own. What is the strongest scientific limitation of relying on Kyoto alone?",
+        options: [
+          "Cherry blossom trees cannot respond physiologically to spring air temperature changes.",
+          "Kyoto's historical court diaries only began after weather satellites launched in 1979.",
+          "One city reflects local climate and urban heat islands, so global cross-checks are needed.",
+          "Phenological flowering dates only measure stratospheric ozone rather than air temperature.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think about spatial scale: what can warm a single growing city independently of global climate?",
+          "Strong climate evidence always combines local proxies with global instrumental and satellite records.",
+        ],
+        explanation:
+          "Although Kyoto's 1,200-year bloom diary (since 812 CE) is powerful local phenological evidence, one city can be influenced by local urban heat island growth and regional weather shifts — which is why geographers combine it with global thermometers, satellites, glaciers and ice cores. Assuming Kyoto diaries started in 1979 confuses historical records with satellite data.",
+      },
+      {
+        id: "climate-change-science-impacts-m3-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "physical-impacts",
+        question: "Suppose global temperature rises by +1.5 °C. Using the ~7% per °C Clausius–Clapeyron rule, roughly how much more water vapour can air hold, and what dual weather impact results?",
+        options: [
+          "About 10.5% more vapour, fuelling heavier storm downpours while drying dry-region soils faster.",
+          "About 10.5% less vapour, stopping tropical cyclones and permanently ending coastal storm surges.",
+          "About 21.0% more vapour, ensuring uniform gentle rainfall that eliminates droughts everywhere.",
+          "About 3.5% more vapour, cooling Earth's lower atmosphere by reflecting incoming solar rays.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Multiply 7% per °C by 1.5 °C to find the moisture-holding increase.",
+          "Recall how warmer air acts like a bigger sponge: heavier wet extremes AND faster soil drying in arid regions.",
+        ],
+        explanation:
+          "7% × 1.5 = 10.5% more water vapour capacity. Warmer air pulls moisture out of soils faster in dry regions (worsening droughts and wildfires) while loading storm systems with extra moisture for heavier extreme downpours. Multiplying 7% × 3 mistakenly gives 21%, and more moisture does not eliminate droughts evenly.",
+      },
+      {
+        id: "climate-change-science-impacts-m3-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "impacts-on-people",
+        question: "Singapore accounts for only ~0.1% of total global greenhouse gas emissions, yet its per-capita emissions exceed the global average. Why do geographers inspect BOTH figures when debating climate justice?",
+        options: [
+          "Total emissions prove Singapore has zero physical exposure to sea-level rise or heatwaves.",
+          "Per-capita data show low-income Sahel nations emit more CO₂ per resident than Singapore.",
+          "High per-capita emissions mean Singapore emits more total CO₂ than giant industrial states.",
+          "Small populations can mask carbon-intensive lifestyles if only national totals are checked.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compare a small wealthy city-state (~6 million people) with a vast populous nation.",
+          "Look at what national total hides versus what emissions per resident reveals about consumption.",
+        ],
+        explanation:
+          "A country with a small population naturally produces a small share of global total emissions (~0.1%), yet high per-capita emissions reveal energy-intensive lifestyles and shared moral responsibility to cut emissions. Confusing per-capita intensity with larger total national output is a frequent data-interpretation error.",
+      },
+      {
+        id: "climate-change-science-impacts-m3-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "impacts-on-people",
+        question: "Using the relationship vulnerability = exposure × sensitivity ÷ adaptive capacity, why is coastal flood vulnerability much higher in rural Bangladesh than in Singapore despite both having low-lying coasts?",
+        options: [
+          "Singapore has zero coastal exposure because none of its land lies below 5 metres elevation.",
+          "Rural Bangladesh pairs high farming sensitivity with far lower financial adaptive capacity.",
+          "Rural Bangladesh possesses far higher engineering capital per resident than Singapore.",
+          "Sensitivity is minimal in Bangladesh because its delta is sparsely populated and arid.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Substitute each factor from the formula: both places have coastal exposure, so compare sensitivity and adaptive capacity.",
+          "Think of rural delta rice farming vs a S$100 billion+ coastal defence budget.",
+        ],
+        explanation:
+          "Both Singapore (~30% <5 m) and Bangladesh have high coastal exposure, but rural Bangladesh faces higher sensitivity (dense population >170M reliant on salt-sensitive delta rice farming) and much lower adaptive capacity than wealthy Singapore (S$100B+ defence plans). Claiming Singapore has zero exposure ignores its low-lying East Coast, Marina Bay and Changi districts.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER 4: Atmospheric Physics, Causes & Palaeoclimate Evidence (20 MCQs)
+  // answerIndex spread target: 0:5, 1:5, 2:5, 3:5
+  // =========================================================================
+  {
+    id: "climate-change-science-impacts-m4",
+    title: "MCQ Paper 4: Atmospheric Physics, Causes & Palaeoclimate",
+    questions: [
+      {
+        id: "climate-change-science-impacts-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "greenhouse-effect-causes",
+        question: "Someone points to an unusually chilly winter week in London and claims global warming is not happening. Why is this reasoning scientifically flawed?",
+        options: [
+          "London lies inside the tropics where winter cold snaps are physically impossible.",
+          "One chilly week is short-term local weather, not a 30-year global climate trend.",
+          "Global warming only warms polar ice caps and never alters European air temperatures.",
+          "Thermometers stop working accurately whenever atmospheric CO₂ rises above 400 ppm.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check the difference in timescale and spatial scale between a single week in one city and global climate.",
+          "Remember the 30-year averaging rule for climate.",
+        ],
+        explanation:
+          "A single chilly week in one city is short-term local weather, whereas climate change is detected through multi-decade (30+ year) global average trends showing roughly +1.2 °C warming since 1850–1900. Treating one cold snap as proof against warming confuses weather with climate.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "greenhouse-effect-causes",
+        question: "In which layer of Earth's atmosphere do extra human greenhouse gases trap outgoing long-wave infrared thermal energy to warm the planet's surface?",
+        options: [
+          "The exosphere (outermost space fringe)",
+          "The mesosphere (meteor-burning layer)",
+          "The thermosphere (aurora upper layer)",
+          "The troposphere (lower atmosphere)",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Think of the lowest atmospheric layer where weather happens and where humans live.",
+          "It contrasts with the higher stratosphere where the ozone layer and volcanic sulphate aerosols sit.",
+        ],
+        explanation:
+          "The enhanced greenhouse effect traps extra outgoing long-wave infrared heat in the lower atmosphere — the troposphere — raising surface temperatures. Confusing the troposphere with higher atmospheric layers like the mesosphere or exosphere misses where weather and surface warming occur.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "greenhouse-effect-causes",
+        question: "Which Milankovitch orbital component describes the roughly 100,000-year shift in the shape of Earth's orbit from more circular to more elliptical?",
+        options: [
+          "Eccentricity",
+          "Obliquity",
+          "Precession",
+          "Sunspot polarity",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Match the three Milankovitch terms: shape (~100,000 yrs), tilt (~41,000 yrs) and wobble (~26,000 yrs).",
+          "Think of the geometry word for how stretched an ellipse is.",
+        ],
+        explanation:
+          "Eccentricity is the ~100,000-year cycle in the shape (circularity vs ellipticity) of Earth's orbit around the Sun. Choosing obliquity confuses orbital shape with axial tilt (~41,000 years), while precession refers to Earth's ~26,000-year axial wobble.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "greenhouse-effect-causes",
+        question: "Over approximately how many years does Earth's axial tilt (obliquity) cycle back and forth, altering the seasonal contrast at high northern latitudes?",
+        options: [
+          "Roughly 11 years",
+          "Roughly 1,000 years",
+          "Roughly 41,000 years",
+          "Roughly 100,000 years",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Separate the three Milankovitch timescales: 100,000 years, 41,000 years and 26,000 years.",
+          "Obliquity is the middle timescale of the three orbital cycles.",
+        ],
+        explanation:
+          "Earth's axial tilt (obliquity) varies over roughly 41,000 years, affecting how much summer sunlight reaches high northern latitudes to melt or grow ice sheets. Selecting 100,000 years confuses obliquity with eccentricity, while 11 years is the short sunspot cycle.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "greenhouse-effect-causes",
+        question: "During Europe's Little Ice Age, a prolonged multi-decade period of very few sunspots slightly reduced solar output. What is this historical solar dip called?",
+        options: [
+          "The Keeling Minimum",
+          "The Pinatubo Pause",
+          "The Vostok Drift",
+          "The Maunder Minimum",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall the named example of multi-century solar output variation in Section 1.",
+          "It is named after the astronomer who studied historical sunspot counts.",
+        ],
+        explanation:
+          "The Maunder Minimum was a prolonged lull in sunspot activity associated with Europe's Little Ice Age — illustrating natural solar variation before satellites showed flat or slightly dipping solar output since 1978. The Keeling Curve tracks Mauna Loa CO₂, and Pinatubo was a 1991 volcano.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "greenhouse-effect-causes",
+        question: "All of Earth's volcanoes combined release ~0.2–0.3 billion tonnes of CO₂ per year, versus ~37 billion tonnes from human fossil fuels. What share of human annual CO₂ emissions do volcanoes emit?",
+        options: [
+          "Less than 1% of human annual CO₂ emissions",
+          "Roughly 15% of human annual CO₂ emissions",
+          "Roughly 50% of human annual CO₂ emissions",
+          "More than 200% of human annual CO₂ emissions",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare 0.3 billion tonnes with 37 billion tonnes.",
+          "Check 0.3 ÷ 37 × 100% — it is slightly below one percent!",
+        ],
+        explanation:
+          "0.3 ÷ 37 ≈ 0.008 (0.8%), proving all volcanoes combined emit less than 1% of humanity's annual fossil-fuel CO₂ — while major explosive eruptions actually cool Earth briefly via sulphate aerosols. Claiming volcanoes out-emit humans is a widespread climate misconception.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "greenhouse-effect-causes",
+        question: "Alongside coal power stations, factories, cars and aircraft, which heavy industrial process is specifically identified as a major human source of CO₂ emissions?",
+        options: [
+          "Rooftop rainwater harvesting",
+          "Cement production",
+          "Tidal barrage electricity generation",
+          "Geothermal groundwater pumping",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think of the essential building material used to make concrete for cities and roads worldwide.",
+          "Heating limestone to manufacture it releases huge volumes of CO₂ chemically and from fuel burning.",
+        ],
+        explanation:
+          "Cement production releases vast quantities of CO₂ alongside fossil-fuel power stations, factories, cars and aviation. Rainwater harvesting and tidal electricity generation do not burn ancient carbon reserves or emit large industrial CO₂.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "greenhouse-effect-causes",
+        question: "Artificial nitrogen fertilisers used in intensive farming emit nitrous oxide (N₂O). Roughly how many times more potent than CO₂ is N₂O at trapping heat per tonne?",
+        options: [
+          "Roughly 2.7 times more potent than CO₂",
+          "Roughly 28–30 times more potent than CO₂",
+          "Roughly 273 times more potent than CO₂",
+          "Roughly 1,500 times more potent than CO₂",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Don't mix up methane (CH₄, ~28–30× over 100 years) with nitrous oxide (N₂O), which is almost ten times stronger per tonne than methane!",
+          "Recall the exact potency figure in Section 1 under Agriculture & livestock.",
+        ],
+        explanation:
+          "Nitrous oxide (N₂O) from synthetic nitrogen fertilisers traps roughly 273 times more heat per tonne than CO₂. Selecting 28–30 times mistakes N₂O for methane's 100-year warming potency.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "greenhouse-effect-causes",
+        question: "Why does clearing Southeast Asian peat forests for palm oil or Amazon rainforest for cattle ranching severely accelerate the enhanced greenhouse effect?",
+        options: [
+          "Carbon-rich trees and peat release stored CO₂ when cleared while vital photosynthetic sinks disappear.",
+          "Tropical rainforest soils contain massive deposits of CFCs that thin stratospheric ozone directly.",
+          "Replacing dark forest canopy with cattle pastures stops outgoing infrared heat from leaving Earth.",
+          "Palm oil trees release stratospheric sulphate aerosols that trap solar radiation for centuries.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Connect palm oil and cattle ranching directly to the 'double blow' mechanism of deforestation.",
+          "Think about both carbon *release* and lost carbon *absorption*.",
+        ],
+        explanation:
+          "Clearing tropical forests and carbon-dense Southeast Asian peatlands releases vast stores of carbon as CO₂ when biomass burns or decays, while destroying living vegetation that absorbed CO₂ through photosynthesis. Deforestation does not release CFCs or stratospheric sulphate aerosols.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "greenhouse-effect-causes",
+        question: "Approximately what proportion of total human-caused climate warming is accounted for by CO₂ emitted from burning coal, oil and natural gas?",
+        options: [
+          "Under 10% of human warming",
+          "Roughly 25% of human warming",
+          "Roughly 45% of human warming",
+          "Over 75% of human warming",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Fossil-fuel CO₂ is by far the dominant anthropogenic driver of modern climate change.",
+          "It accounts for more than three-quarters of total human warming.",
+        ],
+        explanation:
+          "Burning fossil fuels (coal, oil and natural gas) emits CO₂ that accounts for over 75% of human-driven warming, dwarfing natural cycles. Selecting 25% underestimates fossil fuels' dominant role relative to agriculture and deforestation.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q11",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "evidence-climate-change",
+        question: "Up to approximately how deep are Antarctic ice cores such as EPICA Dome C and Vostok drilled to preserve an 800,000-year record of ancient air?",
+        options: [
+          "Up to 30 metres deep",
+          "Up to 3 kilometres deep",
+          "Up to 300 kilometres deep",
+          "Up to 3 metres deep",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Antarctica's ice sheet is miles thick, preserving hundreds of thousands of annual snowfall layers.",
+          "Remember the drilling depth stated in Section 2 (measured in single-digit kilometres).",
+        ],
+        explanation:
+          "Antarctic ice cores at sites such as EPICA Dome C and Vostok reach up to 3 km deep, capturing 800,000 years of compressed snowfall and trapped air bubbles. A depth of 300 km would pass right through Earth's crust into the mantle, whereas 30 metres covers only recent decades.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evidence-climate-change",
+        question: "Across eight natural glacial–interglacial cycles preserved in Antarctic ice cores before 1750, roughly how low did atmospheric CO₂ drop during cold ice ages (glacials)?",
+        options: [
+          "Around 180 ppm",
+          "Around 0 ppm",
+          "Around 280 ppm",
+          "Around 350 ppm",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the natural 800,000-year glacial–interglacial band shown on the ice-core graph.",
+          "Warm interglacials peaked near 280–300 ppm; cold ice ages sat roughly 100 ppm lower.",
+        ],
+        explanation:
+          "Ice cores prove CO₂ naturally cycled between ~180 ppm during cold glacials (ice ages) and ~280–300 ppm during warm interglacials before surging above 420 ppm since 1750. Picking 280 ppm confuses cold glacial lows with warm interglacial highs.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evidence-climate-change",
+        question: "How do dendrochronologists extend tree-ring climate records back several thousand years, well beyond the lifespan of any single living tree?",
+        options: [
+          "By measuring trapped methane bubbles inside freshly fallen autumn oak leaves.",
+          "By scanning underground tree roots with satellite altimeters from polar orbit.",
+          "By overlapping distinctive ring-width sequences across living trees and ancient timbers.",
+          "By estimating soil pH beneath tropical coral reefs and matching it to forest age.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think of jigsaw-puzzle matching using old building beams and preserved sub-fossil logs.",
+          "Trees growing during the same decades share the same sequence of wide and narrow rings.",
+        ],
+        explanation:
+          "Scientists overlap matching sequences of wide and narrow growth rings from living trees, historic wooden buildings and preserved ancient timbers to build continuous chronologies spanning thousands of years. Trapped gas bubbles belong to ice cores, not fallen leaves.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evidence-climate-change",
+        question: "Archaeologists inspect cross-sections of historic wooden roof beams and find a sudden band of five unusually narrow annual growth rings. What climate conditions most likely occurred during those five years?",
+        options: [
+          "Abundant summer rainfall and unusually warm spring temperatures",
+          "Elevated marine carbonate ions along distant tropical coral reefs",
+          "Increased stratospheric ozone thickness above northern polar ice caps",
+          "A multi-year spell of cold growing seasons or severe drought stress",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Think about how a tree grows when water is scarce or the growing season is unusually cold.",
+          "Wide rings mean rapid, comfortable growth; narrow rings mean environmental stress.",
+        ],
+        explanation:
+          "Trees add thin, narrow annual rings during cold summers or prolonged droughts when growth is stressed, whereas wide rings reflect warm, wet growing conditions. Choosing warm, wet conditions reverses how tree-ring width reflects climate.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evidence-climate-change",
+        question: "Which trio of mountain chains is highlighted as providing widespread direct evidence of rapid glacier retreat across multiple continents?",
+        options: [
+          "The Maldives, the Sahel and the Great Barrier Reef",
+          "The Alps, the Andes and the Himalayas",
+          "Mauna Loa, Mount Pinatubo and Hulhumalé",
+          "The Ganges Delta, East Coast and Marina Bay",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look for three high glaciated mountain ranges spanning Europe, South America and Asia.",
+          "These retreating mountain glaciers add land-based meltwater directly to the oceans.",
+        ],
+        explanation:
+          "Retreating mountain glaciers across the Alps (Europe), Andes (South America) and Himalayas (Asia) provide clear multi-continental evidence of warming and contribute land-ice meltwater to rising seas. The other lists name lowlands, coral reefs or volcanic/coastal case studies.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evidence-climate-change",
+        question: "Alongside thermal expansion (~40–50%), roughly what share of observed global mean sea-level rise is driven by melting land ice (glaciers and the Greenland and Antarctic ice sheets)?",
+        options: [
+          "Roughly 5–10% of observed sea-level rise",
+          "Exactly 100% of observed sea-level rise",
+          "Roughly 50–60% of observed sea-level rise",
+          "Roughly 0% because only floating sea ice contributes",
+        ],
+        answerIndex: 2,
+        hints: [
+          "The two direct causes of sea-level rise must add up to roughly 100%.",
+          "If thermal expansion accounts for ~40–50%, what remains for melting land ice?",
+        ],
+        explanation:
+          "Melting land-based glaciers plus the Greenland and Antarctic ice sheets account for roughly 50–60% of observed sea-level rise, working alongside thermal expansion (~40–50%). Claiming 100% from ice melt is a classic exam mistake that omits thermal expansion.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "evidence-climate-change",
+        question: "At Mauna Loa, atmospheric CO₂ climbed from 315 ppm in 1958 to 420 ppm in 2024. What is the percentage increase over this period (to 1 decimal place)?",
+        options: [
+          "33.3% increase",
+          "25.0% increase",
+          "50.0% increase",
+          "105.0% increase",
+        ],
+        answerIndex: 0,
+        hints: [
+          "First find the absolute rise: 420 − 315 = 105 ppm.",
+          "Divide 105 by the ORIGINAL 1958 figure (315), not by 420, then multiply by 100.",
+        ],
+        explanation:
+          "The rise is 420 − 315 = 105 ppm. Dividing by the original 1958 concentration gives (105 ÷ 315) × 100 = 33.3%. Selecting 25.0% falls into the classic exam trap of dividing 105 by the *new* value (420) instead of the original value, while 50.0% uses the 1750 baseline (280 ppm).",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evidence-climate-change",
+        question: "When asked to describe a global temperature graph using TEA, a student writes only: 'Temperatures went up from 1900 to 2023.' Which TWO TEA requirements are still missing?",
+        options: [
+          "The station's GPS altitude and the surrounding ocean's pH level.",
+          "The chemical equation for carbonic acid and snow's surface albedo.",
+          "The population density of Bangladesh and Singapore's food import share.",
+          "Quoted numerical Evidence with units and a named Anomaly (dip or spike).",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Break down T-E-A: the student only gave a vague Trend ('went up').",
+          "What do the letters E and A require you to quote from the graph?",
+        ],
+        explanation:
+          "Writing 'went up' gives only a basic Trend (without even mentioning acceleration). Full TEA marks require E — Evidence (quoting at least two exact values with years and °C units) and A — Anomaly (identifying a short dip like 1945–1970 or a spike like 2016).",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "evidence-climate-change",
+        question: "Why do climate agencies combine Argo ocean floats and ship measurements with land weather stations when tracking global warming?",
+        options: [
+          "Because land thermometers cannot record air temperatures above +20 °C accurately.",
+          "Because Argo floats drill 3-kilometre ice cores out of the deep seafloor mud.",
+          "Because oceans cover most of Earth and absorb over 90% of excess trapped heat.",
+          "Because satellites can only photograph land deserts and cannot pass over oceans.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think about how much of Earth's surface is ocean and where most trapped thermal energy is stored.",
+          "Relying only on land stations would miss the planet's largest heat reservoir.",
+        ],
+        explanation:
+          "Oceans cover over two-thirds of Earth and absorb more than 90% of excess heat trapped by greenhouse gases, so combining Argo ocean floats, ships, satellites and land stations gives a true planetary temperature record. Argo floats measure ocean water temperature, not ice cores.",
+      },
+      {
+        id: "climate-change-science-impacts-m4-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "greenhouse-effect-causes",
+        question: "A classmate argues: 'The greenhouse effect is bad, so humanity should try to eliminate all greenhouse gases from Earth's atmosphere.' Why is this scientifically wrong?",
+        options: [
+          "Eliminating greenhouse gases would make Earth's surface overheat past Venus's 465 °C.",
+          "Without the natural greenhouse effect, Earth's average temperature would plunge to −18 °C.",
+          "Greenhouse gases are required to maintain the stratospheric ozone shield against UV light.",
+          "Eliminating CO₂ would double nitrogen levels and instantly freeze all tropical cyclones.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Distinguish carefully between the *natural* greenhouse effect and the human-*enhanced* greenhouse effect.",
+          "Recall Earth's average temperature without an atmosphere from the topic introduction.",
+        ],
+        explanation:
+          "The *natural* greenhouse effect adds +33 °C of essential warmth, keeping Earth habitable at +15 °C rather than a frozen −18 °C; the problem is the human-*enhanced* greenhouse effect adding excessive warming. Claiming zero greenhouse gases would cause Venus-like heat reverses the physics completely.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER 5: Positive Feedback Loops, Oceans & Extreme Weather (20 MCQs)
+  // answerIndex spread target: 0:5, 1:5, 2:5, 3:5
+  // =========================================================================
+  {
+    id: "climate-change-science-impacts-m5",
+    title: "MCQ Paper 5: Feedback Loops, Oceans & Extreme Weather",
+    questions: [
+      {
+        id: "climate-change-science-impacts-m5-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "physical-impacts",
+        question: "On the albedo scale from 0 (absorbs all sunlight) to 1 (reflects all sunlight), which pair accurately contrasts fresh snow/ice with dark open ocean water?",
+        options: [
+          "Fresh snow/ice ≈ 0.06; dark open ocean ≈ 0.85",
+          "Fresh snow/ice ≈ 0.50; dark open ocean ≈ 0.50",
+          "Fresh snow/ice ≈ 0.85; dark open ocean ≈ 0.06",
+          "Fresh snow/ice ≈ 1.85; dark open ocean ≈ 1.06",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Bright white surfaces reflect most incoming sunlight, so they have a value close to 1.",
+          "Dark seawater absorbs almost all incoming sunlight, giving it a value close to 0.",
+        ],
+        explanation:
+          "Fresh snow and bright ice have a high albedo (~0.85), reflecting about 85% of sunlight, whereas dark open ocean has a very low albedo (~0.06), absorbing over 90%. Reversing 0.06 and 0.85 confuses reflection with absorption, and values above 1.0 are impossible on the albedo scale.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "physical-impacts",
+        question: "For how long must soil, rock and ice remain continuously at or below 0 °C to be scientifically defined as permafrost?",
+        options: [
+          "At least 2 consecutive years",
+          "At least 2 consecutive winter weeks",
+          "At least 2 consecutive months",
+          "At least 200 consecutive years",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Seasonal winter frost melts every summer — permafrost must stay frozen straight through summer too.",
+          "Check the exact threshold in the Key Terms definition of permafrost.",
+        ],
+        explanation:
+          "Permafrost is defined as ground (soil, rock or ice) remaining at or below 0 °C continuously for at least two consecutive years. Ground frozen for only weeks or months is temporary seasonal frost, not permafrost.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Once warming thaws frozen tundra ground across Siberia, Alaska and northern Canada, what biological process converts ancient stored organic carbon into CH₄ and CO₂?",
+        options: [
+          "Polar bears digging deeper coastal dens across melting Arctic pack ice",
+          "Coral polyps expelling symbiotic algae into cold northern river deltas",
+          "Volcanic magma chambers fracturing frozen sedimentary limestone bedrock",
+          "Soil microbes decomposing the newly thawed organic plant and animal matter",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Think about what happens to food taken out of a freezer and left at room temperature.",
+          "Tiny living decomposers wake up once frozen organic soil warms above 0 °C.",
+        ],
+        explanation:
+          "When permafrost thaws, soil microbes decompose ancient plant and animal organic matter and release methane (CH₄) and carbon dioxide (CO₂) into the atmosphere, amplifying warming. Volcanic magma and coral polyps play no role in tundra permafrost decomposition.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "During a marine heatwave, roughly how far above normal summer peak sea-surface temperatures does water need to rise to trigger mass coral bleaching?",
+        options: [
+          "At least 10–15 °C above normal summer peaks",
+          "Just 1–2 °C above normal summer peaks",
+          "Exactly 33 °C above normal summer peaks",
+          "A cooling drop of 2–3 °C below winter lows",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Reef-building corals live very close to their upper thermal tolerance limit.",
+          "Even a surprisingly small temperature jump lasting weeks stresses corals into expelling their algae.",
+        ],
+        explanation:
+          "Reef-building corals are acutely heat-sensitive: sea-surface temperatures just 1–2 °C above normal summer highs during marine heatwaves stress corals into expelling their symbiotic algae. Thinking oceans must jump 10–15 °C dramatically underestimates how fragile coral reefs are to +1.2 °C global warming.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q05",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "physical-impacts",
+        question: "What is the biological name of the microscopic photosynthetic algae living inside healthy coral tissues that give reefs both food and vibrant colour?",
+        options: [
+          "Zooxanthellae",
+          "Dendrochronellae",
+          "Sulphate aerosols",
+          "Anopheles plankton",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look for the italicised scientific term introduced under Coral Bleaching in Section 3.",
+          "When corals expel these microscopic partners during a heatwave, the white skeleton shows through.",
+        ],
+        explanation:
+          "Zooxanthellae are microscopic symbiotic algae living inside coral tissues that photosynthesise food and provide vivid colours; heat-stressed corals expel them during bleaching. Anopheles are malaria-carrying mosquitoes and sulphate aerosols are volcanic cooling droplets.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Between 2016 and 2024, how many widespread mass coral bleaching events struck Australia's 2,300-kilometre Great Barrier Reef?",
+        options: [
+          "Zero mass bleaching events",
+          "One isolated bleaching event",
+          "Five widespread mass bleaching events",
+          "Twenty-five annual bleaching events",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recall the real-world Great Barrier Reef case note from the guide.",
+          "Repeated marine heatwaves hit the reef roughly every year or two across that eight-year window.",
+        ],
+        explanation:
+          "Australia's 2,300 km Great Barrier Reef suffered five widespread mass bleaching events between 2016 and 2024, giving stressed coral colonies far too little recovery time between marine heatwaves. Twenty-five events in eight years is impossible, while claiming one understates how frequent bleaching has become.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Which chemical reaction correctly represents the first step of ocean acidification when excess human CO₂ dissolves in surface seawater?",
+        options: [
+          "CH₄ + O₂ → O₃ (stratospheric ozone)",
+          "SO₂ + H₂O → CaCO₃ (coral limestone)",
+          "N₂ + O₂ → CO₂ (carbon dioxide)",
+          "CO₂ + H₂O → H₂CO₃ (carbonic acid)",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Carbon dioxide reacts directly with water (H₂O) to form a weak acid.",
+          "Check the formula for carbonic acid from the Key Formulas list.",
+        ],
+        explanation:
+          "Dissolved carbon dioxide reacts with seawater to form weak carbonic acid (CO₂ + H₂O → H₂CO₃), releasing hydrogen ions that lower ocean pH and reduce carbonate ions. Mixing up methane with ozone or nitrogen with CO₂ confuses unrelated atmospheric processes.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Which group of marine organisms is directly weakened when ocean acidification lowers seawater pH and depletes dissolved carbonate ions?",
+        options: [
+          "Deep-sea volcanic bacteria living exclusively on hydrothermal sulphur minerals",
+          "Corals, oysters, pteropods and other calcium-carbonate shell-building plankton",
+          "Polar bears hunting ringed seals across frozen winter Arctic pack ice",
+          "Migratory songbirds nesting inside cool temperate European pine forests",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think about which ocean creatures rely on calcium carbonate (CaCO₃) to construct hard shells or skeletons.",
+          "Weakening these foundation species disrupts marine food webs and coral reef structures.",
+        ],
+        explanation:
+          "Lower carbonate ion availability directly impairs calcifying marine life — including corals, oysters, pteropods and shell-forming plankton — making their calcium carbonate shells and skeletons thinner and harder to build. Polar bears are affected by sea-ice loss rather than shell dissolution.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Why do climate scientists frequently refer to ocean acidification as 'the other CO₂ problem'?",
+        options: [
+          "Because ocean acidification is caused purely by methane bubbling out of flooded rice paddies.",
+          "Because dissolved CO₂ cools surface oceans rapidly by reflecting incoming short-wave sunlight.",
+          "Because dissolved CO₂ acidifies seawater directly even without warming, so cutting CO₂ solves both.",
+          "Because ocean acidification only happens around active undersea volcanoes in the Pacific.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Ask yourself whether ocean acidification requires ocean warming to happen.",
+          "Think about the root chemical cause shared by both global warming and falling ocean pH.",
+        ],
+        explanation:
+          "Ocean acidification happens directly through the chemical dissolution of CO₂ into seawater (forming carbonic acid) even independent of temperature rise — meaning cutting CO₂ emissions is essential to tackle both warming and acidification together. Blaming methane misses the carbonic acid chemistry.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Which physical relationship explains why a warming atmosphere can hold roughly 7% more water vapour for every +1 °C rise in temperature?",
+        options: [
+          "The Clausius–Clapeyron relationship",
+          "Archimedes' buoyancy principle",
+          "Milankovitch orbital mechanics",
+          "The Maunder sunspot cycle",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look for the hyphenated physics relationship cited under Heatwaves, droughts & wildfires in Section 3.",
+          "Archimedes explains floating sea ice, while Milankovitch explains ice ages.",
+        ],
+        explanation:
+          "The Clausius–Clapeyron relationship governs atmospheric moisture capacity (~7% more water vapour per +1 °C), explaining why warming makes extreme downpours heavier while increasing soil drying in arid areas. Archimedes' Principle instead explains why floating sea ice does not directly raise sea level.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Which pair of major megafire disasters is cited as evidence of climate warming lengthening fire seasons and drying out soils and forests?",
+        options: [
+          "Mount Pinatubo (1991) and Kyoto (812 CE)",
+          "The Maldives (2016) and Singapore (2024)",
+          "Antarctica (1979) and Greenland (1850)",
+          "Australia (2019–20) and Canada (2023)",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Think of two wealthy, heavily forested nations that suffered historic, smoke-choking megafires in recent years.",
+          "One is in the Southern Hemisphere (2019–20) and the other is boreal forest in North America (2023).",
+        ],
+        explanation:
+          "Severe heatwaves and rapid soil moisture loss helped fuel catastrophic megafires in Australia (2019–20) and Canada (2023) — showing that even High-Income Countries face acute climate hazards. Mount Pinatubo was an explosive volcanic eruption, not a wildfire.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Alongside polar bears in the Arctic, which cold-adapted mountain mammal is cited as running out of habitat as warming pushes biomes uphill?",
+        options: [
+          "The Aedes mosquito",
+          "The alpine pika",
+          "The lowland water buffalo",
+          "The tropical reef parrotfish",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think of a small furry mammal living on cool rocky mountain peaks that cannot climb any higher once it reaches the summit.",
+          "Check the shifting biomes & biodiversity loss bullet in Section 3.",
+        ],
+        explanation:
+          "Cold-adapted alpine species like the pika — alongside Arctic polar bears — face shrinking habitats as temperature zones shift uphill and poleward, leaving nowhere cooler to retreat. Aedes mosquitoes are tropical vectors whose habitat is expanding rather than shrinking.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "physical-impacts",
+        question: "Along the fragile edges of semi-arid biomes, what land-degradation process expands as warming intensifies evaporation and prolonged drought stress?",
+        options: [
+          "Desertification",
+          "Thermal expansion",
+          "Ocean acidification",
+          "Stratospheric cooling",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Think of fertile dryland soils turning into degraded desert-like land, as seen across the Sahel.",
+          "Combine the word 'desert' with the suffix for land transformation.",
+        ],
+        explanation:
+          "Rising heat and erratic rainfall accelerate desertification along semi-arid margins such as the Sahel, turning productive farmland and pasture into degraded dryland. Thermal expansion and ocean acidification are marine processes rather than dryland degradation.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q14",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "physical-impacts",
+        question: "Why does rising baseline sea level from ocean thermal expansion make coastal storm surges far more destructive even if a cyclone's peak wind speed stayed identical?",
+        options: [
+          "Thermal expansion turns salty ocean water into buoyant fresh water that bounces over seawalls.",
+          "Warmer baseline seawater freezes coastal river mouths shut during tropical cyclones.",
+          "Higher starting water levels let storm surges overtop barriers and push much further inland.",
+          "Rising sea levels lower atmospheric CO₂ directly above coastal marshes during high tides.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Imagine launching the exact same 3-metre storm wave from a starting floor that is 30 cm higher.",
+          "Think about horizontal flooding distance across flat coastal plains or deltas.",
+        ],
+        explanation:
+          "Because oceans absorb >90% of excess heat and expand, every coastal storm surge starts from a higher baseline sea level — allowing floodwaters to breach embankments and sweep much further inland across flat deltas and low-lying cities. Thermal expansion changes water volume, not salinity.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "physical-impacts",
+        question: "A polar monitoring network records Arctic temperatures rising by +4.8 °C during a period when Earth's global average rose by +1.2 °C. What Arctic amplification factor is shown, and which feedback loop chiefly drives it?",
+        options: [
+          "2.0× global warming rate, driven chiefly by stratospheric ozone depletion",
+          "3.6× global warming rate, driven chiefly by volcanic sulphate aerosols",
+          "6.0× global warming rate, driven chiefly by coastal ocean acidification",
+          "4.0× global warming rate, driven chiefly by the ice–albedo feedback loop",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Divide the Arctic warming of +4.8 °C by the global average warming of +1.2 °C to find the amplification multiple.",
+          "Recall which surface-reflectivity feedback explains why the Arctic warms 3–4 times faster than Earth as a whole.",
+        ],
+        explanation:
+          "4.8 ÷ 1.2 = 4.0 times faster than the global average — matching the 3–4× Arctic amplification range driven chiefly by the ice–albedo positive feedback loop as melting white sea ice exposes dark heat-absorbing ocean. Getting 3.6× mistakenly subtracts 4.8 − 1.2 instead of dividing, while 6.0× mistakenly adds them.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "physical-impacts",
+        question: "Global mean sea level has risen roughly 24 cm since 1900. If ocean thermal expansion accounted for 45% of that rise, how many centimetres came from melting land-based glaciers and ice sheets?",
+        options: [
+          "10.8 cm from melting land ice",
+          "13.2 cm from melting land ice",
+          "19.5 cm from melting land ice",
+          "24.0 cm from melting land ice",
+        ],
+        answerIndex: 1,
+        hints: [
+          "If thermal expansion accounts for 45% of the total rise, what percentage remains for melting land ice?",
+          "Calculate 55% of 24 cm (or find 45% of 24 cm = 10.8 cm and subtract it from 24 cm).",
+        ],
+        explanation:
+          "Thermal expansion accounts for 45% × 24 = 10.8 cm, leaving the remaining 55% × 24 = 13.2 cm from melting land-based glaciers and the Greenland and Antarctic ice sheets. Selecting 10.8 cm gives the thermal expansion portion rather than the land-ice share, while 24.0 cm repeats the exam mistake of blaming 100% of sea-level rise on ice melt alone.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "physical-impacts",
+        question: "Why do geographers warn Year 9 students to be careful with the word 'positive' when writing about climate positive feedback loops in exams?",
+        options: [
+          "Because positive feedback loops only occur in the Southern Hemisphere during positive El Niño years.",
+          "Because positive feedback loops always cool Earth's surface back down to pre-industrial temperatures.",
+          "Because positive feedback loops apply strictly to solar sunspot peaks rather than Earth systems.",
+          "Because 'positive' scientifically means self-amplifying warming, NOT a good or helpful outcome.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compare everyday English ('positive' = good) with systems science ('positive' = reinforcing an initial change).",
+          "Think of both the ice–albedo loop and permafrost–methane release.",
+        ],
+        explanation:
+          "In science and geography, 'positive feedback' means an initial change triggers effects that reinforce and amplify that same change — accelerating dangerous warming rather than creating a beneficial outcome. Confusing 'positive' with 'good' is a top exam misconception.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "greenhouse-effect-causes",
+        question: "Pre-industrial atmospheric CO₂ stood at 280 parts per million (0.028% of dry air) and has now reached 420 parts per million. What percentage of dry air does 420 ppm represent?",
+        options: [
+          "0.042% of dry air",
+          "0.42% of dry air",
+          "4.2% of dry air",
+          "42.0% of dry air",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Parts per million means out of 1,000,000 — divide 420 by 1,000,000 and multiply by 100 (or divide by 10,000).",
+          "Use the given clue as a check: 280 ppm = 0.028%, so 420 ppm follows the exact same decimal placement!",
+        ],
+        explanation:
+          "(420 ÷ 1,000,000) × 100 = 0.042% of dry air. Even though 0.042% looks tiny compared with N₂ (78%) and O₂ (21%), tri-atomic CO₂ strongly absorbs outgoing infrared heat. Picking 0.42% or 4.2% misplaces the decimal point when converting parts per million into a percentage.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "physical-impacts",
+        question: "Why does cutting atmospheric CO₂ emissions tackle BOTH coral bleaching and ocean acidification, whereas reflecting sunlight in space alone (without reducing CO₂) would NOT solve acidification?",
+        options: [
+          "Because shading sunlight raises ocean temperatures and speeds up carbonic acid formation.",
+          "Because acidification is driven chemically by dissolved CO₂ in seawater, not by solar heat.",
+          "Because reflecting sunlight removes symbiotic zooxanthellae directly from deep ocean waters.",
+          "Because oceans only absorb CO₂ when sea-surface temperatures exceed 26.5 °C in summer.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compare the physical trigger of bleaching (heat stress) with the chemical trigger of acidification (CO₂ + H₂O → H₂CO₃).",
+          "If CO₂ remains high in the atmosphere, what continues dissolving into the ocean even if air cools?",
+        ],
+        explanation:
+          "Even if temperatures were lowered by blocking sunlight, high atmospheric CO₂ would keep dissolving into seawater to form carbonic acid and deplete carbonate ions — so only cutting CO₂ emissions stops both warming-induced bleaching and chemical acidification.",
+      },
+      {
+        id: "climate-change-science-impacts-m5-q20",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "Why is Singapore warming roughly twice as fast as the global average surface temperature, causing noticeably warmer nights?",
+        options: [
+          "Singapore sits inside the Arctic Circle where melting pack ice triggers ice–albedo feedback.",
+          "Singapore's desalination plants vent massive plumes of methane directly into the stratosphere.",
+          "Global climate warming combines locally with Singapore's dense Urban Heat Island effect.",
+          "Singapore lies directly over an active volcanic caldera heating its coastal rainwater drains.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think of what concrete buildings, asphalt roads and air-conditioning waste heat do to a dense tropical city.",
+          "Global warming adds on top of a well-known local urban climate effect.",
+        ],
+        explanation:
+          "Singapore warms roughly twice as fast as the global average because global anthropogenic warming compounds locally with the Urban Heat Island effect (heat absorbed and re-radiated by dense concrete and urban surfaces), raising night-time heat stress and speeding Aedes mosquito breeding. Arctic ice–albedo feedback operates at polar latitudes, not the equator.",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // PAPER 6: Climate Justice, Case Studies & Synoptic Data Skills (20 MCQs)
+  // answerIndex spread target: 0:5, 1:5, 2:5, 3:5
+  // =========================================================================
+  {
+    id: "climate-change-science-impacts-m6",
+    title: "MCQ Paper 6: Climate Justice, Case Studies & Data Skills",
+    questions: [
+      {
+        id: "climate-change-science-impacts-m6-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "impacts-on-people",
+        question: "Which geographic description accurately summarises the physical landscape and elevation of the Maldives?",
+        options: [
+          "Roughly 12 volcanic islands with an average elevation of about 150 metres",
+          "Roughly 120 mountain islands with an average elevation of about 15 metres",
+          "Roughly 12,000 tundra islands with an average elevation of about 50 metres",
+          "Roughly 1,200 coral atolls with an average elevation of about 1.5 metres",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall the Maldives row in the four contrasting case studies table.",
+          "Remember that 80% of its coral islands sit below 1 metre, so the overall average is just above 1 metre.",
+        ],
+        explanation:
+          "The Maldives comprises ~1,200 low-lying coral atolls averaging roughly 1.5 metres above sea level (with 80% under 1 m), leaving almost no elevated inland terrain for retreat. Confusing coral atolls with 150-metre volcanic islands misses why the Maldives faces existential sea-level risk.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "impacts-on-people",
+        question: "Approximately what share of the Maldives' national GDP comes from tourism, making reef bleaching and beach erosion a direct economic shock?",
+        options: [
+          "Under 2% of GDP",
+          "Over 25% of GDP",
+          "Exactly 5% of GDP",
+          "Over 95% of GDP",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think of a major economic pillar — more than one-quarter of the country's output.",
+          "Healthy reefs and white coral beaches attract visitors who fund vital national revenue.",
+        ],
+        explanation:
+          "Tourism generates over 25% of the Maldives' GDP, so coral bleaching and coastal erosion simultaneously erode livelihoods and government funds needed for adaptation. Choosing under 2% severely understates how tightly the islands' economy is tied to healthy marine ecosystems.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q03",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "impacts-on-people",
+        question: "Which combined low-lying river delta forms the densely populated coastal plain of Bangladesh where over 170 million people live?",
+        options: [
+          "The Nile–Congo–Zambezi delta",
+          "The Amazon–Orinoco–Paraná delta",
+          "The Ganges–Brahmaputra–Meghna delta",
+          "The Mekong–Irrawaddy–Red River delta",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look for three giant South Asian rivers draining from the Himalayas into the Bay of Bengal.",
+          "Check the Bangladesh entry in the contrasting case studies table in Section 4.",
+        ],
+        explanation:
+          "Bangladesh sits across the flat, low-lying Ganges–Brahmaputra–Meghna delta, leaving over 170 million residents highly exposed to sea-level rise, cyclone storm surges and rice-paddy salinisation. The Mekong and Irrawaddy lie further east in Southeast Asia rather than Bangladesh.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "Which group of five African nations forms part of the semi-arid Sahel belt south of the Sahara facing severe droughts and desertification?",
+        options: [
+          "Mali, Niger, Chad, Burkina Faso and Sudan",
+          "Egypt, Libya, Tunisia, Algeria and Morocco",
+          "Kenya, Tanzania, Uganda, Rwanda and Burundi",
+          "South Africa, Namibia, Botswana, Lesotho and Eswatini",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Trace the east–west semi-arid band sitting immediately along the southern edge of the Sahara Desert.",
+          "Recall the five Sahel nations named in Section 4's case-study table.",
+        ],
+        explanation:
+          "Mali, Niger, Chad, Burkina Faso and Sudan lie across the semi-arid Sahel transition zone south of the Sahara, where erratic rains and rising heat drive crop failure and climate migration. Egypt, Libya and Morocco lie north of the Sahara along the Mediterranean coast.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "Which three low-lying districts of Singapore are specifically named as facing coastal flood risk from rising sea levels?",
+        options: [
+          "Bukit Timah summit, Mount Faber and MacRitchie ridge",
+          "Hulhumalé, Malé and Addu Atoll",
+          "East Coast, Marina Bay and Changi",
+          "Dhaka upland, Sylhet hills and Chittagong ridge",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think of Singapore's eastern and southern waterfront zones lying below 5 metres elevation.",
+          "One is home to Singapore's major airport, another is the downtown waterfront, and the third is a coastal park belt.",
+        ],
+        explanation:
+          "East Coast, Marina Bay and Changi sit within the ~30% of Singapore lying less than 5 metres above mean sea level, requiring major long-term coastal protection. Bukit Timah and Mount Faber are interior high hills rather than low-lying coastal flood zones.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "Approximately how much has Singapore budgeted to invest over the next century in coastal defences, drainage and adaptation measures?",
+        options: [
+          "Roughly S$10 million total",
+          "Roughly S$100 million total",
+          "Roughly S$1 billion total",
+          "S$100 billion or more",
+        ],
+        answerIndex: 3,
+        hints: [
+          "This huge long-term budget demonstrates Singapore's high financial adaptive capacity compared with LICs.",
+          "Recall the specific Singapore dollar figure cited in Section 4.",
+        ],
+        explanation:
+          "Singapore has planned S$100 billion or more over the next century for sea walls, barrages, polders and drainage upgrades — showcasing strong HIC adaptive capacity that low-income deltas like rural Bangladesh cannot match. Picking S$100 million underestimates the required coastal investment by a thousand-fold.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "When prolonged droughts in the Sahel or repeated flooding in Bangladesh force rural families to abandon farmland, where do most climate migrants move first?",
+        options: [
+          "Internally within their own country, often into overcrowded urban slums",
+          "Immediately by long-haul flights to wealthy European and American capitals",
+          "Permanently onto floating desalination platforms anchored in open oceans",
+          "Northward into newly thawed Siberian tundra farming cooperatives",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Think about the financial cost and legal barriers of crossing international borders for poor farming families.",
+          "Most displaced families relocate to the nearest major cities inside their own borders.",
+        ],
+        explanation:
+          "Most climate-displaced families migrate internally within their own country — frequently into crowded, under-serviced urban slums — because cross-border migration is expensive and the 1951 Refugee Convention does not formally recognise climate refugees. Assuming most fly directly to wealthy Western capitals is a widespread misconception.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "Alongside low-income outdoor construction and farm labourers, which urban group is highlighted as disproportionately endangered by extreme climate heatwaves?",
+        options: [
+          "Office executives working inside climate-controlled downtown towers",
+          "Elderly residents living without reliable access to air conditioning",
+          "Commercial airline pilots cruising at cool high atmospheric altitudes",
+          "Offshore marine researchers studying deep polar ocean currents",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think about physical sensitivity to heat stress combined with lack of indoor cooling.",
+          "Check the 'Unequal heat stress' point in Section 4.",
+        ],
+        explanation:
+          "Elderly residents without air conditioning face acute health risks during extreme heatwaves alongside outdoor construction and agricultural workers, demonstrating that climate inequality cuts across age and income within cities too. Office workers in air-conditioned buildings have much stronger thermal protection.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "If a 1-metre sea-level rise submerges ~10–15% of Bangladesh's delta land, approximately how many people could be displaced?",
+        options: [
+          "15,000–20,000 people",
+          "150,000–200,000 people",
+          "1.5–2.0 million people",
+          "15–20 million or more people",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Remember Bangladesh's total population is over 170 million people.",
+          "Compute roughly 10% of 170 million — that already gives 17 million!",
+        ],
+        explanation:
+          "Because Bangladesh has over 170 million residents packed onto a flat river delta, losing 10–15% of national land could displace 15–20 million or more people. Choosing 1.5–2.0 million drops a factor of ten (1% rather than 10% of 170 million).",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "Which mosquito genus spreads dengue fever in Singapore and Southeast Asia, breeding faster as warmer temperatures and heavier downpours multiply?",
+        options: [
+          "Anopheles mosquitoes",
+          "Zooxanthellae vectors",
+          "Aedes mosquitoes",
+          "Permafrost midges",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Keep the two key disease vectors distinct: one spreads malaria in highland East Africa, the other spreads dengue in Singapore.",
+          "Its name starts with 'Ae-'.",
+        ],
+        explanation:
+          "Aedes mosquitoes transmit dengue fever in Singapore and Southeast Asia, and warmer nights plus heavy rain shorten their breeding cycle and fuel outbreaks. Choosing Anopheles confuses dengue with malaria (which Anopheles spreads into warming East African highlands).",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "Approximately what tiny share of global greenhouse gas emissions does Bangladesh produce despite facing severe delta inundation and cyclone surges?",
+        options: [
+          "Roughly 0.3% of global emissions",
+          "Roughly 15% of global emissions",
+          "Roughly 30% of global emissions",
+          "Roughly 55% of global emissions",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare Bangladesh with the Maldives (<0.01%) — Bangladesh has a huge population (>170M), yet its emissions share is still well under 1%.",
+          "Check the Bangladesh card in Section 4's climate risk diagram.",
+        ],
+        explanation:
+          "Bangladesh accounts for roughly 0.3% of global CO₂ emissions yet faces massive flood, storm-surge and salinisation threats across its low-lying delta — a textbook case of climate injustice. Assuming Bangladesh emits 15% or 30% confuses large population size with high industrial emissions.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "impacts-on-people",
+        question: "Why do communities in the Sahel suffer extreme climate vulnerability even though the region lies thousands of kilometres inland from rising sea levels?",
+        options: [
+          "The Sahel's economy depends entirely on deep-sea coral dive tourism and fishing.",
+          "Rain-fed subsistence farms and livestock fail rapidly under drought without irrigation or safety nets.",
+          "Thawing Sahel mountain glaciers trigger frequent coastal tsunami surges across desert plains.",
+          "Sahel cities import over 90% of their drinking water from polar ice-core drilling stations.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Climate change harms different regions through different hazards — sea-level rise is not the only severe threat.",
+          "Consider both the physical hazard (hotter droughts, erratic rain, desertification) and livelihood sensitivity.",
+        ],
+        explanation:
+          "In the Sahel, climate risk is driven by hotter droughts, erratic rainfall and desertification striking communities heavily dependent on rain-fed subsistence farming and pastoral herding with little irrigation or state safety nets. Coastal hazards like sea-level rise or coral loss do not apply inland.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q13",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "impacts-on-people",
+        question: "Bangladesh has a population of roughly 170 million people and generates about 0.3% of global CO₂. If a 1-metre sea-level rise displaces 12% of its population, approximately how many people would be displaced?",
+        options: [
+          "Roughly 2.04 million people",
+          "Roughly 14.2 million people",
+          "Roughly 51.0 million people",
+          "Roughly 20.4 million people",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compute 12% of 170 million: find 10% (17 million) plus 2% (3.4 million).",
+          "Ignore the 0.3% global CO₂ figure during the arithmetic — that is contextual climate-injustice data!",
+        ],
+        explanation:
+          "12% of 170 million is 0.12 × 170 = 20.4 million people — matching geographers' warning that a 1-metre rise could displace 15–20 million+ residents across Bangladesh's dense delta. Choosing 2.04 million misplaces the decimal (1.2%), while 51.0 million mistakenly multiplies 170 by 0.3 using Bangladesh's CO₂ share.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q14",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "evidence-climate-change",
+        question: "Tide gauges along a coastline record a total sea-level rise of 24 cm over the 120 years from 1900 to 2020. What was the average annual rate of sea-level rise in millimetres per year?",
+        options: [
+          "2.0 mm/year",
+          "0.2 mm/year",
+          "5.0 mm/year",
+          "20.0 mm/year",
+        ],
+        answerIndex: 0,
+        hints: [
+          "First convert 24 cm into millimetres by multiplying by 10 (1 cm = 10 mm).",
+          "Now divide 240 mm by 120 years.",
+        ],
+        explanation:
+          "24 cm = 240 mm; dividing by 120 years gives 240 ÷ 120 = 2.0 mm/year (showing how the recent 3.6–4.5 mm/year rate has surged far above the 120-year average). Choosing 0.2 mm/year forgets to convert cm to mm, while 5.0 mm/year mistakenly divides 120 by 24.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "greenhouse-effect-causes",
+        question: "Over a 100-year timescale, 1 tonne of methane (CH₄) traps roughly 28 times as much heat as 1 tonne of CO₂. If a livestock region cuts 250 tonnes of CH₄ emissions, roughly how many tonnes of CO₂ warming does this prevent over 100 years?",
+        options: [
+          "8.9 tonnes of CO₂ equivalent",
+          "278 tonnes of CO₂ equivalent",
+          "7,000 tonnes of CO₂ equivalent",
+          "20,000 tonnes of CO₂ equivalent",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Multiply the 250 tonnes of methane saved by methane's 100-year potency factor (28).",
+          "Calculate 250 × 28 = (250 × 4) × 7 = 1,000 × 7.",
+        ],
+        explanation:
+          "250 × 28 = 7,000 tonnes of CO₂-equivalent warming avoided over 100 years. Choosing 20,000 mistakenly uses methane's 20-year potency factor (~80×) instead of the 100-year factor (28×), while 278 mistakenly adds 250 + 28.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "evidence-climate-change",
+        question: "A temperature anomaly record reads −0.1 °C in 1900, +0.1 °C in 1940, −0.05 °C in 1965 and +1.2 °C in 2023. What is the overall temperature rise between 1900 and 2023?",
+        options: [
+          "A rise of 1.1 °C",
+          "A rise of 1.3 °C",
+          "A rise of 1.25 °C",
+          "A rise of 0.1 °C",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Subtract the 1900 anomaly from the 2023 anomaly: (+1.2) − (−0.1).",
+          "Watch the minus sign carefully — moving from −0.1 up to 0 is +0.1, then up to +1.2 adds another 1.2!",
+        ],
+        explanation:
+          "From −0.1 °C to +1.2 °C spans 1.2 − (−0.1) = 1.3 °C total warming. Selecting 1.1 °C falls into the classic sign error of subtracting 0.1 from 1.2 instead of crossing zero from negative to positive.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "impacts-on-people",
+        question: "The Maldives consists of roughly 1,200 coral islands, of which 80% sit less than 1 metre above sea level. Approximately how many islands lie below 1 metre elevation, and why does this heighten risk?",
+        options: [
+          "About 960 islands, leaving almost no elevated inland terrain for displaced residents.",
+          "About 240 islands, leaving over three-quarters of the country safely on high plateaus.",
+          "About 96 islands, because most coral atolls rise steeply above 15 metres elevation.",
+          "About 1,500 islands, because rising seas continuously build taller coral sandbars.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Calculate 80% of 1,200: find 10% (120) and multiply by 8.",
+          "Connect that huge proportion of ultra-low islands to whether communities can simply move inland.",
+        ],
+        explanation:
+          "80% of 1,200 is 960 coral islands below 1 metre elevation (average height ~1.5 m), leaving virtually no high ground inland for retreat and forcing costly artificial islands like Hulhumalé. Choosing 240 calculates the remaining 20% rather than the 80% under 1 metre.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "physical-impacts",
+        question: "A student claims: 'Because ocean pH fell from 8.2 to 8.1, seawater is now strongly acidic below pH 7.' What is the accurate scientific correction?",
+        options: [
+          "Ocean pH actually rose from 8.1 to 8.2, making modern seawater far more alkaline than before.",
+          "A 0.1 fall on the pH scale represents a negligible 0.1% chemical change with no biological impact.",
+          "Seawater stays slightly alkaline above pH 7, yet the logarithmic 0.1 drop raises acidity ~30%.",
+          "Ocean acidification only changes water temperature and leaves hydrogen ion levels unchanged.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check where pH 8.1 sits relative to neutral pH 7.",
+          "Then remember how a logarithmic scale turns a 0.1 numerical shift into a large percentage jump in H⁺ ions.",
+        ],
+        explanation:
+          "At pH 8.1, seawater is still slightly alkaline (above neutral 7), not strongly acidic; however, because pH is logarithmic, a 0.1 drop raises hydrogen-ion acidity by ~30% and depletes carbonate ions vital for corals and shellfish. Calling 0.1 a negligible 0.1% change forgets the logarithmic nature of pH.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "impacts-on-people",
+        question: "Bangladesh has built growing networks of cyclone shelters and coastal embankments. Why do millions of rural delta residents still remain highly vulnerable to climate change?",
+        options: [
+          "Embankments prevent monsoon rains from ever reaching upland Himalayan mountain glaciers.",
+          "Its vast flat coastline, dense rural population and soil salinisation overwhelm local funds.",
+          "Cyclone shelters increase sea-surface temperatures above 26.5 °C throughout winter months.",
+          "Bangladesh has zero agricultural reliance on low-lying delta rice paddies or fisheries.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Shelters save lives during a cyclone, yet what happens afterwards to flooded fields, homes and freshwater?",
+          "Weigh the enormous scale of the delta coastline against LIC financial resources.",
+        ],
+        explanation:
+          "While cyclone shelters have dramatically reduced immediate storm deaths, defending Bangladesh's vast, densely populated delta coastline against rising seas, repeated storm surges and rice-paddy salinisation overwhelms low-income public budgets and still threatens rural livelihoods. Shelters do not stop soil salinisation.",
+      },
+      {
+        id: "climate-change-science-impacts-m6-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "impacts-on-people",
+        question: "Which causal chain accurately links physical climate impacts to social, economic and demographic consequences in a low-lying coastal LIC delta?",
+        options: [
+          "Higher albedo → colder polar air → rapid glacier growth → deeper tropical rice harvests.",
+          "Widening ozone hole → higher ocean pH → thicker coral reefs → booming artisanal fisheries.",
+          "Milankovitch precession → immediate volcanic cooling → larger freshwater lenses → rural return.",
+          "Sea-level rise & storm surges → soil salinisation → rice crop failure → lost income → urban migration.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Follow the Year 9 exam strategy from Section 4: physical hazard → agricultural impact → economic loss → human response.",
+          "Make sure every arrow follows accurate physical and human geography.",
+        ],
+        explanation:
+          "Rising sea levels and cyclone surges drive saltwater inland, salinising fertile rice soils, causing harvest failure, wiping out rural incomes and pushing displaced families to migrate toward crowded urban slums. The other chains confuse unrelated or inverted physical mechanisms.",
       },
     ],
   },
