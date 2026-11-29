@@ -712,7 +712,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "global-hazard-distribution",
-        question: "Which active submarine volcano sitting 35 km southeast of Hawaii's Big Island is steadily erupting 975 m below sea level to form the next Hawaiian island?",
+        question: "Which active submarine volcano sitting 35 km southeast of Hawaii's Big Island has its summit about 975 m below sea level and is slowly growing to form the next Hawaiian island?",
         options: [
           "Kauaʻi, the eroded northwestern end of the chain",
           "Kamaʻehuakanaloa (formerly known as Lōʻihi)",
@@ -1829,7 +1829,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "global-hazard-distribution",
-        question: "Which two actively erupting shield volcanoes on Hawaiʻi (Big Island) provide real-world evidence of ongoing intra-plate hotspot volcanism?",
+        question: "Which two active shield volcanoes on Hawaiʻi (Big Island) provide real-world evidence of ongoing intra-plate hotspot volcanism?",
         options: [
           "Cotopaxi and Mount Fuji",
           "Kīlauea and Mauna Loa",
@@ -1841,7 +1841,7 @@ export const mcqPapers: Paper[] = [
           "Look for two famous basaltic shield volcanoes erupting at the southeastern end of the Hawaiian chain.",
           "Eliminate destructive-margin composite cones and extinct northwestern Hawaiian islands.",
         ],
-        explanation: "Kīlauea and Mauna Loa are the famous actively erupting shield volcanoes on Hawaiʻi (Big Island) directly above the stationary mantle plume. A tempting distractor pairs Kauaʻi (an extinct island ~500 km to the northwest) with Yellowstone (a continental hotspot in North America).",
+        explanation: "Kīlauea and Mauna Loa are the famous active shield volcanoes on Hawaiʻi (Big Island) directly above the stationary mantle plume. A tempting distractor pairs Kauaʻi (an extinct island ~500 km to the northwest) with Yellowstone (a continental hotspot in North America).",
       },
       {
         id: "plate-tectonics-margins-m5-q19",

@@ -598,7 +598,7 @@ export const practice: TopicPractice = {
             "Social (F-P-M): pick two from poverty/lack of affordable land, ancestral family ties, long dormancy perception, or faith in monitoring.",
           ],
           modelAnswer:
-            "Economically, weathered volcanic ash creates mineral-rich fertile soils (e.g., Java and Mount Etna) that allow multiple high-yield harvests, while underground heat powers cheap geothermal electricity and heating in Iceland (or tourism and sulphur mining provide jobs). Socially, poverty leaves many low-income farming families unable to afford safer land elsewhere. Furthermore, generations of ancestral family ties and cultural traditions — alongside long dormant gaps and trust in monitoring — anchor residents to volcanic slopes.",
+            "Economically, weathered volcanic ash creates mineral-rich fertile soils (e.g., Java and Mount Etna) that give high yields (up to three rice harvests a year in Java), while underground heat powers cheap geothermal electricity and heating in Iceland (or tourism and sulphur mining provide jobs). Socially, poverty leaves many low-income farming families unable to afford safer land elsewhere. Furthermore, generations of ancestral family ties and cultural traditions — alongside long dormant gaps and trust in monitoring — anchor residents to volcanic slopes.",
           markScheme: [
             {
               point: "First economic pull factor developed (e.g., weathered fertile soil → high yields/farming income)",
@@ -876,7 +876,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "number",
             value: 99,
-            tolerance: 1,
+            tolerance: 0.4,
             display: "99%",
           },
           hints: [
@@ -885,7 +885,7 @@ export const practice: TopicPractice = {
           ],
           solution: [
             "Estimated lives saved = 70,000 − 353 = 69,647.",
-            "Percentage saved = {{69647 / 70000}} × 100 ≈ 99.5% → **99%** (or 100% if rounded up; 99%–100% accepted within tolerance).",
+            "Percentage saved = {{69647 / 70000}} × 100 ≈ 99.496% → **99%** (to the nearest whole percent).",
           ],
         },
         {
@@ -1182,7 +1182,7 @@ export const practice: TopicPractice = {
         "Paragraph 3 (Judgement): reach a nuanced conclusion distinguishing HICs (like Iceland/Italy, where opportunity dominates) from LICs/NEEs (like rural Java, where both opportunity and lack of choice interact).",
       ],
       modelAnswer:
-        "Economic opportunities strongly explain settlement around active volcanoes, especially in HICs and commercial farming belts. Weathered ash creates mineral-rich fertile soils on Mount Etna and Java that sustain multiple high-yield harvests, while Iceland generates cheap clean geothermal heating for nearly 90% of homes and draws millions of tourists. However, poverty and lack of choice are equally decisive for millions of low-income rural families in LICs and NEEs who cannot afford land elsewhere or property insurance, and whose survival depends on ancestral family farms. Cultural ties and long dormant intervals further reinforce staying even when danger is understood. Overall, I partly agree: economic opportunity is the main driver in wealthier nations like Iceland and Italy, whereas in poorer volcanic regions like rural Indonesia both fertile-soil livelihoods and poverty-driven constraints operate together.",
+        "Economic opportunities strongly explain settlement around active volcanoes, especially in HICs and commercial farming belts. Weathered ash creates mineral-rich fertile soils on Mount Etna and Java that sustain high yields (up to three rice harvests a year in Java), while Iceland generates cheap clean geothermal heating for nearly 90% of homes and draws millions of tourists. However, poverty and lack of choice are equally decisive for millions of low-income rural families in LICs and NEEs who cannot afford land elsewhere or property insurance, and whose survival depends on ancestral family farms. Cultural ties and long dormant intervals further reinforce staying even when danger is understood. Overall, I partly agree: economic opportunity is the main driver in wealthier nations like Iceland and Italy, whereas in poorer volcanic regions like rural Indonesia both fertile-soil livelihoods and poverty-driven constraints operate together.",
       markScheme: [
         {
           point: "Develops fertile volcanic soils with a named location (e.g., Java/Merapi or Mount Etna)",

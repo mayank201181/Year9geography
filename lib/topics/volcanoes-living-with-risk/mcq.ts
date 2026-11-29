@@ -450,7 +450,7 @@ export const mcqPapers: Paper[] = [
           "Which nutrients (such as potassium and phosphorus) are released into volcanic soils?",
         ],
         explanation:
-          "Over time, weathering breaks down volcanic ash and basalt into dark, fertile soils rich in potassium, phosphorus, and magnesium, supporting multiple harvests per year. Fresh hot lava destroys crops, and SO₂ creates damaging acid rain rather than fertiliser.",
+          "Over time, weathering breaks down volcanic ash and basalt into dark, fertile soils rich in potassium, phosphorus, and magnesium, supporting high yields (and up to three rice harvests a year in tropical Java). Fresh hot lava destroys crops, and SO₂ creates damaging acid rain rather than fertiliser.",
       },
       {
         id: "volcanoes-living-with-risk-m2-q02",
@@ -1680,7 +1680,7 @@ export const mcqPapers: Paper[] = [
           "Use speed = distance ÷ time (in hours): 22 km ÷ (1/3 hour) = 22 × 3.",
         ],
         explanation:
-          "The lahar covered 22 km in 20 minutes ({{1/3}} hour), so average speed = 22 ÷ ({{1/3}}) = 66 km/h — right inside the typical 40–70 km/h range for lahars. Answering 22 km/h forgets to convert 20 minutes into hours, while 44 km/h mistakenly doubles instead of tripling the 20-minute distance.",
+          "The lahar covered 22 km in 20 minutes ({{1/3}} hour), so average speed = 22 ÷ ({{1/3}}) = 66 km/h — right inside the typical 40–70 km/h range for lahars. Answering 22 km/h wrongly treats the 20-minute journey as a full hour, while 44 km/h mistakenly doubles instead of tripling the 20-minute distance.",
       },
       {
         id: "volcanoes-living-with-risk-m4-q20",
@@ -1757,7 +1757,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "why-live-near-volcanoes",
         question:
-          "How does fertile volcanic soil around Mount Merapi (Java) and Mount Etna (Sicily) change farmers' annual harvest cycle compared with non-volcanic regions?",
+          "How does fertile volcanic soil around Mount Merapi (Java), helped by its warm, wet tropical climate, change farmers' annual harvest cycle compared with non-volcanic regions?",
         options: [
           "Farmers harvest two to three crops per year instead of just one",
           "Farmers grow crops only once every five years after eruptions",
@@ -1770,7 +1770,7 @@ export const mcqPapers: Paper[] = [
           "Multiple annual harvests directly explain why farming families earn far higher incomes on volcanic slopes.",
         ],
         explanation:
-          "Rich weathered volcanic soils allow farmers around Mount Merapi and Mount Etna to harvest two to three high-yield crops per year (rice, coffee, grapes, citrus) instead of one, multiplying household income. Volcanic soils supply minerals rather than replacing sunlight or rainfall.",
+          "Rich weathered volcanic soils, together with Java's warm, wet tropical climate, allow farmers around Mount Merapi to harvest two to three high-yield rice crops per year instead of one, multiplying household income. Volcanic soils supply minerals rather than replacing sunlight or rainfall.",
       },
       {
         id: "volcanoes-living-with-risk-m5-q04",
@@ -1991,7 +1991,7 @@ export const mcqPapers: Paper[] = [
           "How do satellite GPS networks complement ground-mounted tiltmeters when monitoring magma chamber inflation?",
         options: [
           "GPS beams cool molten rock inside the magma chamber from orbit",
-          "GPS measures 3D ground swelling across the entire volcano from space",
+          "GPS stations track 3D ground swelling at many points across the volcano",
           "GPS detects toxic sulphur dioxide molecules floating inside fumaroles",
           "GPS stops harmonic tremors by stabilising fractured bedrock layers",
         ],
@@ -2001,7 +2001,7 @@ export const mcqPapers: Paper[] = [
           "What broader spatial picture can space-based GPS and radar satellites add?",
         ],
         explanation:
-          "Satellite GPS (and InSAR radar) tracks millimetres to metres of outward and upward ground deformation across the whole mountainside from space, confirming and expanding upon point readings from flank tiltmeters. GPS measures position/deformation rather than gas chemistry or cooling magma.",
+          "A network of ground GPS stations, using satellite signals, tracks millimetres to metres of outward and upward ground movement at many points across the mountainside (InSAR radar adds whole-volcano maps from orbit), confirming and expanding upon point readings from flank tiltmeters. GPS measures position/deformation rather than gas chemistry or cooling magma.",
       },
       {
         id: "volcanoes-living-with-risk-m5-q15",
@@ -2141,7 +2141,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "shield-vs-composite",
         question:
-          "Two volcanoes both stand 2,500 m tall. Volcano P has a 12 km base diameter (28° flanks), while Volcano Q has a 75 km base diameter (4° flanks). Why is Volcano Q's base so much wider?",
+          "Two volcanoes both stand 2,500 m tall. Volcano P has a 9.5 km base diameter (28° flanks), while Volcano Q has a 75 km base diameter (4° flanks). Why is Volcano Q's base so much wider?",
         options: [
           "Volcano Q sits on a conservative fault that stretched its rock sideways",
           "Volcano P suffered constant monsoon rain washing away its lower slopes",
@@ -2490,7 +2490,7 @@ export const mcqPapers: Paper[] = [
           "Check that BOTH the silica percentage AND the slope angle match the magma name.",
         ],
         explanation:
-          "Basaltic magma contains roughly 50% silica (low viscosity) and spreads into broad 2°–10° shield volcanoes, whereas andesitic/rhyolitic magma contains 60–70% silica (high viscosity) and forms steep 25°–35° composite cones. Pairing basaltic magma with 65–70% silica or steep cones scrambles the core magma-chemistry link.",
+          "Basaltic magma contains roughly 50% silica (low viscosity) and spreads into broad 2°–10° shield volcanoes, whereas andesitic/acidic magma contains roughly 60–70% silica (high viscosity) and forms steep 25°–35° composite cones. Pairing basaltic magma with 65–70% silica or steep cones scrambles the core magma-chemistry link.",
       },
       {
         id: "volcanoes-living-with-risk-m6-q18",

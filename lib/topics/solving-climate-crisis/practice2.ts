@@ -528,7 +528,7 @@ export const morePapers: Paper[] = [
         difficulty: "core",
         guideRef: "singapore-green-plan-action",
         marks: 4,
-        question: "Explain why both East Coast's proposed 'Long Island' project and the '30 by 30' agri-tech target belong under Singapore's Resilient Future adaptation pillar.",
+        question: "Explain why both East Coast's proposed 'Long Island' project and Singapore's local food-production target (originally '30 by 30', replaced in 2025 by 2035 fibre and protein targets) belong under Singapore's Resilient Future adaptation pillar.",
         hints: [
           "Identify Singapore's two distinct climate vulnerabilities: 30% low-lying coastal land (<5 m) AND >90% imported food.",
           "Detail Long Island (~800 ha raised land shielding East Coast + new coastal freshwater reservoir + 20 km parks).",
@@ -536,7 +536,7 @@ export const morePapers: Paper[] = [
           "Synthesise why both build resilience against physical and supply-chain climate shocks.",
         ],
         modelAnswer:
-          "Singapore faces two distinct climate vulnerabilities: roughly 30% of its land sits below 5 metres above sea level, and it imports over 90% of its food from overseas farms. To address coastal risk without erecting an unsightly 3-metre bare wall, the proposed East Coast Long Island project reclaims ~800 hectares of raised offshore land that blocks sea-level rise and storm surges while enclosing a new coastal freshwater reservoir and 20 km of waterfront parks. Meanwhile, the '30 by 30' agri-tech goal expands high-yield indoor and vertical farms to produce 30% of Singapore's nutritional needs locally by 2030. Both measures belong under Resilient Future because they adapt Singapore to unavoidable climate impacts — shielding physical neighbourhoods from flooding while buffering residents against climate-driven droughts and harvest shocks abroad.",
+          "Singapore faces two distinct climate vulnerabilities: roughly 30% of its land sits below 5 metres above sea level, and it imports over 90% of its food from overseas farms. To address coastal risk without erecting an unsightly 3-metre bare wall, the proposed East Coast Long Island project reclaims ~800 hectares of raised offshore land that blocks sea-level rise and storm surges while enclosing a new coastal freshwater reservoir and 20 km of waterfront parks. Meanwhile, the original '30 by 30' agri-tech goal expanded high-yield indoor and vertical farms to produce 30% of Singapore's nutritional needs locally by 2030 (replaced in 2025 by targets of 20% of fibre and 30% of protein by 2035). Both measures belong under Resilient Future because they adapt Singapore to unavoidable climate impacts — shielding physical neighbourhoods from flooding while buffering residents against climate-driven droughts and harvest shocks abroad.",
         markScheme: [
           {
             point: "Links Long Island to Singapore's low-lying coastal risk (30% of land <5 m) reclaiming ~800 ha of raised land to block sea-level rise and storm surges.",

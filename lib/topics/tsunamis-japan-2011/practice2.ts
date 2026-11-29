@@ -305,10 +305,10 @@ export const morePapers: Paper[] = [
           "Compare travel speeds of P-waves (~6–8 km/s) vs destructive S-waves (~3.5–4.5 km/s).",
           "Compare seismic wave speed through rock with electronic radio/fibre-optic alert speed (~300,000 km/s).",
           "State the resulting warning lead time (15–60 seconds) and immediate public JMA broadcasts (SMS, TV/radio, sirens).",
-          "Link directly to automatic power cut-off and emergency braking on all 27 bullet trains (zero derailments or deaths).",
+          "Link directly to automatic power cut-off and emergency braking on all 27 bullet trains (zero passenger deaths).",
         ],
         modelAnswer:
-          "During fault rupture, faster compressional P-waves travel through crust at roughly 6–8 km/s, arriving at coastal seismometers ahead of slower, violent S-waves moving at 3.5–4.5 km/s. Once coastal sensors detect those leading P-waves, electronic radio and fibre-optic signals transmit warnings at nearly the speed of light (~300,000 km/s), racing far ahead of ground shaking. That physics created 15–60 seconds of advance warning for the Japan Meteorological Agency to trigger automatic SMS cell alarms, TV/radio interruptions, and coastal sirens. Crucially, the network automatically cut track electricity and applied emergency brakes across all 27 bullet trains travelling up to 270 km/h, halting every train safely with zero derailments or deaths.",
+          "During fault rupture, faster compressional P-waves travel through crust at roughly 6–8 km/s, arriving at coastal seismometers ahead of slower, violent S-waves moving at 3.5–4.5 km/s. Once coastal sensors detect those leading P-waves, electronic radio and fibre-optic signals transmit warnings at nearly the speed of light (~300,000 km/s), racing far ahead of ground shaking. That physics created 15–60 seconds of advance warning for the Japan Meteorological Agency to trigger automatic SMS cell alarms, TV/radio interruptions, and coastal sirens. Crucially, the network automatically cut track electricity and applied emergency brakes across all 27 bullet trains travelling up to 300 km/h, halting every passenger train safely with no derailments or deaths (only an empty test train derailed, at low speed, near Sendai).",
         markScheme: [
           {
             point: "Contrasts faster P-waves (~6–8 km/s) arriving first with slower destructive S-waves (~3.5–4.5 km/s)",
@@ -323,7 +323,7 @@ export const morePapers: Paper[] = [
             keywords: ["15–60", "15-60", "jma", "sms", "sirens", "seconds"],
           },
           {
-            point: "Explains automatic track power cut-off and emergency braking stopping all 27 trains with zero derailments/deaths",
+            point: "Explains automatic track power cut-off and emergency braking stopping all 27 trains with zero passenger deaths",
             keywords: ["automatic", "power", "brakes", "braking", "zero", "derailments"],
           },
         ],
@@ -349,7 +349,7 @@ export const morePapers: Paper[] = [
           "State the time scale and goal of long-term actions (months to years: rebuilding safer and cutting future risk) plus a named Tōhoku example.",
         ],
         modelAnswer:
-          "Immediate responses happen within seconds to weeks to save lives and provide basic survival needs — for instance, Japan deployed ~100,000 SDF troops within 48 hours and opened over 2,000 heated shelters. Long-term responses span months to years to rebuild safer communities and cut future risk — for instance, constructing ~400 km of 14-metre seawalls, relocating towns uphill, or installing 150 S-net seafloor gauges.",
+          "Immediate responses happen within seconds to weeks to save lives and provide basic survival needs — for instance, Japan deployed ~100,000 SDF troops within 48 hours and opened over 2,000 emergency shelters. Long-term responses span months to years to rebuild safer communities and cut future risk — for instance, constructing ~400 km of 14-metre seawalls, relocating towns uphill, or installing 150 S-net seafloor gauges.",
         markScheme: [
           {
             point: "Defines immediate responses (seconds–weeks, saving lives/survival) with a specific Japan 2011 example (SDF, shelters, SMS/Shinkansen, seawater cooling, 20 km zone)",
@@ -532,13 +532,13 @@ export const morePapers: Paper[] = [
         question:
           "Compare **immediate emergency response** and **long-term reconstruction** in HIC Japan (2011) with LIC Nepal (2015), using specific case-study evidence. (4 marks)",
         hints: [
-          "Japan immediate: ~100,000 SDF troops within 48 hours, 2,000 heated shelters, modern hospitals, plus rescue teams from 20+ nations.",
+          "Japan immediate: ~100,000 SDF troops within 48 hours, 2,000 emergency shelters, modern hospitals, plus rescue teams from 20+ nations.",
           "Nepal immediate: Himalayan landslides blocked narrow mountain roads into Langtang and Gorkha; scarce doctors/helicopters forced days of waiting for foreign airlifts.",
           "Japan long-term: self-funded via tax reserves and insurance; major highways reopened within weeks, plus S-net and uphill rebuilding.",
           "Nepal long-term: heavily dependent on international NGOs and foreign aid pledges; slow rebuilding leaving 3.5M homeless struggling for years.",
         ],
         modelAnswer:
-          "Immediately after impact, HIC Japan mobilised ~100,000 trained Self-Defense Force troops within 48 hours, staffed abundant modern hospitals, opened over 2,000 heated shelters, and coordinated visiting rescue teams from 20+ nations. By contrast, in mountainous LIC Nepal, landslides severed narrow roads into rural Langtang and Gorkha while scarce ambulances and helicopters left remote injured villagers waiting days for overseas airlifts. In the long term, Japan largely self-funded reconstruction through massive domestic reserves and insurance payouts, reopening core highways within weeks and funding upgrades like S-net and elevated towns. Conversely, LIC Nepal depended heavily on international NGOs and foreign aid pledges, stretching rebuilding across years while 3.5 million homeless families faced prolonged shelter shortages.",
+          "Immediately after impact, HIC Japan mobilised ~100,000 trained Self-Defense Force troops within 48 hours, staffed abundant modern hospitals, opened over 2,000 emergency shelters, and coordinated visiting rescue teams from 20+ nations. By contrast, in mountainous LIC Nepal, landslides severed narrow roads into rural Langtang and Gorkha while scarce ambulances and helicopters left remote injured villagers waiting days for overseas airlifts. In the long term, Japan largely self-funded reconstruction through massive domestic reserves and insurance payouts, reopening core highways within weeks and funding upgrades like S-net and elevated towns. Conversely, LIC Nepal depended heavily on international NGOs and foreign aid pledges, stretching rebuilding across years while 3.5 million homeless families faced prolonged shelter shortages.",
         markScheme: [
           {
             point: "Details Japan's rapid domestic immediate capacity (100,000 SDF troops in 48 hours, 2,000 shelters, abundant hospitals, 20+ international teams)",

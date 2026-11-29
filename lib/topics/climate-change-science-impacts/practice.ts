@@ -930,7 +930,7 @@ export const practice: TopicPractice = {
       strategy: "Identify scientific controls",
       question: "A sceptic points to a 1998–2012 surface thermometer chart that looks flatter than the 1980–1998 stretch and claims global warming stopped. Which piece of physical evidence BEST refutes that claim?",
       options: [
-        "Argo ocean floats showed over 90% of trapped heat kept pouring into the deep oceans throughout 1998–2012.",
+        "Ocean heat records (ships, then Argo floats from 2000) showed over 90% of trapped heat kept pouring into the deep oceans throughout 1998–2012.",
         "Sunspot numbers tripled during 1998–2012, blocking incoming infrared radiation from heating land cities.",
         "Global CO₂ concentrations fell back down to 280 ppm between 1998 and 2012 before rising again later.",
         "Stratospheric ozone holes disappeared entirely in 1998, permanently stopping the greenhouse effect.",
@@ -941,7 +941,7 @@ export const practice: TopicPractice = {
         "Think about picking a starting year (1998) that had a huge warm El Niño spike, plus checking ocean heat content!",
       ],
       explanation:
-        "Cherry-picking a huge El Niño peak year (1998) hides the 30-year trend, and Argo deep-ocean measurements proved Earth kept accumulating massive heat inside the oceans (>90% of total warming) right through 1998–2012 — followed by record surface heat after 2014.",
+        "Cherry-picking a huge El Niño peak year (1998) hides the 30-year trend, and ocean heat-content measurements (ship data, then Argo floats deployed from 2000) proved Earth kept accumulating massive heat inside the oceans (>90% of total warming) right through 1998–2012 — followed by record surface heat after 2014.",
     },
     {
       id: "climate-change-science-impacts-ch-q04",

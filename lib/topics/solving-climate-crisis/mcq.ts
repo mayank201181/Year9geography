@@ -1016,7 +1016,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "singapore-green-plan-action",
-        question: "Why does Singapore pair coastal protection (Long Island) with its '30 by 30' indoor/vertical agri-tech goal under the Resilient Future pillar?",
+        question: "Why does Singapore pair coastal protection (Long Island) with its '30 by 30' indoor/vertical agri-tech goal (the original Green Plan food target, replaced in 2025 by 2035 targets) under the Resilient Future pillar?",
         options: [
           "Because indoor vertical farms physically block storm-surge waves along East Coast beaches.",
           "Because Singapore wants to export 90% of its vegetables to desert countries across Africa.",
@@ -1029,7 +1029,7 @@ export const mcqPapers: Paper[] = [
           "Long Island tackles coastal flooding; '30 by 30' tackles global food-supply shocks.",
         ],
         explanation:
-          "Climate resilience requires tackling both local physical hazards (coastal flooding via Long Island) and imported supply-chain risks (raising local nutritional output to 30% by 2030 so climate droughts abroad do not trigger severe food shortages).",
+          "Climate resilience requires tackling both local physical hazards (coastal flooding via Long Island) and imported supply-chain risks (raising local food production — originally 30% of nutritional needs by 2030, now 20% of fibre and 30% of protein by 2035 — so climate droughts abroad do not trigger severe food shortages).",
       },
       {
         id: "solving-climate-crisis-m3-q11",
@@ -1116,7 +1116,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "singapore-green-plan-action",
-        question: "How does expanding Singapore's MRT rail network to 360 km by 2030 connect systemic policy directly to individual climate action?",
+        question: "How does expanding Singapore's MRT rail network to about 360 km by the early 2030s connect systemic policy directly to individual climate action?",
         options: [
           "It bans all pedestrians from walking outdoors during tropical afternoon showers.",
           "It makes low-carbon commuting fast, affordable and convenient so individuals choose transit over cars.",
@@ -1938,7 +1938,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "singapore-green-plan-action",
-        question: "Because land-scarce Singapore imports over 90% of its food, which farming approach anchors its '30 by 30' Resilient Future food-security target?",
+        question: "Because land-scarce Singapore imports over 90% of its food, which farming approach anchored its original '30 by 30' Resilient Future food-security target (replaced in 2025 by 2035 targets)?",
         options: [
           "Clearing Bukit Timah forest to graze free-range beef cattle for local supermarkets",
           "Scaling up high-tech indoor and vertical agri-tech farms maximising yield per square metre",
@@ -1951,7 +1951,7 @@ export const mcqPapers: Paper[] = [
           "Stacking crops upward indoors multiplies yield per unit of land.",
         ],
         explanation:
-          "Singapore's '30 by 30' goal aims to produce 30% of nutritional needs locally by 2030 using space-efficient indoor and vertical agri-tech farms, buffering Singapore against climate-driven harvest shocks abroad. Clearing nature reserves or banning imports outright would harm ecosystems and threaten food supply.",
+          "Singapore's original '30 by 30' goal aimed to produce 30% of nutritional needs locally by 2030 (replaced in 2025 by targets of 20% of fibre and 30% of protein by 2035) using space-efficient indoor and vertical agri-tech farms, buffering Singapore against climate-driven harvest shocks abroad. Clearing nature reserves or banning imports outright would harm ecosystems and threaten food supply.",
       },
       {
         id: "solving-climate-crisis-m5-q16",
@@ -2092,7 +2092,7 @@ export const mcqPapers: Paper[] = [
         question: "On the Paris Agreement temperature benchmark scale, approximately how much global average warming above pre-industrial levels has Earth already reached today?",
         options: [
           "About +0.2 °C",
-          "About +1.2 °C",
+          "About +1.3 °C",
           "About +2.7 °C",
           "About +4.0 °C",
         ],
@@ -2102,7 +2102,7 @@ export const mcqPapers: Paper[] = [
           "Compare observed warming today against current 2100 pledge projections (~2.5–2.7 °C).",
         ],
         explanation:
-          "Global average temperatures have already risen by roughly +1.2 °C above pre-industrial levels — dangerously close to the 1.5 °C Paris aspiration. Selecting +2.7 °C confuses *today's* observed warming with the *projected 2100* warming under current inadequate NDC pledges (the Ambition Gap).",
+          "Global average temperatures have already risen by roughly +1.3 °C (long-term average) above pre-industrial levels — dangerously close to the 1.5 °C Paris aspiration. Selecting +2.7 °C confuses *today's* observed warming with the *projected 2100* warming under current inadequate NDC pledges (the Ambition Gap).",
       },
       {
         id: "solving-climate-crisis-m6-q03",
@@ -2289,7 +2289,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "singapore-green-plan-action",
-        question: "By expanding the MRT rail network to 360 km by 2030, what proportion of Singapore households does the Sustainable Living pillar aim to place within a 10-minute walk of a station?",
+        question: "By expanding the MRT rail network to about 360 km by the early 2030s, what proportion of Singapore households does the Sustainable Living pillar aim to place within a 10-minute walk of a station?",
         options: [
           "4 in 10 households (40%)",
           "6 in 10 households (60%)",
@@ -2302,7 +2302,7 @@ export const mcqPapers: Paper[] = [
           "A very high majority of Singapore residents will be within an easy walk of rapid rail.",
         ],
         explanation:
-          "Expanding the MRT network to 360 km aims to bring 8 in 10 households (80%) within a 10-minute walk of an MRT station by 2030, making low-carbon commuting convenient across the island. Confusing 80% with 40% or 60% understates the network's planned reach.",
+          "Expanding the MRT network to 360 km aims to bring 8 in 10 households (80%) within a 10-minute walk of an MRT station by the early 2030s, making low-carbon commuting convenient across the island. Confusing 80% with 40% or 60% understates the network's planned reach.",
       },
       {
         id: "solving-climate-crisis-m6-q13",
@@ -2451,18 +2451,18 @@ export const mcqPapers: Paper[] = [
         guideRef: "adaptation-strategies",
         question: "Which major strategic vulnerability still remains even if Singapore achieves every single domestic target in the Singapore Green Plan 2030?",
         options: [
-          "Reliance on ASEAN neighbours for ~30% clean power imports, foreign farms for ~70% of food and global CO₂ cuts to cap sea rise.",
+          "Reliance on ASEAN neighbours for ~30% clean power imports, foreign farms for most of its food and global CO₂ cuts to cap sea rise.",
           "Complete inability to build any rooftop solar panels because Singapore lacks equatorial sunlight.",
           "Total absence of public rail stations within walking distance of urban HDB residential estates.",
           "Immediate loss of all coastal freshwater storage once East Coast's Long Island project opens.",
         ],
         answerIndex: 0,
         hints: [
-          "Check the numbers: up to ~30% imported power, 30% local food (meaning ~70% still imported!) and global sea-level rise.",
+          "Check the numbers: up to ~30% imported power, local food targets that still leave most food imported and global sea-level rise.",
           "Even an exemplary small city-state remains interconnected with regional and global climate action.",
         ],
         explanation:
-          "Even if Singapore meets every 2030 target, its tiny ~735 km² area means it still relies on ASEAN cooperation for ~30% clean electricity imports, overseas farms for ~70% of food and deep global Paris cuts to stop runaway multi-metre sea-level rise. Long Island *adds* a freshwater reservoir rather than removing freshwater storage.",
+          "Even if Singapore meets every 2030 target, its tiny ~735 km² area means it still relies on ASEAN cooperation for ~30% clean electricity imports, overseas farms for most of its food and deep global Paris cuts to stop runaway multi-metre sea-level rise. Long Island *adds* a freshwater reservoir rather than removing freshwater storage.",
       },
     ],
   },

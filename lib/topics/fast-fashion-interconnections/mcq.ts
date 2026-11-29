@@ -910,7 +910,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Organic cotton eliminates hazardous synthetic pesticides (protecting soil microbes, rivers and farmers' health), yet cotton remains a thirsty crop and lower yields per hectare can require slightly more farmland unless rain-fed.",
+          "Organic cotton eliminates hazardous synthetic pesticides (protecting soil microbes, rivers and farmers' health), yet cotton remains a thirsty crop unless rain-fed, and its lower yields per hectare can require slightly more farmland.",
         hints: [
           "Think about what organic farming removes (synthetic pesticides) versus what a cotton plant still biologically needs (water and land).",
           "Unless it is rain-fed, cotton remains a water-intensive crop even without chemical sprays.",

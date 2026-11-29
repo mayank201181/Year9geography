@@ -48,7 +48,7 @@ export const practice: TopicPractice = {
       answer: { type: "number", value: 30, display: "30%" },
       solution: [
         "Singapore currently imports over 90% of its food.",
-        "The '30 by 30' target aims to produce 30% of Singapore's nutritional needs locally by 2030.",
+        "The '30 by 30' target aims to produce 30% of Singapore's nutritional needs locally by 2030 (in November 2025 it was replaced by 2035 targets of 20% of fibre and 30% of protein).",
       ],
       hints: [
         "Look closely at the first number in the name of the policy: '30 by 30'.",
@@ -582,7 +582,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "consumption-circular-economy",
           question: "In 2020, a city recycled 18% of its plastic waste; by 2025, a circular deposit-return scheme raised recycling to 45%. Calculate the percentage-point increase (how many percentage points higher).",
-          answer: { type: "number", value: 27, display: "27%" },
+          answer: { type: "number", value: 27, display: "27" },
           traps: [
             { spec: { type: "number", value: 150 }, feedback: "150% is the relative percentage increase ((45−18)/18 × 100); percentage-point increase is simply 45 − 18 = 27." },
           ],
@@ -795,7 +795,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Similarity 2: Both use Reverse Osmosis (RO) membrane filtration",
-              keywords: ["reverse osmosis", "membrane", "ro"],
+              keywords: ["reverse osmosis", "membrane", "ro membrane", "(ro)"],
             },
             {
               point: "Difference 1: Source water & energy — NEWater uses low-salt used water (lower energy) vs seawater (high energy/cost)",

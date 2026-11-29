@@ -99,7 +99,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Singapore's '30 by 30' strategy targets producing 30% of its nutritional needs locally by 2030 using less than 1% of land through high-tech vertical farms, closed-containment aquaculture and alternative proteins — not converting 30% of the island to farms.",
+          "Singapore's '30 by 30' strategy targets producing 30% of its nutritional needs locally by 2030 using less than 1% of land through high-tech vertical farms, closed-containment aquaculture and alternative proteins — not converting 30% of the island to farms. In November 2025 Singapore replaced '30 by 30' with new 2035 targets: local production of 20% of fibre (vegetables) and 30% of protein (eggs and seafood).",
         hints: [
           "Singapore currently imports over 90% of its food.",
           "Notice the two numbers in '30 by 30': a percentage of local nutritional production and a target year.",
@@ -658,9 +658,9 @@ export const mcqPapers: Paper[] = [
         guideRef: "water-management-singapore",
         question: "Which action is an example of demand-side water management in Singapore?",
         options: [
-          "Building a fifth desalination plant along the eastern coast",
+          "Building a sixth desalination plant along the eastern coast",
           "Expanding the Deep Tunnel Sewerage System to feed NEWater plants",
-          "Damming a coastal river mouth to construct a 17th freshwater reservoir",
+          "Damming a coastal river mouth to construct an 18th freshwater reservoir",
           "Using tiered water pricing and WELS efficiency ticks on household taps",
         ],
         answerIndex: 3,
@@ -1031,7 +1031,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Deposit-return schemes (like Singapore's upcoming Beverage Container Return Scheme) motivate high return rates and keep bottles uncontaminated by food waste, allowing high-grade closed-loop recycling instead of downcycling.",
+          "Deposit-return schemes (like Singapore's Beverage Container Return Scheme, launched in April 2026) motivate high return rates and keep bottles uncontaminated by food waste, allowing high-grade closed-loop recycling instead of downcycling.",
         hints: [
           "Think about contamination in mixed bins versus clean sorted bottles returned to machines.",
           "Clean, unmixed materials can be turned back into food-grade bottles repeatedly.",
@@ -1337,7 +1337,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Total national demand equals Population × Per-capita footprint, so even modest per-capita increases in electronics, transport, meat and plastics across hundreds of millions of newly affluent NEE residents add massive global demand. A frequent trap is assuming NEEs already have higher per-capita footprints than HICs, when HICs still lead per person by 4–8×.",
+          "Total national demand equals Population × Per-capita footprint, so even modest per-capita increases in electronics, transport, meat and plastics across hundreds of millions of newly affluent NEE residents add massive global demand. A frequent trap is assuming NEEs already have higher per-capita footprints than HICs, when HICs still lead per person (roughly 2× China's and 4–7× India's footprint).",
         hints: [
           "Think about the relationship: Total Footprint = Population × Per-Capita Footprint.",
           "What happens when a small per-person rise is multiplied by hundreds of millions of people?",
@@ -1714,7 +1714,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "global-food-security",
-        question: "Using typical life-cycle carbon figures per kilogram, which food item sits SECOND-highest in total emissions behind beef (~60 kg CO₂e/kg)?",
+        question: "Using typical life-cycle carbon figures per kilogram, which of these food items sits SECOND-highest in total emissions behind beef (~60 kg CO₂e/kg)?",
         options: [
           "Cheese (~21 kg CO₂e/kg)",
           "Chicken (~6 kg CO₂e/kg)",

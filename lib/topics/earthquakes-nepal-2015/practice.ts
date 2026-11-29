@@ -526,7 +526,7 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 3,
           hints: [
-            "Does EEW fire *before* the fault snaps, or milliseconds *after* it snaps?",
+            "Does EEW fire *before* the fault snaps, or seconds *after* it snaps?",
             "It wins a race between fast electronic signals and slower destructive S-waves.",
           ],
           explanation: "EEW cannot tell you before a fault breaks; it detects fast P-waves immediately *after* rupture begins and sends electronic alerts seconds ahead of the slower, damaging S-waves.",
@@ -710,7 +710,7 @@ export const practice: TopicPractice = {
             "Tool 2: Earthquake Early Warning (EEW) P-wave sensors (5–60 s notice after rupture) or GPS/strainmeters tracking crustal deformation.",
           ],
           modelAnswer:
-            "Buried tectonic faults accumulate hidden elastic stress kilometres underground and fracture suddenly without any reliable short-term trigger, making exact date-and-time forecasting scientifically impossible. Under the 'Predict' pillar, however, geologists first map historical recurrence intervals and locked seismic gaps to compute long-term 30-year probabilities for land-use planning. Second, Earthquake Early Warning networks detect fast push-pull P-waves milliseconds after rupture begins to flash automated alerts 5–60 seconds ahead of slower destructive S-waves, halting trains and gas lines.",
+            "Buried tectonic faults accumulate hidden elastic stress kilometres underground and fracture suddenly without any reliable short-term trigger, making exact date-and-time forecasting scientifically impossible. Under the 'Predict' pillar, however, geologists first map historical recurrence intervals and locked seismic gaps to compute long-term 30-year probabilities for land-use planning. Second, Earthquake Early Warning networks detect fast push-pull P-waves within seconds after rupture begins to flash automated alerts 5–60 seconds ahead of slower destructive S-waves, halting trains and gas lines.",
           markScheme: [
             { point: "Explains exact timing is impossible because buried fault rock snaps abruptly without reliable short-term precursors", keywords: ["hidden", "precursor", "abruptly", "suddenly", "no reliable"] },
             { point: "Describes long-term probability forecasting / mapping locked seismic gaps & historical intervals", keywords: ["probabilit", "seismic gap", "historical", "30-year"] },

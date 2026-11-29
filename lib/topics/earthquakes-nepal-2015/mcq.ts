@@ -1903,7 +1903,7 @@ export const mcqPapers: Paper[] = [
           "Remember how fast electronic radio warnings travel compared with slower destructive S-waves.",
           "Think about Japan's famous real-world Shinkansen safety record during the 2011 megathrust quake.",
         ],
-        explanation: "Japan's P-wave Early Warning network automatically triggered **emergency braking on 27 Shinkansen trains** seconds before destructive S-waves hit, achieving **zero derailments and zero passenger fatalities**. Claiming J-Alert warned stations hours earlier confuses real-time P-wave detection with impossible pre-rupture prediction.",
+        explanation: "Japan's P-wave Early Warning network automatically triggered **emergency braking on 27 Shinkansen trains** seconds before destructive S-waves hit, achieving **no derailed passenger trains and zero passenger fatalities**. Claiming J-Alert warned stations hours earlier confuses real-time P-wave detection with impossible pre-rupture prediction.",
       },
       {
         id: "earthquakes-nepal-2015-m6-q03",

@@ -340,13 +340,13 @@ export const morePapers: Paper[] = [
         marks: 4,
         question: "Explain why high-tech HIC engineering (such as base isolation and tuned mass dampers) is often unsuitable for rural Himalayan villages, and describe TWO low-cost 'appropriate technology' retrofits suited to LICs like Nepal.",
         hints: [
-          "Cost/affordability: Base isolators and 660-tonne dampers cost tens of millions of dollars and target tall urban skyscrapers—far beyond LIC rural incomes.",
+          "Cost/affordability: Base isolators and 660-tonne dampers cost millions of dollars and target tall urban skyscrapers—far beyond LIC rural incomes.",
           "Skills/materials: Rural mountain villages need locally available materials (timber, corrugated tin, wire mesh/bamboo) built by trained local masons.",
           "Retrofit 1: Horizontal timber or reinforced-concrete ring-beams tying masonry walls and corners together.",
           "Retrofit 2: Lightweight corrugated-iron roofs replacing heavy stone slabs, or bamboo/wire-mesh wall reinforcement.",
         ],
         modelAnswer:
-          "High-tech HIC solutions such as rubber-and-lead base-isolation bearings or 660-tonne skyscraper tuned mass dampers cost tens of millions of dollars and require specialist cranes and factories, making them completely unaffordable for low-income rural Himalayan households living in low-rise homes. Instead, appropriate technology relies on cheap, locally sourced materials that trained village masons can install easily. First, horizontal timber or reinforced-concrete ring-beams wrap around masonry walls like a belt, tying corners together so walls flex as one unit instead of peeling outward. Second, replacing heavy stone-slate roofs with lightweight corrugated-iron sheets (and reinforcing walls with wire mesh or bamboo) reduces top-heavy swaying and cuts fatal crush injuries.",
+          "High-tech HIC solutions such as rubber-and-lead base-isolation bearings or 660-tonne skyscraper tuned mass dampers cost millions of dollars and require specialist cranes and factories, making them completely unaffordable for low-income rural Himalayan households living in low-rise homes. Instead, appropriate technology relies on cheap, locally sourced materials that trained village masons can install easily. First, horizontal timber or reinforced-concrete ring-beams wrap around masonry walls like a belt, tying corners together so walls flex as one unit instead of peeling outward. Second, replacing heavy stone-slate roofs with lightweight corrugated-iron sheets (and reinforcing walls with wire mesh or bamboo) reduces top-heavy swaying and cuts fatal crush injuries.",
         markScheme: [
           { point: "Explains HIC tech is financially unaffordable and designed for tall urban skyscrapers rather than low-rise LIC rural homes", keywords: ["unaffordable", "millions", "skyscraper", "cost", "expensive"] },
           { point: "Explains appropriate technology uses cheap, locally available materials installed by trained local masons", keywords: ["locally", "local", "masons", "cheap", "affordable"] },

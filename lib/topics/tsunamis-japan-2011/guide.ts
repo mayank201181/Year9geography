@@ -460,7 +460,7 @@ When the **trough** of a tsunami reaches shore before the crest, seawater sudden
       {
         title: "Shinkansen P-Wave Auto-Braking",
         detail:
-          "Japan's UrEDAS seismic network detected P-waves seconds before S-waves on 11 March 2011 and halted 27 bullet trains travelling up to 270 km/h with zero passenger injuries or deaths.",
+          "Japan's UrEDAS seismic network detected P-waves seconds before S-waves on 11 March 2011 and halted 27 bullet trains travelling up to 300 km/h with zero passenger injuries or deaths.",
         emoji: "🚄",
       },
       {

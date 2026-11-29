@@ -134,7 +134,7 @@ export const practice: TopicPractice = {
       answerIndex: 2,
       hints: [
         "Japan's UrEDAS system detected faster P-waves seconds ahead of destructive S-waves.",
-        "Every single bullet train braked safely to a halt with zero derailments.",
+        "Every passenger bullet train braked safely to a halt with no deaths.",
       ],
       explanation:
         "Zero passengers died — P-wave early-warning sensors cut power and engaged emergency brakes automatically across all 27 Shinkansen trains before violent S-waves arrived.",
@@ -588,7 +588,7 @@ export const practice: TopicPractice = {
             "Explain two immediate responses and two long-term responses to the 2011 Tōhoku earthquake and tsunami in Japan. (4 marks)",
           hints: [
             "Immediate 1: P-wave SMS/TV alerts + automatic braking stopping all 27 Shinkansen trains with zero deaths.",
-            "Immediate 2: 100,000 SDF troops + international search-and-rescue, 2,000 heated shelters, or Kamaishi school evacuation drills.",
+            "Immediate 2: 100,000 SDF troops + international search-and-rescue, 2,000 emergency shelters, or Kamaishi school evacuation drills.",
             "Long-term 1: ~400 km of taller concrete seawalls (up to 14 m) OR relocating residential neighbourhoods uphill onto terraces.",
             "Long-term 2: S-net 150 seafloor sensors OR strict nuclear safety review and renewable energy expansion.",
           ],

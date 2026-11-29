@@ -147,7 +147,7 @@ export const mcqPapers: Paper[] = [
           "Cattle release CH₄ during digestion and anaerobic bacteria produce CH₄ in waterlogged paddy soils.",
         ],
         explanation:
-          "Cattle digestion (enteric fermentation) and anaerobic bacteria in flooded rice paddies are major human sources of methane (CH₄). Nuclear, hydro and solar generation do not emit methane during operation.",
+          "Cattle digestion (enteric fermentation) and anaerobic bacteria in flooded rice paddies are major human sources of methane (CH₄). Nuclear and solar generation emit no methane during operation, and hydroelectric reservoirs release far less methane than livestock and rice farming.",
       },
       {
         id: "climate-change-science-impacts-m1-q08",
@@ -534,7 +534,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Recall the elevation and landscape of the Maldives' ~1,200 coral atolls.",
+          "Recall the elevation and landscape of the Maldives' ~1,200 coral islands.",
           "There is almost no high ground inland for communities to retreat to.",
         ],
         explanation:
@@ -1427,20 +1427,20 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "greenhouse-effect-causes",
-        question: "Approximately what proportion of total human-caused climate warming is accounted for by CO₂ emitted from burning coal, oil and natural gas?",
+        question: "Approximately what proportion of global greenhouse gas emissions comes from burning coal, oil and natural gas?",
         options: [
-          "Under 10% of human warming",
-          "Roughly 25% of human warming",
-          "Roughly 45% of human warming",
-          "Over 75% of human warming",
+          "Under 10% of global GHG emissions",
+          "Roughly 25% of global GHG emissions",
+          "Roughly 45% of global GHG emissions",
+          "Over 75% of global GHG emissions",
         ],
         answerIndex: 3,
         hints: [
           "Fossil-fuel CO₂ is by far the dominant anthropogenic driver of modern climate change.",
-          "It accounts for more than three-quarters of total human warming.",
+          "It accounts for more than three-quarters of global greenhouse gas emissions.",
         ],
         explanation:
-          "Burning fossil fuels (coal, oil and natural gas) emits CO₂ that accounts for over 75% of human-driven warming, dwarfing natural cycles. Selecting 25% underestimates fossil fuels' dominant role relative to agriculture and deforestation.",
+          "Burning fossil fuels (coal, oil and natural gas) accounts for over 75% of global greenhouse gas emissions and nearly 90% of CO₂ emissions, making it the dominant driver of human warming. Selecting 25% underestimates fossil fuels' dominant role relative to agriculture and deforestation.",
       },
       {
         id: "climate-change-science-impacts-m4-q11",
@@ -2074,7 +2074,7 @@ export const mcqPapers: Paper[] = [
           "Roughly 12 volcanic islands with an average elevation of about 150 metres",
           "Roughly 120 mountain islands with an average elevation of about 15 metres",
           "Roughly 12,000 tundra islands with an average elevation of about 50 metres",
-          "Roughly 1,200 coral atolls with an average elevation of about 1.5 metres",
+          "Roughly 1,200 coral islands with an average elevation of about 1.5 metres",
         ],
         answerIndex: 3,
         hints: [
@@ -2082,7 +2082,7 @@ export const mcqPapers: Paper[] = [
           "Remember that 80% of its coral islands sit below 1 metre, so the overall average is just above 1 metre.",
         ],
         explanation:
-          "The Maldives comprises ~1,200 low-lying coral atolls averaging roughly 1.5 metres above sea level (with 80% under 1 m), leaving almost no elevated inland terrain for retreat. Confusing coral atolls with 150-metre volcanic islands misses why the Maldives faces existential sea-level risk.",
+          "The Maldives comprises ~1,200 low-lying coral islands (grouped into 26 atolls) averaging roughly 1.5 metres above sea level (with 80% under 1 m), leaving almost no elevated inland terrain for retreat. Confusing coral atolls with 150-metre volcanic islands misses why the Maldives faces existential sea-level risk.",
       },
       {
         id: "climate-change-science-impacts-m6-q02",
