@@ -108,7 +108,7 @@ export const guide: TopicGuide = {
         "The **one major transport exception is air freight**: flying delicate perishables (such as out-of-season berries or green beans) emits roughly **50 times more CO₂ per tonne-km** than ocean container shipping. Container ships are remarkably carbon-efficient per kilogram of food.\n\n" +
         "### Case Study: Singapore's '30 by 30' Food Resilience Goal\n" +
         "With less than 1% of its land available for farming, **Singapore imports over 90% of its food** from more than 180 countries. Diversifying import sources reduces risk, yet climate shocks, pandemics or export bans (such as Malaysia's 2022 temporary chicken export ban) can still squeeze supplies.\n\n" +
-        "In response, the Singapore Food Agency launched the **'30 by 30'** goal: building the agri-food industry's capability and capacity to sustainably produce **30% of Singapore's nutritional needs locally by 2030**. (In November 2025 the government replaced '30 by 30' with revised 2035 targets: producing 20% of the fibre and 30% of the protein Singapore consumes.) Because land is scarce, Singapore relies on high-tech agri-tech:\n" +
+        "In response, the Singapore Food Agency launched the **'30 by 30'** goal: building the agri-food industry's capability and capacity to sustainably produce **30% of Singapore's nutritional needs locally by 2030**. (In November 2025 the government replaced '30 by 30' with 2035 targets under 'Singapore Food Story 2': local farms are to supply 20% of the fibre (vegetables, beansprouts and mushrooms) and 30% of the protein (eggs and seafood) that Singapore consumes.) Because land is scarce, Singapore relies on high-tech agri-tech:\n" +
         "- **Vertical indoor farms** using hydroponics/aeroponics and LED lights to grow leafy greens year-round with up to 90% less water.\n" +
         "- **Closed-containment aquaculture** (recirculating fish tanks) protecting fish from algae blooms and oil spills.\n" +
         "- **Alternative proteins** (plant-based & precision fermentation) that require tiny footprints.",
@@ -136,7 +136,7 @@ export const guide: TopicGuide = {
         {
           title: "Evaluating Singapore's '30 by 30' Agri-Tech Strategy",
           problem:
-            "Give one advantage and one challenge of using indoor vertical farms to achieve Singapore's '30 by 30' food security target.",
+            "Give one advantage and one challenge of using indoor vertical farms to raise Singapore's local food production (the aim of '30 by 30' and of the 2035 targets that replaced it).",
           steps: [
             "Advantage: vertical farms stack crops in controlled environments, producing far higher yields per square metre with up to 90% less water and zero weather disruption.",
             "Challenge: LED grow-lights and climate control consume large amounts of electricity, raising production costs and retail prices compared with cheaper imported vegetables.",
@@ -149,7 +149,7 @@ export const guide: TopicGuide = {
         "Food security requires availability, economic/physical access, nutritious utilisation and long-term stability.",
         "Food miles measure transport distance only; total carbon footprint (life-cycle emissions) is dominated by farming methods, land-use change and livestock methane.",
         "Air-freighted foods carry a steep transport penalty (~50× higher per tonne-km than shipping), whereas sea-shipped seasonal crops have low transport emissions.",
-        "Singapore imports >90% of its food and pursues '30 by 30' via vertical farms, closed aquaculture and alternative proteins alongside diverse import sources.",
+        "Singapore imports >90% of its food and raises local production ('30 by 30', replaced in 2025 by 2035 targets of 20% of fibre and 30% of protein) via vertical farms, closed aquaculture and alternative proteins alongside diverse import sources.",
       ],
       whyItWorks:
         "Separating food miles from total life-cycle emissions stops us making 'false green' choices: a single container ship distributes its fuel across tens of thousands of tonnes of food, whereas heating a glasshouse or raising ruminant livestock burns energy or emits potent methane directly per kilogram produced.",
@@ -158,7 +158,7 @@ export const guide: TopicGuide = {
         "Think in Pillars — diagnose food insecurity by asking whether the bottleneck is physical supply (availability) or affordability (access).",
       ],
       thinkDeeper:
-        "If Singapore produces 30% of its food locally by 2030, it will still import 70%. Why does the Singapore Food Agency pair '30 by 30' with diversifying imports across >180 countries rather than aiming for 100% self-sufficiency?",
+        "Even if Singapore had met its original '30 by 30' goal (30% of nutritional needs produced locally), it would still have imported 70%. Why does the Singapore Food Agency pair local production targets with diversifying imports across >180 countries rather than aiming for 100% self-sufficiency?",
     },
     {
       id: "global-water-scarcity",
@@ -316,7 +316,7 @@ export const guide: TopicGuide = {
       { front: "Linear vs Circular Economy", back: "Linear follows 'take–make–use–dispose'; circular designs out waste and loops materials via repair, reuse, remanufacture and recycling." },
       { front: "Food security (FAO)", back: "When all people, at all times, have physical, social and economic access to sufficient, safe and nutritious food for an active, healthy life." },
       { front: "Food miles", back: "The distance food travels from producer (farm) to consumer (plate) — useful for spotting air freight, but ignores production emissions." },
-      { front: "Singapore's '30 by 30' goal", back: "Singapore Food Agency's target to build local capability to sustainably produce 30% of Singapore's nutritional needs by 2030 using agri-tech." },
+      { front: "Singapore's '30 by 30' goal", back: "Singapore Food Agency's 2019 target to build local capability to sustainably produce 30% of Singapore's nutritional needs by 2030 using agri-tech. Replaced in November 2025 by 2035 targets: 20% of fibre and 30% of protein produced locally." },
       { front: "Global freshwater distribution", back: "~97.5% of Earth's water is salty; only ~2.5% is freshwater, and less than 1% of freshwater is readily accessible in surface rivers and lakes." },
       { front: "Physical water scarcity", back: "When water demand exceeds natural renewable water supply due to arid climate, low rainfall, high evaporation or over-abstraction." },
       { front: "Economic water scarcity", back: "When physical water is present in nature, but poverty, weak infrastructure, lack of investment or conflict stop people accessing safe water." },
@@ -330,7 +330,7 @@ export const guide: TopicGuide = {
       "Calculate ecological deficit and 'Earths needed' from ecological footprint and biocapacity figures.",
       "Contrast linear ('take–make–waste') and circular economies using plastic and e-waste examples.",
       "Explain why food miles alone can mislead compared with total carbon footprint (e.g., local beef or heated greenhouses vs sea-shipped seasonal crops).",
-      "Describe Singapore's food import vulnerability (>90% imported) and evaluate its '30 by 30' agri-tech strategy.",
+      "Describe Singapore's food import vulnerability (>90% imported) and evaluate its agri-tech strategy ('30 by 30', replaced in 2025 by 2035 targets: 20% of fibre and 30% of protein produced locally).",
       "State Earth's freshwater breakdown (~97.5% ocean, ~2.5% freshwater, <1% accessible surface water).",
       "Distinguish physical water scarcity (e.g., Middle East) from economic water scarcity (e.g., DRC / Sub-Saharan Africa).",
       "Explain virtual water and how transboundary rivers (e.g., Nile/GERD) trigger upstream–downstream tension.",
@@ -398,7 +398,7 @@ export const guide: TopicGuide = {
       },
       {
         title: "Sky Greens & Vertical Farms in Lim Chu Kang",
-        detail: "Rotating hydraulic vertical towers and indoor LED hydroponic farms help Singapore grow leafy greens year-round on tiny plots toward the '30 by 30' goal.",
+        detail: "Rotating hydraulic vertical towers and indoor LED hydroponic farms help Singapore grow leafy greens year-round on tiny plots toward Singapore's local food production targets.",
         emoji: "🥬",
       },
       {
@@ -446,7 +446,7 @@ export const guide: TopicGuide = {
       { name: "Circular Economy", formula: "Design out waste → Repair, Reuse, Remanufacture, Recycle → Regenerate nature", note: "Contrasts with linear 'take–make–waste'." },
       { name: "Food Security", formula: "Availability + Economic/Physical Access + Nutritious Utilisation + Stability", note: "FAO four-pillar definition." },
       { name: "Food Miles", formula: "Distance travelled by food from farm to consumer (km or miles)", note: "Measures transport distance only — NOT full carbon footprint." },
-      { name: "Singapore '30 by 30'", formula: "Produce 30% of Singapore's nutritional needs locally by 2030", note: "Uses <1% land area via vertical farms & aquaculture." },
+      { name: "Singapore '30 by 30'", formula: "Original goal (2019): produce 30% of Singapore's nutritional needs locally by 2030", note: "Replaced in Nov 2025 by 2035 targets: 20% of fibre and 30% of protein produced locally. Uses <1% land area via vertical farms & aquaculture." },
       { name: "Earth's Accessible Freshwater", formula: "97.5% Saline · 2.5% Freshwater · <1% Accessible Surface Freshwater", note: "~69% of freshwater is frozen in glaciers/ice caps." },
       { name: "Water Stress & Scarcity", formula: "Stress < 1,700 m³/person/yr · Scarcity < 1,000 m³/person/yr", note: "Absolute scarcity < 500 m³/person/yr." },
       { name: "Virtual Water", formula: "Hidden total freshwater embedded across growing & manufacturing a good", note: "Beef ≈ 15,400 L/kg; Cotton T-shirt ≈ 2,700 L." },

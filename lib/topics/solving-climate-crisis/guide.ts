@@ -324,7 +324,7 @@ export const guide: TopicGuide = {
       },
       body:
         "### The Singapore Green Plan 2030\n\n" +
-        "Launched in 2021, the **Singapore Green Plan 2030** is a national sustainability blueprint supporting Singapore's pledge to achieve **net-zero emissions by 2050**. Notice how its pillars cleverly blend **mitigation** and **adaptation**:\n\n" +
+        "Launched in 2021, the **Singapore Green Plan 2030** is a national sustainability blueprint supporting Singapore's pledge to achieve **net-zero emissions by 2050**. Notice how its pillars cleverly blend **mitigation** and **adaptation** (the plan has five pillars; the fifth, **Green Economy**, covers green jobs, green finance and business incentives):\n\n" +
         "1. **City in Nature (Mitigation + Adaptation)**:\n" +
         "   - Planting **1 million more trees** across Singapore between 2020 and 2030 (absorbing CO₂ while shading pavements and reducing Urban Heat Island temperatures).\n" +
         "   - Expanding nature parks by 50% so every household lives within a **10-minute walk of a park**, and restoring coastal mangroves (e.g. Sungei Buloh, Pulau Ubin).\n" +
@@ -334,7 +334,7 @@ export const guide: TopicGuide = {
         "   - **Electric Vehicle (EV) transition**: Requiring **all new car and taxi registrations to be cleaner-energy models (EVs/hybrids) from 2030** (phasing out internal combustion engine vehicles by 2040), backed by **60,000 EV charging points**.\n" +
         "3. **Resilient Future — Coastal & Food Protection (Adaptation)**:\n" +
         "   - Investing **S$100 billion+** over the next century in coastal defences: **Pulau Tekong polder**, higher reclaimed land standards, **Marina Barrage** tidal gates, and the proposed **'Long Island'** project off **East Coast Park** — reclaiming ~800 hectares of raised land to shield low-lying East Coast from rising seas while enclosing a brand-new coastal freshwater reservoir and waterfront parks.\n" +
-        "   - Advancing the **'30 by 30'** agri-tech target (producing 30% of nutritional needs locally via vertical/indoor farms) to buffer global climate food shocks.\n" +
+        "   - Raising local food production via vertical/indoor farms (the original **'30 by 30'** goal was replaced in 2025 by 2035 targets: 20% of fibre and 30% of protein produced locally) to buffer global climate food shocks.\n" +
         "4. **Sustainable Living (Mitigation + Circularity)**:\n" +
         "   - Expanding the **MRT rail network to 360 km** by the early 2030s so 8 in 10 households live within 10 minutes of a station, and cutting daily waste sent to **Semakau Landfill** by **30%** by 2030.\n\n" +
         "### Evaluating Individual Action vs Systemic Action\n\n" +
@@ -343,7 +343,7 @@ export const guide: TopicGuide = {
         "- **Why individual action alone is NOT enough**: A student cannot personally switch Singapore's power stations from gas to solar, build the 360 km MRT network, levy a S$50/t carbon tax on refineries, or construct Long Island! Even if an individual lived virtually carbon-free, global emissions would barely budge without **systemic government laws, clean infrastructure and corporate supply-chain reform**.\n" +
         "- **Best Year 9 judgement**: Systemic government and corporate action is the **primary driver** needed at planetary speed and scale — while individual choices and civic pressure play a **vital supporting role** in driving adoption and political will.",
       diagram:
-        `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Singapore Green Plan 2030 four-pillar summary showing City in Nature, Energy Reset, Resilient Future and Sustainable Living">` +
+        `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Singapore Green Plan 2030 summary of four of its five pillars: City in Nature, Energy Reset, Resilient Future and Sustainable Living">` +
         `<rect width="560" height="250" rx="10" fill="var(--surface)" />` +
         `<text x="280" y="22" text-anchor="middle" font-size="13" font-weight="800" fill="var(--ink)">Singapore Green Plan 2030 → Net Zero by 2050</text>` +
         `<rect x="16" y="36" width="256" height="94" rx="8" fill="var(--surface-2)" stroke="var(--good)" stroke-width="1.5" />` +
@@ -372,10 +372,10 @@ export const guide: TopicGuide = {
         `<text x="532" y="161" text-anchor="end" font-size="8.8" font-weight="700" fill="var(--brand-2)">MITIGATION + CIRCULAR</text>` +
         `<text x="300" y="180" font-size="10" fill="var(--ink)">• Expand MRT rail network to 360 km</text>` +
         `<text x="300" y="196" font-size="10" fill="var(--ink)">• Cut waste to Semakau Landfill by 30%</text>` +
-        `<text x="300" y="212" font-size="10" fill="var(--ink)">• &lsquo;30 by 30&rsquo; local agri-tech food resilience</text>` +
+        `<text x="300" y="212" font-size="10" fill="var(--ink)">• Local agri-tech food resilience (2035 targets)</text>` +
         `<text x="300" y="227" font-size="9.2" fill="var(--ink-2)">Systemic infrastructure makes green living easy</text>` +
         `</svg>`,
-      diagramCaption: "Singapore Green Plan 2030 pairs land-smart mitigation (floating solar, MRT, EVs, carbon tax) with multi-purpose adaptation (Long Island, 1M trees, 30 by 30).",
+      diagramCaption: "Singapore Green Plan 2030 pairs land-smart mitigation (floating solar, MRT, EVs, carbon tax) with multi-purpose adaptation (Long Island, 1M trees, local food production).",
       whyItWorks:
         "Why is Singapore's **carbon tax** such an influential systemic tool compared with relying only on voluntary promises? Putting a predictable rising price on every tonne of CO₂ emitted (S$25/t → S$45/t → S$50–80/t by 2030) makes dirty energy progressively more expensive while rewarding companies that invest early in solar, efficiency and clean technology — changing entire industries at once.",
       keyPoints: [
@@ -533,7 +533,7 @@ export const guide: TopicGuide = {
       {
         topic: "Singapore Green Plan 2030",
         device: "C-E-R-S",
-        explanation: "City in Nature (1M trees), Energy Reset (2 GWp solar, EVs, carbon tax), Resilient Future (Long Island, Tekong polder, 30 by 30), Sustainable Living (360 km MRT, −30% Semakau waste).",
+        explanation: "City in Nature (1M trees), Energy Reset (2 GWp solar, EVs, carbon tax), Resilient Future (Long Island, Tekong polder, local food production), Sustainable Living (360 km MRT, −30% Semakau waste). The fifth pillar is Green Economy (green jobs and finance).",
       },
     ],
     realWorld: [

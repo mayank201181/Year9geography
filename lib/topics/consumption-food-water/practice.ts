@@ -599,7 +599,7 @@ export const practice: TopicPractice = {
           kind: "short",
           difficulty: "core",
           guideRef: "global-food-security",
-          question: "Singapore consumes roughly 540,000 tonnes of vegetables per year. If local farms currently supply 4% and reach 30% under '30 by 30', how many tonnes of vegetables would local farms supply at 30%?",
+          question: "Singapore consumes roughly 540,000 tonnes of vegetables per year. If local farms currently supply 4% and were to reach 30% (the level of the original '30 by 30' goal), how many tonnes of vegetables would local farms supply at 30%?",
           answer: { type: "number", value: 162000, display: "162000" },
           traps: [
             { spec: { type: "number", value: 21600 }, feedback: "21,600 tonnes is 4% (current supply) — calculate 30% of 540,000 instead." },

@@ -743,7 +743,7 @@ export const practice: TopicPractice = {
           question: "Explain how **two mitigation** and **two adaptation** measures in the **Singapore Green Plan 2030** respond to Singapore's geographical constraints. (4 marks)",
           hints: [
             "Link mitigation to land scarcity: ≥2 GWp rooftop & Tengeh floating solar, ASEAN clean electricity imports, EV transition (60,000 chargers), rising carbon tax, 360 km MRT.",
-            "Link adaptation to 30% low-lying coast / urban heat / >90% food imports: East Coast Long Island (~800 ha barrier + reservoir), Pulau Tekong polder, 1 million trees cooling streets, '30 by 30' agri-tech.",
+            "Link adaptation to 30% low-lying coast / urban heat / >90% food imports: East Coast Long Island (~800 ha barrier + reservoir), Pulau Tekong polder, 1 million trees cooling streets, local agri-tech food production.",
           ],
           modelAnswer:
             "Because the tiny island (~735 km²) lacks wind and large rivers, its Energy Reset deploys at least 2 GWp of solar across HDB rooftops and Tengeh Floating Solar Farm while importing clean electricity via the ASEAN Power Grid. It also cuts transport and industrial emissions by requiring 100% cleaner-energy new car registrations from 2030 (with 60,000 EV chargers) and raising its carbon tax toward S$50–80/t. For coastal resilience where 30% of land sits below 5 m, the Resilient Future pillar engineers Pulau Tekong's sand-saving polder and the proposed ~800 ha Long Island barrier-plus-reservoir off East Coast Park. Simultaneously, planting 1 million more trees cools Urban Heat Island streets while absorbing CO₂.",
@@ -757,8 +757,8 @@ export const practice: TopicPractice = {
               keywords: ["ev", "60,000", "carbon tax", "360 km", "mrt", "cleaner-energy"],
             },
             {
-              point: "Explains a coastal/food adaptation measure (Long Island ~800 ha barrier+reservoir, Pulau Tekong polder, Marina Barrage or 30 by 30).",
-              keywords: ["long island", "800 ha", "polder", "tekong", "marina barrage", "30 by 30"],
+              point: "Explains a coastal/food adaptation measure (Long Island ~800 ha barrier+reservoir, Pulau Tekong polder, Marina Barrage or local food production).",
+              keywords: ["long island", "800 ha", "polder", "tekong", "marina barrage", "30 by 30", "local food"],
             },
             {
               point: "Explains a second adaptation / dual measure (1 million more trees cooling urban heat, mangroves or sponge parks).",
@@ -1033,15 +1033,15 @@ export const practice: TopicPractice = {
         "Give a clear concluding judgement.",
       ],
       modelAnswer:
-        "Despite covering just ~735 km² with low wind speeds and no large rivers, Singapore innovates cleverly on mitigation by stacking ≥2 GWp of panels onto HDB rooftops and Tengeh Floating Solar Farm, importing clean electricity via the ASEAN Power Grid, expanding MRT lines to 360 km and steadily raising its carbon tax toward S$50–80/t alongside 100% cleaner-energy new cars from 2030. On adaptation, facing 30% low-lying coastal land below 5 m and over 90% food imports, it pairs Pulau Tekong's sand-saving polder and East Coast's multi-purpose ~800 ha Long Island (coastal defence plus freshwater reservoir) with 1 million heat-cooling trees and '30 by 30' vertical farms. However, serious constraints remain: the power grid still relies overwhelmingly on natural gas today, cross-border ASEAN imports depend on regional cooperation, and S$100B+ coastal mega-projects carry enormous long-term costs. Overall, the blueprint is remarkably well-tailored to a dense island, yet achieving net zero by 2050 depends heavily on rapid regional clean-energy imports and global emissions cuts.",
+        "Despite covering just ~735 km² with low wind speeds and no large rivers, Singapore innovates cleverly on mitigation by stacking ≥2 GWp of panels onto HDB rooftops and Tengeh Floating Solar Farm, importing clean electricity via the ASEAN Power Grid, expanding MRT lines to 360 km and steadily raising its carbon tax toward S$50–80/t alongside 100% cleaner-energy new cars from 2030. On adaptation, facing 30% low-lying coastal land below 5 m and over 90% food imports, it pairs Pulau Tekong's sand-saving polder and East Coast's multi-purpose ~800 ha Long Island (coastal defence plus freshwater reservoir) with 1 million heat-cooling trees and local vertical farms. However, serious constraints remain: the power grid still relies overwhelmingly on natural gas today, cross-border ASEAN imports depend on regional cooperation, and S$100B+ coastal mega-projects carry enormous long-term costs. Overall, the blueprint is remarkably well-tailored to a dense island, yet achieving net zero by 2050 depends heavily on rapid regional clean-energy imports and global emissions cuts.",
       markScheme: [
         {
           point: "Links specific mitigation innovations (≥2 GWp rooftop/floating solar, ASEAN imports, EVs, carbon tax, 360 km MRT) to Singapore's energy/land constraints.",
           keywords: ["2 gwp", "tengeh", "floating solar", "asean", "carbon tax", "360 km"],
         },
         {
-          point: "Links specific adaptation innovations (Long Island ~800 ha barrier+reservoir, Tekong polder, 1M trees, 30 by 30) to coastal/heat/food vulnerabilities.",
-          keywords: ["long island", "800 ha", "polder", "1 million", "30 by 30", "reservoir"],
+          point: "Links specific adaptation innovations (Long Island ~800 ha barrier+reservoir, Tekong polder, 1M trees, local food production) to coastal/heat/food vulnerabilities.",
+          keywords: ["long island", "800 ha", "polder", "1 million", "30 by 30", "local food", "reservoir"],
         },
         {
           point: "Evaluates genuine limitations/risks (heavy current natural gas dependence, cross-border import reliance, huge S$100B+ cost or scarce land).",

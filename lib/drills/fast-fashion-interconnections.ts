@@ -7,7 +7,7 @@ function roundTo(n: number, dp: number): number {
 
 const GARMENTS = [
   "cotton T-shirt", "denim jacket", "fleece hoodie", "polo shirt",
-  "summer dress", "casual jumper", "chino trousers", "linen shirt",
+  "summer dress", "casual jumper", "cotton skirt", "linen shirt",
 ] as const;
 
 const HUBS = [
@@ -288,7 +288,7 @@ export const drills: Drill[] = [
       const wearsEach = rng.pick([8, 10, 12]);
       const totalWears = cheapCount * wearsEach;
       return {
-        prompt: `${person} buys **1 durable ${garment}** (${durableCo2} kg CO₂e) worn **${totalWears} times** instead of **${cheapCount} cheap ${garment}s** (${cheapCo2} kg CO₂e each) worn **${wearsEach} times** each. How many **kg of CO₂e** are saved in total?`,
+        prompt: `${person} buys **1 durable ${garment}** (${durableCo2} kg CO₂e) worn **${totalWears} times** instead of **${cheapCount} cheap ${garment.endsWith("ss") ? garment + "es" : garment + "s"}** (${cheapCo2} kg CO₂e each) worn **${wearsEach} times** each. How many **kg of CO₂e** are saved in total?`,
         answer: { type: "number", value: savedCo2, display: `${savedCo2} kg` },
         traps: [
           { spec: { type: "number", value: totalCheap }, feedback: `${totalCheap} kg CO₂e is the total of the ${cheapCount} cheap garments — subtract the ${durableCo2} kg CO₂e of the durable garment!` },

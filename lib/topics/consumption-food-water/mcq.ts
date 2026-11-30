@@ -90,7 +90,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "warmup",
         guideRef: "global-food-security",
-        question: "What is the exact goal of Singapore's '30 by 30' food resilience plan?",
+        question: "What was the exact goal of Singapore's original '30 by 30' food resilience plan (launched in 2019)?",
         options: [
           "To build local capability to produce 30% of Singapore's nutritional needs by 2030",
           "To cut Singapore's supermarket food waste by 30% before the end of 2030",
@@ -99,7 +99,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Singapore's '30 by 30' strategy targets producing 30% of its nutritional needs locally by 2030 using less than 1% of land through high-tech vertical farms, closed-containment aquaculture and alternative proteins — not converting 30% of the island to farms. In November 2025 Singapore replaced '30 by 30' with new 2035 targets: local production of 20% of fibre (vegetables) and 30% of protein (eggs and seafood).",
+          "Singapore's '30 by 30' strategy targeted producing 30% of its nutritional needs locally by 2030 using less than 1% of land through high-tech vertical farms, closed-containment aquaculture and alternative proteins — not converting 30% of the island to farms. In November 2025 Singapore replaced '30 by 30' with new 2035 targets: local production of 20% of fibre (vegetables) and 30% of protein (eggs and seafood).",
         hints: [
           "Singapore currently imports over 90% of its food.",
           "Notice the two numbers in '30 by 30': a percentage of local nutritional production and a target year.",
@@ -390,7 +390,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "global-food-security",
-        question: "Which high-tech method under Singapore's '30 by 30' plan protects farmed fish from coastal algae blooms and oil spills?",
+        question: "Which high-tech method in Singapore's local food production drive protects farmed fish from coastal algae blooms and oil spills?",
         options: [
           "Open-sea wooden net cages anchored in busy shipping lanes",
           "Flood-irrigated lowland fields watered by monsoon canals",
@@ -1162,7 +1162,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "global-food-security",
-        question: "Why does the Singapore Food Agency pair its '30 by 30' local agri-tech target with importing from over 180 countries instead of attempting 100% local food self-sufficiency?",
+        question: "Why does the Singapore Food Agency pair its local agri-tech production targets with importing from over 180 countries instead of attempting 100% local food self-sufficiency?",
         options: [
           "With under 1% farmland, 100% self-sufficiency is infeasible, so mixing local and global sources spreads risk",
           "Global trade treaties legally prohibit island nations from producing more than 30% of their own calories",
@@ -1171,7 +1171,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Singapore's tiny land area leaves less than 1% for agriculture, making 100% self-sufficiency physically and economically unrealistic. Combining a 30% domestic agri-tech buffer with >180 import partners builds resilience; students sometimes mistakenly assume food security requires zero imports, when diversified trade is actually a key strength.",
+          "Singapore's tiny land area leaves less than 1% for agriculture, making 100% self-sufficiency physically and economically unrealistic. Combining a domestic agri-tech buffer with >180 import partners builds resilience; students sometimes mistakenly assume food security requires zero imports, when diversified trade is actually a key strength.",
         hints: [
           "Check Singapore's land constraint (<1% available for farming) and think about risk diversification.",
           "Recall the FAO definition: does a country have to grow 100% of its food to be food-secure?",
@@ -1794,7 +1794,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "global-food-security",
-        question: "In Singapore's Lim Chu Kang agri-tech zone, rotating vertical towers (such as Sky Greens) and indoor LED hydroponic farms help advance '30 by 30'. What key resource advantage do these vertical systems achieve?",
+        question: "In Singapore's Lim Chu Kang agri-tech zone, rotating vertical towers (such as Sky Greens) and indoor LED hydroponic farms help raise local food production. What key resource advantage do these vertical systems achieve?",
         options: [
           "They require zero electricity and run exclusively on seasonal monsoon winds",
           "They cultivate vast herds of pasture-fed beef cattle on rooftop lawns",
@@ -2023,7 +2023,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Just as PUB pairs Johor imports and Local Catchment with weather-independent NEWater and Desalination, the Singapore Food Agency pairs imports from >180 countries with high-tech local '30 by 30' production. Treating resilience as 'zero imports' or 'single-supplier reliance' misses the portfolio diversification logic.",
+          "Just as PUB pairs Johor imports and Local Catchment with weather-independent NEWater and Desalination, the Singapore Food Agency pairs imports from >180 countries with high-tech local production. Treating resilience as 'zero imports' or 'single-supplier reliance' misses the portfolio diversification logic.",
         hints: [
           "Think of an investment portfolio: why does Singapore avoid putting all its eggs in one basket?",
           "Look for the strategy that blends diversified global/regional sources with local high-tech resilience.",
@@ -2269,7 +2269,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Marina Barrage opened in 2008 across Marina Channel. Be careful not to confuse key Singapore dates from this unit: 1962 is the Johor Water Agreement, 1965 is Singapore's independence, and 2030 is the target year for '30 by 30' food resilience and 130 L/person/day domestic water use.",
+          "Marina Barrage opened in 2008 across Marina Channel. Be careful not to confuse key Singapore dates from this unit: 1962 is the Johor Water Agreement, 1965 is Singapore's independence, and 2030 is the target year for 130 L/person/day domestic water use (it was also the target year of the original '30 by 30' food goal).",
         hints: [
           "Keep Singapore's timeline straight: 1962 (Johor treaty), 1965 (independence), 2030 (targets).",
           "Marina Barrage is a modern 21st-century landmark opened in the late 2000s.",

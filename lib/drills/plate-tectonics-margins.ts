@@ -7,7 +7,7 @@ function clean(n: number): number {
 const REGIONS_CONSTRUCTIVE = [
   "the Mid-Atlantic Ridge near Iceland",
   "the central Atlantic seafloor",
-  "the East African Rift in Kenya",
+  "the Mid-Atlantic Ridge near the Azores",
   "the Reykjanes Ridge south of Iceland",
   "the East Pacific Rise",
   "the Red Sea spreading axis",
@@ -27,16 +27,16 @@ const REGIONS_DESTRUCTIVE = [
   "the Japan Trench east of Honshu",
   "the Sunda Trench south of Java",
   "the Peru–Chile margin bordering the Andes",
-  "the Cascadia margin off Washington State",
-  "the Mariana subduction zone in the western Pacific",
+  "the Atacama Trench off northern Chile",
+  "the Kuril–Kamchatka Trench off eastern Russia",
 ] as const;
 
 const REGIONS_COLLISION = [
   "the Indian–Eurasian margin in Nepal",
   "the Himalayan thrust belt in Tibet",
-  "the Alpine belt where Africa pushes into Europe",
+  "the Main Himalayan Thrust beneath Nepal",
   "the Karakoram Range in northern Pakistan",
-  "the Zagros collision belt in Iran",
+  "the Himalayan range on the Nepal–China border",
   "the southern margin of the Tibetan Plateau",
 ] as const;
 
@@ -281,7 +281,7 @@ export const drills: Drill[] = [
           };
         }
         const loc = rng.pick(REGIONS_COLLISION);
-        const elev = rng.int(5800, 8800);
+        const elev = rng.int(5800, 8600);
         const clue = rng.pick([
           "two buoyant continental plates crumple upward into towering fold mountains with NO active volcanoes",
           "neither plate can subduct, lifting ancient marine sediments skyward alongside fierce shallow quakes",
@@ -300,10 +300,10 @@ export const drills: Drill[] = [
         // Ask for the specific landform or volcano type given margin clues + numbers
         const pick = rng.int(0, 3);
         if (pick === 0) {
-          const depth = rng.int(6500, 10900);
+          const trenchDepth = (l: string): number => { const r: [number, number] = /Peru$/.test(l) ? [5000, 6200] : /Java/.test(l) ? [6000, 7100] : /Kuril/.test(l) ? [7000, 9500] : /Japan|Atacama/.test(l) ? [6500, 8000] : [6000, 8000]; return rng.int(r[0], r[1]); };
           const loc = rng.pick(REGIONS_DESTRUCTIVE);
           return {
-            prompt: `At **${loc}**, sonar maps a narrow V-shaped seafloor depression **${depth.toLocaleString("en-GB")} m** deep where the oceanic plate bends downward to subduct. Name this landform.`,
+            prompt: `At **${loc}**, sonar maps a narrow V-shaped seafloor depression **${trenchDepth(loc).toLocaleString("en-GB")} m** deep where the oceanic plate bends downward to subduct. Name this landform.`,
             answer: { type: "text", accept: ["ocean trench", "trench", "deep ocean trench", "oceanic trench"], display: "ocean trench" },
             hint: "Examples include the Peru-Chile and Mariana ___.",
             solution: ["Where a subducting oceanic plate bends downward into the mantle, it forms a deep **ocean trench**."],
@@ -331,7 +331,7 @@ export const drills: Drill[] = [
             solution: ["Explosive subduction eruptions build steep **composite volcanoes** (stratovolcanoes)."],
           };
         }
-        const elev = rng.int(4500, 8800);
+        const elev = rng.int(4500, 8600);
         const loc = rng.pick(REGIONS_COLLISION);
         return {
           prompt: `At **${loc}**, intense compression at **${rate} cm/year** buckles rock strata upward to **${elev.toLocaleString("en-GB")} m** above sea level without any subduction. Name these mountain landforms.`,

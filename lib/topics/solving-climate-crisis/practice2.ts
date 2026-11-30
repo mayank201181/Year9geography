@@ -532,7 +532,7 @@ export const morePapers: Paper[] = [
         hints: [
           "Identify Singapore's two distinct climate vulnerabilities: 30% low-lying coastal land (<5 m) AND >90% imported food.",
           "Detail Long Island (~800 ha raised land shielding East Coast + new coastal freshwater reservoir + 20 km parks).",
-          "Detail '30 by 30' (30% local nutritional needs by 2030 via indoor/vertical farms).",
+          "Detail the food target (originally '30 by 30': 30% of nutritional needs produced locally by 2030 via indoor/vertical farms; replaced in 2025 by 2035 targets).",
           "Synthesise why both build resilience against physical and supply-chain climate shocks.",
         ],
         modelAnswer:
@@ -547,7 +547,7 @@ export const morePapers: Paper[] = [
             keywords: ["reservoir", "20 km", "parks", "freshwater"],
           },
           {
-            point: "Explains '30 by 30' addressing >90% food-import dependence by producing 30% of nutritional needs locally via indoor/vertical farms.",
+            point: "Explains the local food target (originally '30 by 30') addressing >90% food-import dependence by producing more of Singapore's food locally via indoor/vertical farms.",
             keywords: ["90%", "30%", "nutritional", "vertical", "indoor"],
           },
           {
@@ -555,7 +555,7 @@ export const morePapers: Paper[] = [
             keywords: ["harvest shocks", "supply", "droughts", "abroad", "unavoidable"],
           },
         ],
-        commonError: "Classifying '30 by 30' vertical farming as a pure emissions-cutting mitigation measure instead of food-security adaptation buffering foreign climate harvest shocks.",
+        commonError: "Classifying local vertical farming as a pure emissions-cutting mitigation measure instead of food-security adaptation buffering foreign climate harvest shocks.",
       },
       {
         id: "solving-climate-crisis-p4-q08",
@@ -640,22 +640,22 @@ export const morePapers: Paper[] = [
         question: "'For a tiny, trade-dependent city-state like Singapore, domestic climate action under the Green Plan 2030 is pointless unless major global emitters cut greenhouse gases first.' Evaluate this statement with reference to specific Green Plan pillars and international cooperation.",
         hints: [
           "Open with a clear balanced stance: disagree that domestic action is pointless, while acknowledging Singapore still relies heavily on global cuts.",
-          "Point 1 (Local adaptation necessity): Resilient Future (S$100B+ budget, Pulau Tekong polder, ~800 ha Long Island, '30 by 30') & City in Nature (1M trees) protect Singapore *now* regardless of other nations.",
+          "Point 1 (Local adaptation necessity): Resilient Future (S$100B+ budget, Pulau Tekong polder, ~800 ha Long Island, local food production) & City in Nature (1M trees) protect Singapore *now* regardless of other nations.",
           "Point 2 (Direct domestic co-benefits): cleaner urban air (2030 EVs, 360 km MRT), cooler streets, 30% less Semakau Landfill waste and water security.",
           "Point 3 (Regional & diplomatic leadership): ASEAN Power Grid (~30% clean power imports), replicable dense-city blueprint and credible COP voice.",
           "Point 4 (Acknowledge the real constraint): Singapore's tiny ~735 km² emissions cannot stop global warming alone — unchecked 2.5–3 °C warming would threaten coastal limits.",
           "Conclude with a crisp synthesis linking local action, regional ASEAN grids and global COP diplomacy.",
         ],
         modelAnswer:
-          "I strongly disagree that domestic action is pointless: even though Singapore cannot halt global warming single-handedly, the Green Plan 2030 delivers urgent local protection, major everyday co-benefits and regional leadership. First, adaptation pillars protect Singapore immediately no matter what major emitters do — defending the 30% of land below 5 m via a S$100B+ budget, Pulau Tekong's polder and East Coast's ~800 ha Long Island (barrier plus freshwater reservoir), cooling Urban Heat Island streets with 1 million more trees, and buffering foreign harvest shocks through '30 by 30' vertical farms. Second, domestic mitigation brings direct local quality-of-life gains: requiring 100% cleaner-energy new cars from 2030 (with 60,000 EV chargers) and expanding MRT rail to 360 km slashes toxic street exhaust, while cutting waste to Semakau Landfill by 30% conserves scarce offshore landfill space. Third, pioneering ≥2 GWp rooftop/Tengeh floating solar, a rising S$50–80/t carbon tax and ~30% ASEAN Power Grid clean imports turns Singapore into a testbed for dense tropical cities and strengthens its credibility when pushing major emitters at COP summits. Nevertheless, the statement contains one vital truth: because tiny ~735 km² Singapore produces a minuscule fraction of planetary CO₂, if major HIC and NEE emitters fail to close the Paris ambition gap, unchecked 2.5–3 °C warming and multi-metre sea-level rise could eventually overwhelm even S$100B+ sea walls. Overall, domestic Green Plan action is far from pointless — it safeguards Singapore's survival and air quality today while strengthening the regional ASEAN and international COP cooperation needed for long-term safety.",
+          "I strongly disagree that domestic action is pointless: even though Singapore cannot halt global warming single-handedly, the Green Plan 2030 delivers urgent local protection, major everyday co-benefits and regional leadership. First, adaptation pillars protect Singapore immediately no matter what major emitters do — defending the 30% of land below 5 m via a S$100B+ budget, Pulau Tekong's polder and East Coast's ~800 ha Long Island (barrier plus freshwater reservoir), cooling Urban Heat Island streets with 1 million more trees, and buffering foreign harvest shocks through local vertical farms. Second, domestic mitigation brings direct local quality-of-life gains: requiring 100% cleaner-energy new cars from 2030 (with 60,000 EV chargers) and expanding MRT rail to 360 km slashes toxic street exhaust, while cutting waste to Semakau Landfill by 30% conserves scarce offshore landfill space. Third, pioneering ≥2 GWp rooftop/Tengeh floating solar, a rising S$50–80/t carbon tax and ~30% ASEAN Power Grid clean imports turns Singapore into a testbed for dense tropical cities and strengthens its credibility when pushing major emitters at COP summits. Nevertheless, the statement contains one vital truth: because tiny ~735 km² Singapore produces a minuscule fraction of planetary CO₂, if major HIC and NEE emitters fail to close the Paris ambition gap, unchecked 2.5–3 °C warming and multi-metre sea-level rise could eventually overwhelm even S$100B+ sea walls. Overall, domestic Green Plan action is far from pointless — it safeguards Singapore's survival and air quality today while strengthening the regional ASEAN and international COP cooperation needed for long-term safety.",
         markScheme: [
           {
             point: "States a clear balanced stance disagreeing that domestic action is pointless while recognising reliance on global cuts.",
             keywords: ["disagree", "single-handedly", "urgent", "leadership"],
           },
           {
-            point: "Explains immediate local adaptation value regardless of global cuts (30% land <5 m, S$100B+, Long Island ~800 ha + reservoir, Tekong polder, 1M trees or '30 by 30').",
-            keywords: ["long island", "100b", "polder", "1 million", "30 by 30", "reservoir"],
+            point: "Explains immediate local adaptation value regardless of global cuts (30% land <5 m, S$100B+, Long Island ~800 ha + reservoir, Tekong polder, 1M trees or local food production).",
+            keywords: ["long island", "100b", "polder", "1 million", "30 by 30", "local food", "reservoir"],
           },
           {
             point: "Explains direct domestic co-benefits of mitigation (cleaner urban air from 2030 EVs/60,000 chargers/360 km MRT, conserving Semakau Landfill via 30% waste cut).",

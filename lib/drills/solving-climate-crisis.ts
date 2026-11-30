@@ -457,9 +457,9 @@ export const drills: Drill[] = [
             why: "Coastal barriers defend low-lying Singapore (<5 m) from sea-level rise (Resilient Future → adaptation).",
           },
           {
-            text: `Building an indoor vertical agri-tech farm in ${dist} toward Singapore's 30 by 30 food goal`,
+            text: `Building an indoor vertical agri-tech farm in ${dist} to raise Singapore's local food production`,
             ans: "adaptation",
-            why: "Local '30 by 30' food resilience adapts Singapore against climate-driven global harvest shocks (adaptation).",
+            why: "Local food resilience adapts Singapore against climate-driven global harvest shocks (adaptation).",
           },
           {
             text: `Planting ${rng.int(12, 65)},000 native canopy trees across parks and streets in ${dist}`,

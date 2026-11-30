@@ -78,7 +78,7 @@ const SVG_TSUNAMI = `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/sv
   <path d="M 24 206 L 330 206 L 474 142 L 536 142 L 536 232 L 24 232 Z" fill="var(--surface-2)" stroke="var(--ink)" stroke-width="2"/>
   <!-- Deep ocean annotations -->
   <text x="150" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Deep Ocean</text>
-  <text x="150" y="80" text-anchor="middle" font-size="11" fill="var(--ink-2)">Depth: 4,000 m</text>
+  <text x="150" y="80" text-anchor="middle" font-size="11" fill="var(--ink-2)">Depth: ~5,000 m</text>
   <text x="150" y="96" text-anchor="middle" font-size="11" fill="var(--ink-2)">Speed: 800 km/h · Height: ~1 m</text>
   <!-- Direction arrow -->
   <line x1="88" y1="154" x2="210" y2="154" stroke="var(--brand)" stroke-width="2.5"/>

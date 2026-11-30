@@ -63,7 +63,7 @@ export const extras: TopicExtras = {
         `<line x1="60" y1="75" x2="520" y2="75" stroke="var(--line)" stroke-dasharray="3 3" />` +
         `<text x="52" y="189" text-anchor="end" font-size="10" fill="var(--ink-2)">315</text>` +
         `<text x="52" y="134" text-anchor="end" font-size="10" fill="var(--ink-2)">370</text>` +
-        `<text x="52" y="79" text-anchor="end" font-size="10" font-weight="800" fill="var(--bad)">420</text>` +
+        `<text x="52" y="79" text-anchor="end" font-size="10" font-weight="800" fill="var(--bad)">425</text>` +
         `<text x="20" y="128" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink-2)" transform="rotate(-90 20 128)">CO₂ (ppm)</text>` +
         `<polyline points="72,186 84,180 94,185 108,177 120,182 134,173 146,178 162,167 174,173 190,160 202,166 218,152 230,159 248,144 260,151 278,135 292,143 310,126 324,134 344,116 358,124 378,105 392,113 412,94 426,102 448,83 462,92 484,71 498,79 514,62" fill="none" stroke="var(--bad)" stroke-width="2.4" />` +
         `<circle cx="72" cy="186" r="4" fill="var(--brand)" />` +

@@ -2278,7 +2278,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Notice this exact same percentage also appears in Singapore's '30 by 30' food target and ASEAN clean-power import share!",
+          "Notice this exact same percentage also appears in Singapore's original '30 by 30' food target and ASEAN clean-power import share!",
           "Aiming to extend the lifespan of Singapore's only offshore landfill.",
         ],
         explanation:

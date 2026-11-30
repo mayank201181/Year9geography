@@ -393,7 +393,7 @@ export const drills: Drill[] = [
           { p: "protect", desc: "installing automatic seismic gas shut-off valves and shatterproof glass" },
           { p: "prepare", desc: "running nationwide 'Drop, Cover, Hold On' drills on Disaster Prevention Day" },
           { p: "prepare", desc: "packing a 72-hour household grab-bag with water, whistle, torch, and first-aid kit" },
-          { p: "prepare", desc: "strapping heavy bookshelves and water heaters securely to wall studs" },
+          { p: "prepare", desc: "publishing earthquake evacuation-route maps and assembly points for every household" },
           { p: "prepare", desc: "training local community first-aid volunteers and agreeing family meeting points" },
         ];
         const chosen = rng.pick(items);

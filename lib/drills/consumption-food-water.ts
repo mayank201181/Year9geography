@@ -189,7 +189,7 @@ export const drills: Drill[] = [
         const local = Math.round(demand * 0.3);
         const crop = rng.pick(["leafy greens", "eggs", "farmed fish", "bean sprouts", "mushrooms", "herbs"]);
         return {
-          prompt: `A district consumes **${demand.toLocaleString("en-US")} tonnes** of ${crop} per year. Under Singapore's **'30 by 30'** target (30% local production), how many tonnes must local agri-tech farms produce?`,
+          prompt: `A district consumes **${demand.toLocaleString("en-US")} tonnes** of ${crop} per year. Under Singapore's original **'30 by 30'** target (30% local production; replaced in 2025 by new 2035 targets), how many tonnes would local agri-tech farms need to produce?`,
           answer: { type: "number", value: local, display: String(local) },
           solution: [
             `30% of ${demand} = 0.30 × ${demand} = ${local} tonnes.`,
