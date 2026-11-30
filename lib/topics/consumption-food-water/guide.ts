@@ -108,7 +108,7 @@ export const guide: TopicGuide = {
         "The **one major transport exception is air freight**: flying delicate perishables (such as out-of-season berries or green beans) emits roughly **50 times more CO₂ per tonne-km** than ocean container shipping. Container ships are remarkably carbon-efficient per kilogram of food.\n\n" +
         "### Case Study: Singapore's '30 by 30' Food Resilience Goal\n" +
         "With less than 1% of its land available for farming, **Singapore imports over 90% of its food** from more than 180 countries. Diversifying import sources reduces risk, yet climate shocks, pandemics or export bans (such as Malaysia's 2022 temporary chicken export ban) can still squeeze supplies.\n\n" +
-        "In response, the Singapore Food Agency launched the **'30 by 30'** goal: building the agri-food industry's capability and capacity to sustainably produce **30% of Singapore's nutritional needs locally by 2030**. Because land is scarce, Singapore relies on high-tech agri-tech:\n" +
+        "In response, the Singapore Food Agency launched the **'30 by 30'** goal: building the agri-food industry's capability and capacity to sustainably produce **30% of Singapore's nutritional needs locally by 2030**. (In November 2025 the government replaced '30 by 30' with revised 2035 targets: producing 20% of the fibre and 30% of the protein Singapore consumes.) Because land is scarce, Singapore relies on high-tech agri-tech:\n" +
         "- **Vertical indoor farms** using hydroponics/aeroponics and LED lights to grow leafy greens year-round with up to 90% less water.\n" +
         "- **Closed-containment aquaculture** (recirculating fish tanks) protecting fish from algae blooms and oil spills.\n" +
         "- **Alternative proteins** (plant-based & precision fermentation) that require tiny footprints.",
@@ -202,7 +202,7 @@ export const guide: TopicGuide = {
             "Beef virtual water = 0.25 × 15,400 = 3,850 L.",
             "Rice virtual water = 0.2 × 2,500 = 500 L.",
             "Coffee virtual water = 140 L.",
-            "Total virtual water = 3,850 + 500 + 140 = 4,490 litres (nearly 32 days of direct Singapore household tap use!).",
+            "Total virtual water = 3,850 + 500 + 140 = 4,490 litres (nearly 32 days of one Singapore resident's direct tap use!).",
           ],
           answer: "4,490 litres.",
           yourTurn: {

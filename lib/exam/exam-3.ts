@@ -74,7 +74,7 @@ const SVG_VIRTUAL_WATER = `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2
   <rect x="450" y="193" width="60" height="5" rx="2" fill="var(--good)" fill-opacity="0.9"/>
   <text x="480" y="186" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">290 L</text>
   <text x="480" y="216" text-anchor="middle" font-size="10" font-weight="600" fill="var(--ink-2)">1 kg Potatoes</text>
-  <text x="305" y="236" text-anchor="middle" font-size="10" fill="var(--ink-2)">Source: Global Water Footprint Network estimates</text>
+  <text x="305" y="236" text-anchor="middle" font-size="10" fill="var(--ink-2)">Source: Water Footprint Network estimates</text>
 </svg>`;
 
 const SVG_SG_TAPS = `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Horizontal bar chart of Singapore's planned 2060 water supply share: NEWater 55%, Desalinated Water 30%, Local Catchment and Imported 15%">
@@ -342,7 +342,7 @@ export const paper: ExamPaper = {
       topicId: "consumption-food-water",
       guideRef: "global-food-security",
       question:
-        "Singapore currently imports over `90%` of its food. Under its **\"30 by 30\"** agri-tech food security goal, what percentage of its nutritional needs does Singapore aim to produce locally by `2030`?",
+        "Singapore currently imports over `90%` of its food. Under its **\"30 by 30\"** agri-tech food security goal (set in 2019 and replaced in November 2025 by new 2035 targets), what percentage of its nutritional needs did Singapore aim to produce locally by `2030`?",
       answer: {
         type: "number",
         value: 30,
@@ -359,7 +359,7 @@ export const paper: ExamPaper = {
         },
       ],
       solution: [
-        "The '30 by 30' goal aims to build Singapore's agri-food industry capability to sustainably produce **30%** of its nutritional needs locally by **2030**.",
+        "The '30 by 30' goal (2019) aimed to build Singapore's agri-food industry capability to sustainably produce **30%** of its nutritional needs locally by **2030**. In November 2025 it was replaced by 2035 targets: 20% of fibre (vegetables, mushrooms) and 30% of protein (eggs, seafood) produced locally.",
       ],
       commonError: "Confusing the target local share (30%) with the remaining imported share (70%).",
       hints: [

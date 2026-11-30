@@ -553,7 +553,7 @@ export const drills: Drill[] = [
         };
       }
 
-      const totalDemand = rng.pick([200, 250, 400, 500, 800]);
+      const totalDemand = rng.pick([200, 300, 400, 500, 800]);
       const pct = rng.pick([20, 24, 28, 30, 32, 36, 40, 45, 50, 60, 75, 80]);
       const geoOutput = Math.round((totalDemand * pct) / 100);
       const town = rng.pick(["Reykjavik East", "Akureyri", "Rotorua", "Taupo", "Hveragerdi"]);

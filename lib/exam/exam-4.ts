@@ -314,14 +314,14 @@ export const paper: ExamPaper = {
       question:
         "Why is Singapore investing heavily in high-tech indoor vertical farms and closed-containment aquaculture?",
       options: [
-        "To expand local food production toward 30 by 30 and cushion global import shocks.",
+        "To expand local food production and cushion global import shocks.",
         "To clear its central rainforest reserves so traditional cattle ranches can expand.",
         "To export millions of tonnes of cheap wheat to landlocked European countries.",
         "To replace all four water taps with untreated rainwater collected from farm roofs.",
       ],
       answerIndex: 0,
       explanation:
-        "Because Singapore has less than 1% of its land available for farming and imports over 90% of its food, vertical agri-tech farms maximise yields per square metre with minimal water, helping meet the '30 by 30' goal and reducing vulnerability to global supply disruptions.",
+        "Because Singapore has less than 1% of its land available for farming and imports over 90% of its food, vertical agri-tech farms maximise yields per square metre with minimal water, helping meet local production targets (the original '30 by 30' goal was replaced in 2025 by 2035 targets of 20% of fibre and 30% of protein) and reducing vulnerability to global supply disruptions.",
       hints: [
         "Think about Singapore's severe land scarcity and heavy reliance on imported food.",
         "How do vertical farms stack crops upward to overcome limited land?",

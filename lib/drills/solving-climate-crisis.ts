@@ -276,7 +276,7 @@ export const drills: Drill[] = [
       }
 
       // Tier 3: Hybrid coastal defence cost-saving percentage (exact integer %)
-      const wallPerKm = rng.pick([10, 12, 15, 20, 25]);
+      const wallPerKm = rng.pick([10, 12, 15, 20, 30]);
       const savePct = rng.pick([20, 25, 30, 40]);
       // Make hybridPerKm exact integer
       const validSave = wallPerKm === 12 ? 25 : wallPerKm === 15 ? 20 : savePct;
@@ -371,7 +371,7 @@ export const drills: Drill[] = [
       // Tier 3: Compound 5-year Paris ratchet
       const base = rng.pick([200, 400, 500, 600, 800, 1000]);
       const r1 = rng.pick([10, 20, 25, 30, 40]);
-      const r2 = rng.pick([20, 25, 30, 40, 50]);
+      const r2 = rng.pick([20, 30, 40, 50]);
       const mid = roundTo(base * (1 - r1 / 100), 1);
       const fin = roundTo(mid * (1 - r2 / 100), 1);
       const totalPct = roundTo(((base - fin) / base) * 100, 1);

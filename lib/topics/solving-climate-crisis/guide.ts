@@ -219,7 +219,7 @@ export const guide: TopicGuide = {
       heading: "Global Cooperation: COP & the Paris Agreement",
       discovery: {
         problem:
-          "Imagine 195 factories share a single freshwater lake. Cleaning up costs each factory millions, while dumping waste is cheap. If 194 factories install clean filters, yet the 3 biggest factories refuse so they can undercut competitors on price, what happens to the lake — and how can the 195 factories ever get everyone to cooperate?",
+          "Imagine 195 factories share a single freshwater lake. Cleaning up costs each factory millions, while dumping waste is cheap. If 192 factories install clean filters, yet the 3 biggest factories refuse so they can undercut competitors on price, what happens to the lake — and how can the 195 factories ever get everyone to cooperate?",
         idea:
           "Earth's atmosphere is a **global commons**: CO₂ mixes evenly worldwide regardless of which country's chimney emitted it. Without global agreements, individual countries face the **free-rider temptation** — hoping others bear the cost of cutting emissions while they keep burning cheap fossil fuels. That is why annual **UN COP** summits and the **Paris Agreement (2015)** exist!",
       },
@@ -336,7 +336,7 @@ export const guide: TopicGuide = {
         "   - Investing **S$100 billion+** over the next century in coastal defences: **Pulau Tekong polder**, higher reclaimed land standards, **Marina Barrage** tidal gates, and the proposed **'Long Island'** project off **East Coast Park** — reclaiming ~800 hectares of raised land to shield low-lying East Coast from rising seas while enclosing a brand-new coastal freshwater reservoir and waterfront parks.\n" +
         "   - Advancing the **'30 by 30'** agri-tech target (producing 30% of nutritional needs locally via vertical/indoor farms) to buffer global climate food shocks.\n" +
         "4. **Sustainable Living (Mitigation + Circularity)**:\n" +
-        "   - Expanding the **MRT rail network to 360 km** by 2030 so 8 in 10 households live within 10 minutes of a station, and cutting daily waste sent to **Semakau Landfill** by **30%** by 2030.\n\n" +
+        "   - Expanding the **MRT rail network to 360 km** by the early 2030s so 8 in 10 households live within 10 minutes of a station, and cutting daily waste sent to **Semakau Landfill** by **30%** by 2030.\n\n" +
         "### Evaluating Individual Action vs Systemic Action\n\n" +
         "Can everyday choices by Year 9 students solve climate change, or must governments and corporations lead?\n" +
         "- **Value of individual action**: Taking the MRT/walking, setting air-con to 25 °C, cutting food waste, eating more plant-based meals, flying less and buying fewer fast-fashion items directly lower personal carbon footprints, build public demand for green businesses and signal voters' priorities to leaders.\n" +

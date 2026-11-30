@@ -44,7 +44,7 @@ export const extras: TopicExtras = {
   bonusDiagrams: [
     {
       title: "P-Waves vs S-Waves & Earthquake Early Warning Race",
-      caption: "Fast P-waves (~6.0 km/s) trigger sensors milliseconds after rupture; radio alerts travel near light speed, beating slower destructive S-waves (~3.5 km/s) by 5–60 seconds.",
+      caption: "Fast P-waves (~6.0 km/s) trigger sensors within seconds of rupture; radio alerts travel near light speed, beating slower destructive S-waves (~3.5 km/s) by 5–60 seconds.",
       svg:
         `<svg viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram comparing fast P-waves triggering an electronic early warning signal ahead of slower destructive S-waves arriving at a city">` +
         `<rect x="0" y="0" width="560" height="220" rx="10" fill="var(--surface)"/>` +

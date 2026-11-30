@@ -303,7 +303,7 @@ export const guide: TopicGuide = {
         "Divide by Old, Check Sign — doubling (e.g., 50 → 100) is +100%, while halving (100 → 50) is −50%.",
       ],
       thinkDeeper:
-        "If five garment workers earn $110, $115, $120, $125 and a factory director earns $3,030 per month, calculate both the mean and the median salary. Which average gives a more honest picture of typical worker pay, and why?",
+        "If four garment workers earn $110, $115, $120, $125 and a factory director earns $3,030 per month, calculate both the mean and the median salary. Which average gives a more honest picture of typical worker pay, and why?",
     },
   ],
   learn: {

@@ -444,7 +444,7 @@ export const drills: Drill[] = [
 
       // Tier 3: Appropriate LIC retrofit vs HIC engineering cost-effectiveness comparison
       const budgetM = rng.pick([6, 9, 12, 15, 18, 24, 30]);
-      const hicUnitM = rng.pick([1.5, 2, 3]);
+      const hicUnitM = rng.pick([1.5, 3]);
       const licCostK = rng.pick([2, 3, 4, 5, 6]);
       const hicCount = clean(budgetM / hicUnitM);
       const licCount = clean((budgetM * 1000) / licCostK);

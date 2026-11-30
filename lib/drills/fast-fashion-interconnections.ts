@@ -67,7 +67,7 @@ export const drills: Drill[] = [
       if (rng.bool(0.5)) {
         const containers = rng.int(2, 6);
         const shirtsPerContainer = rng.pick([20000, 25000, 40000, 50000]);
-        const freightPerContainer = rng.pick([2000, 2500, 3000, 4000, 5000]);
+        const freightPerContainer = rng.pick([2000, 3000, 4000, 5000, 6000]);
         // Ensure clean cents per garment: freightPerContainer / shirtsPerContainer * 100
         const cents = roundTo((freightPerContainer / shirtsPerContainer) * 100, 1);
         return {
@@ -353,7 +353,7 @@ export const drills: Drill[] = [
 
       if (tier === 2) {
         // Percentage increase or decrease (exact clean integer or 0.5)
-        const oldVal = rng.pick([20, 25, 40, 50, 60, 80, 100, 120, 200]);
+        const oldVal = rng.pick([20, 40, 50, 60, 80, 100, 120, 200]);
         const isInc = rng.bool(0.5);
         const pct = isInc ? rng.pick([10, 15, 20, 25, 30, 40, 50, 60, 75, 80, 100]) : rng.pick([10, 15, 20, 25, 30, 40, 50, 60, 75, 80]);
         const change = roundTo((oldVal * pct) / 100, 1);

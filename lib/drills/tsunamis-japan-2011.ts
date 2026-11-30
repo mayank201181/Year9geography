@@ -67,7 +67,7 @@ export const drills: Drill[] = [
       if (tier === 2) {
         if (rng.bool()) {
           const vMs = rng.pick([
-            10, 20, 25, 30, 40, 50, 60, 70, 75, 80, 90, 100, 120, 140, 150, 160, 180, 200, 220, 250,
+            10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 150, 160, 180, 200, 220, 250,
           ]);
           const depth = Math.round((vMs * vMs) / 10);
           const vKmh = Math.round(vMs * 3.6);

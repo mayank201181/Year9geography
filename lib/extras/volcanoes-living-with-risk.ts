@@ -1,7 +1,7 @@
 import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
-  hook: "Mount Merapi sits less than a two-hour flight from Singapore — and over 1.3 million people live within 25 km of its steaming summit. How can the same fiery mountain be both a deadly hazard and a life-giving source of wealth?",
+  hook: "Mount Merapi sits about a two-hour flight from Singapore — and over 1.3 million people live within 25 km of its steaming summit. How can the same fiery mountain be both a deadly hazard and a life-giving source of wealth?",
   didYouKnow: [
     "Mauna Loa in Hawaii rises more than 9,170 m from the Pacific ocean floor — taller than Mount Everest from base to summit — yet its basaltic slopes average only about 6°!",
     "In 1973, residents of Heimaey in Iceland pumped more than 6 million cubic metres of cold seawater onto an advancing lava flow for five months, successfully solidifying a rock dam that saved their vital fishing harbour.",
@@ -60,8 +60,8 @@ export const extras: TopicExtras = {
     },
   ],
   history: {
-    title: "Mount Pinatubo (1991): The Forecast That Saved 20,000 Lives",
+    title: "Mount Pinatubo (1991): The Forecast That Saved Thousands of Lives",
     story:
-      "Mount Pinatubo in the Philippines had been quietly forested for nearly 500 years when villagers felt sudden small earthquakes and smelled sharp sulphur steam in April 1991. A rapid-response team of Philippine (PHIVOLCS) and USGS volcanologists rushed seismometers, tiltmeters, and gas spectrometers onto the jungle flanks. Over eight tense weeks, SO₂ emissions jumped tenfold to 5,000 tonnes/day, harmonic tremors intensified, and a viscous lava dome squeezed into the crater — then SO₂ suddenly plunged as the vent plugged shut. Recognising the classic sign of trapped explosive pressure, scientists convinced authorities to evacuate more than 60,000 people and two airbases just 48 hours before the second-largest volcanic eruption of the 20th century blasted a 35 km ash column into the sky on 15 June 1991. Although Typhoon Yunya tragically caused ~850 deaths through wet-ash roof collapses and lahars, scientific monitoring prevented an estimated 20,000+ fatalities — proving that prediction paired with bold evacuation transforms volcanic risk.",
+      "Mount Pinatubo in the Philippines had been quietly forested for nearly 500 years when villagers felt sudden small earthquakes and smelled sharp sulphur steam in April 1991. A rapid-response team of Philippine (PHIVOLCS) and USGS volcanologists rushed seismometers, tiltmeters, and gas spectrometers onto the jungle flanks. Over eight tense weeks, SO₂ emissions jumped tenfold to 5,000 tonnes/day, harmonic tremors intensified, and a viscous lava dome squeezed into the crater — then SO₂ suddenly plunged as the vent plugged shut. Recognising the classic sign of trapped explosive pressure, scientists convinced authorities to evacuate more than 60,000 people and two airbases just 48 hours before the second-largest volcanic eruption of the 20th century blasted a 35 km ash column into the sky on 15 June 1991. Although Typhoon Yunya tragically caused ~850 deaths through wet-ash roof collapses and lahars, scientific monitoring prevented an estimated 5,000 to 20,000 fatalities — proving that prediction paired with bold evacuation transforms volcanic risk.",
   },
 };

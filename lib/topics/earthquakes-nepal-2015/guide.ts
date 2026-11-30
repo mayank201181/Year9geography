@@ -121,7 +121,7 @@ export const guide: TopicGuide = {
         "Always check whether a question asks for **amplitude** (powers of 10) or **energy** (powers of ≈ 31.6 / 32)!",
       ],
       thinkDeeper:
-        "Fast P-waves travel through crust at ~6 km/s while destructive S-waves travel at ~3.5 km/s. If a seismometer sits directly above an earthquake epicentre 140 km away from a city, how many seconds of advance electronic warning can an Earthquake Early Warning system flash to residents before the S-waves arrive?",
+        "Fast P-waves travel through crust at ~6 km/s while destructive S-waves travel at ~3.5 km/s. If a seismometer sits at an earthquake's epicentre 140 km away from a city, how many seconds of advance electronic warning can an Earthquake Early Warning system flash to residents before the S-waves arrive?",
     },
 
     // =========================================================================
@@ -148,7 +148,7 @@ export const guide: TopicGuide = {
         "|---|---|\n" +
         "| **≈ 9,000 people killed** (~8,964) and **≈ 22,000 injured** | **Avalanches on Mount Everest** (killing ~19–22 climbers at Base Camp) and a catastrophic ice-rock avalanche burying **Langtang Valley** village (~250+ dead/missing) |\n" +
         "| **≈ 3.5 million people made homeless** (>600,000 homes destroyed; ~288,000 damaged) | **Thousands of landslides** blocked steep mountain roads and dammed the **Kali Gandaki River**, cutting off remote villages from rescue and creating flood risks |\n" +
-        "| Unreinforced brick/mud-mortar buildings and **UNESCO heritage sites** collapsed (**Dharahara Tower**, Kathmandu **Durbar Square**, Patan & Bhaktapur temples) | Severe **economic loss of ≈ US$5 billion** (≈ 25–35% of Nepal's entire annual GDP) |\n" +
+        "| Unreinforced brick/mud-mortar buildings and historic landmarks, including **UNESCO heritage sites**, collapsed (**Dharahara Tower**, Kathmandu **Durbar Square**, Patan & Bhaktapur temples) | Severe **economic loss of ≈ US$5 billion** (≈ 25–35% of Nepal's entire annual GDP) |\n" +
         "| **> 7,000 schools** and **1,000+ health facilities** destroyed/damaged; power, water & phone networks knocked out; Kathmandu airport briefly closed | Collapse in **tourism revenue** (~800,000 tourists/year vital to jobs), buried rice harvests before the monsoon, **food/water shortages**, and sanitation/disease risks in crowded tent camps |",
       diagram:
         `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nepal 2015 Gorkha earthquake schematic showing Indian-Eurasian collision fault, shallow 8-15 km focus, Kathmandu lake-bed amplification, and primary vs secondary impact cards">` +
@@ -221,7 +221,7 @@ export const guide: TopicGuide = {
       ],
       keyPoints: [
         "**25 April 2015 (Gorkha), M7.8:** Collision of **Indian & Eurasian plates** (~4.5 cm/yr) along the Main Himalayan Thrust with a **very shallow focus (~8–15 km)**.",
-        "**Primary effects (direct shaking):** ~9,000 killed, ~22,000 injured, ~3.5 million homeless (>600,000 homes destroyed), Kathmandu UNESCO sites (Durbar Square, Dharahara Tower) and >7,000 schools destroyed.",
+        "**Primary effects (direct shaking):** ~9,000 killed, ~22,000 injured, ~3.5 million homeless (>600,000 homes destroyed), Kathmandu heritage landmarks (UNESCO-listed Durbar Square; Dharahara Tower) and >7,000 schools destroyed.",
         "**Secondary effects (knock-on):** Everest & Langtang Valley avalanches, landslides blocking mountain roads and damming the Kali Gandaki River, ~$5 billion economic cost (~25–35% of GDP), tourism slump, and lost harvests.",
         "Human **vulnerability** (LIC poverty, unreinforced brick homes, Kathmandu's soft ancient lake-bed clay) magnified damage far beyond magnitude alone.",
       ],
@@ -256,7 +256,7 @@ export const guide: TopicGuide = {
         "### 2. Long-Term Responses (Months to Years — 'Build Back Better')\n\n" +
         "- **Stricter Seismic Building Codes & Mason Training:** Nepal's National Reconstruction Authority (NRA) rolled out **'Build Back Better'** cash grants (≈ US$3,000 per family paid in inspected stages) and trained over **50,000 local masons** to build low-cost earthquake-resistant timber-band and reinforced-concrete homes.\n" +
         "- **Rebuilding Infrastructure & Services:** Repairing **> 7,000 schools**, rural health clinics, damaged highways (including the **Araniko Highway** linking Kathmandu to China), rural water pipes, and hydropower stations.\n" +
-        "- **Restoring Heritage & Tourism:** Carefully reconstructing UNESCO landmarks (**Kathmandu Durbar Square**, Patan, Bhaktapur, and a new reinforced **Dharahara Tower**) and repairing Mount Everest and Annapurna trekking trails to bring back vital tourist jobs.\n" +
+        "- **Restoring Heritage & Tourism:** Carefully reconstructing heritage landmarks (**Kathmandu Durbar Square**, Patan, Bhaktapur, and a new reinforced **Dharahara Tower**) and repairing Mount Everest and Annapurna trekking trails to bring back vital tourist jobs.\n" +
         "- **Hazard Mapping & Preparedness:** Mapping unstable landslide slopes, relocating at-risk communities (such as parts of Langtang), and strengthening local disaster-response committees.\n\n" +
         "### Evaluating Nepal's Recovery Challenges (LIC Context)\n\n" +
         "Despite generous global pledges (~US$4 billion pledged at donors' conferences), recovery took **5+ years**. Rugged Himalayan geography, monsoon rains, political disputes over a new constitution, slow bureaucratic disbursement of housing grants, and a late-2015 border fuel blockade all slowed reconstruction—highlighting why wealth, governance, and terrain heavily shape post-disaster recovery.",
