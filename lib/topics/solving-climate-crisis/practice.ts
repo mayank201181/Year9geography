@@ -33,8 +33,8 @@ export const practice: TopicPractice = {
       question: "In which year was the landmark **Paris Agreement** adopted at COP21?",
       answer: { type: "number", value: 2015, display: "2015" },
       traps: [
-        { spec: { type: "number", value: 1997 }, feedback: "1997 was the Kyoto Protocol — the Paris Agreement was signed at COP21 in 2015." },
-        { spec: { type: "number", value: 2030 }, feedback: "2030 is the target year for many NDCs and the Singapore Green Plan — the Paris Agreement was signed in 2015." },
+        { spec: { type: "number", value: 1997 }, feedback: "1997 was the Kyoto Protocol — the Paris Agreement was adopted at COP21 in 2015." },
+        { spec: { type: "number", value: 2030 }, feedback: "2030 is the target year for many NDCs and the Singapore Green Plan — the Paris Agreement was adopted in 2015." },
       ],
       hints: [
         "It took place at COP21 in France, a decade and a half into the 21st century.",
@@ -869,7 +869,7 @@ export const practice: TopicPractice = {
             "Finish with a clear concluding verdict linking how systemic policy empowers individuals.",
           ],
           modelAnswer:
-            "I largely disagree: while everyday choices play a helpful supporting role, systemic laws and infrastructure led by states and major corporations are far more decisive. On one hand, citizens who commute by MRT, eat less beef, cut food waste and fly less reduce personal emissions and signal market demand for green businesses and bold leaders. On the other hand, ordinary households cannot decarbonise national power grids, deploy 2 GWp of floating solar, levy a S$50/t carbon tax on refineries or engineer East Coast's Long Island barrier. Overall, systemic policy must lead at speed and scale so that low-carbon choices become cheap, convenient and automatic for everyone.",
+            "I largely disagree: while everyday choices play a helpful supporting role, systemic laws and infrastructure led by states and major corporations are far more decisive. On one hand, citizens who commute by MRT, eat less beef, cut food waste and fly less reduce personal emissions and signal market demand for green businesses and bold leaders. On the other hand, ordinary households cannot decarbonise national power grids, deploy 2 GWp of rooftop and floating solar, levy a S$50/t carbon tax on refineries or engineer East Coast's Long Island barrier. Overall, systemic policy must lead at speed and scale so that low-carbon choices become cheap, convenient and automatic for everyone.",
           markScheme: [
             {
               point: "States a clear balanced stance (disagrees that individuals matter *more*; systemic action leads while individuals support).",
