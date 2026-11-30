@@ -379,7 +379,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "PUB (Singapore's National Water Agency) oversees Singapore's entire water loop — from Local Catchment, Johor imports, NEWater and Desalination to WELS labelling and the 130 L/person/day target. Do not confuse PUB with the Singapore Food Agency (SFA), which leads the '30 by 30' food resilience plan.",
+          "PUB (Singapore's National Water Agency) oversees Singapore's entire water loop — from Local Catchment, Johor imports, NEWater and Desalination to WELS labelling and the 130 L/person/day target. Do not confuse PUB with the Singapore Food Agency (SFA), which leads Singapore's food resilience plans (the original '30 by 30' goal and the 2035 targets that replaced it).",
         hints: [
           "Distinguish between Singapore's food security agency (SFA) and its national water agency.",
           "Its three-letter acronym appears on reservoir signs and water bills across Singapore.",
@@ -505,7 +505,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "With under 1% of its land available for agriculture, Singapore imports over 90% of its food. To build resilience, the Singapore Food Agency diversifies imports across >180 countries alongside its local '30 by 30' agri-tech push.",
+          "With under 1% of its land available for agriculture, Singapore imports over 90% of its food. To build resilience, the Singapore Food Agency diversifies imports across >180 countries alongside its local agri-tech production push (originally '30 by 30', replaced in 2025 by 2035 targets).",
         hints: [
           "Remember Singapore's tiny land area leaves under 1% for farming.",
           "Think about the difference between putting all your eggs in one basket versus diversifying global suppliers.",
@@ -1011,7 +1011,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Malaysia supplied roughly one-third of Singapore's chickens, mostly live/fresh. The sudden export ban showed why Singapore combines diversified global suppliers (e.g., frozen/chilled chicken from Brazil, Thailand and Indonesia) with local '30 by 30' capacity.",
+          "Malaysia supplied roughly one-third of Singapore's chickens, mostly live/fresh. The sudden export ban showed why Singapore combines diversified global suppliers (e.g., frozen/chilled chicken from Brazil, Thailand and Indonesia) with local agri-tech production capacity.",
         hints: [
           "Think about how a trade policy change across the Causeway immediately affected Singapore's hawker centres.",
           "Why does relying heavily on one neighbour carry geopolitical and supply-chain risk?",
@@ -1627,7 +1627,7 @@ export const mcqPapers: Paper[] = [
   },
   {
     id: "consumption-food-water-m5",
-    title: "MCQ Paper 5 — Food Chains, Life-Cycle Carbon & Singapore 30 by 30",
+    title: "MCQ Paper 5 — Food Chains, Life-Cycle Carbon & Singapore Local Food Targets",
     questions: [
       {
         id: "consumption-food-water-m5-q01",
@@ -1774,7 +1774,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "global-food-security",
-        question: "Roughly what proportion of Singapore's total land area is available for farming, explaining why vertical stacking is vital for '30 by 30'?",
+        question: "Roughly what proportion of Singapore's total land area is available for farming, explaining why vertical stacking is vital for its local food production targets?",
         options: [
           "About two-thirds of the island",
           "About 30% of the island",
@@ -1783,7 +1783,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Less than 1% of Singapore's land is set aside for agriculture because housing, industry, transport and catchments compete for tiny urban space. A common exam mix-up is choosing two-thirds (which is Singapore's water catchment area) or 30% (the nutritional target, not the farmland area).",
+          "Less than 1% of Singapore's land is set aside for agriculture because housing, industry, transport and catchments compete for tiny urban space. A common exam mix-up is choosing two-thirds (which is Singapore's water catchment area) or 30% (the original '30 by 30' nutritional target, not the farmland area).",
         hints: [
           "Be careful not to confuse Singapore's water catchment fraction (two-thirds) with its farming land!",
           "Because available farmland is tiny, Singapore must build farms upward indoors.",
@@ -1814,7 +1814,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "global-food-security",
-        question: "Alongside indoor vertical farms and closed-containment aquaculture, what is the third major agri-tech pillar supporting Singapore's '30 by 30' nutritional resilience goal?",
+        question: "Alongside indoor vertical farms and closed-containment aquaculture, what is the third major agri-tech pillar supporting Singapore's local food production targets (originally '30 by 30')?",
         options: [
           "Alternative proteins such as plant-based foods and precision fermentation",
           "Clearing central nature reserves for extensive open-field cattle ranches",
@@ -1834,7 +1834,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "global-food-security",
-        question: "In a Singapore supermarket, locally grown vertical-farm spinach sells for S$4.50 while open-field spinach imported from Malaysia sells for S$1.80. Why is boosting consumer demand for local produce vital for '30 by 30'?",
+        question: "In a Singapore supermarket, locally grown vertical-farm spinach sells for S$4.50 while open-field spinach imported from Malaysia sells for S$1.80. Why is boosting consumer demand for local produce vital for Singapore's local food production targets?",
         options: [
           "High retail prices guarantee vertical farms never need electricity for LED lights",
           "Steady local sales let agri-tech farms scale up output and lower unit costs over time",
@@ -2014,7 +2014,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "water-management-singapore",
-        question: "Both Singapore's '30 by 30' food strategy and PUB's Four National Taps water strategy apply the same overarching geographical principle. What is that shared principle?",
+        question: "Both Singapore's local food production strategy (originally '30 by 30') and PUB's Four National Taps water strategy apply the same overarching geographical principle. What is that shared principle?",
         options: [
           "Ending all international trade immediately in favour of 100% island self-sufficiency",
           "Relying exclusively on neighbouring Malaysia to guarantee low-cost staple imports",

@@ -365,14 +365,14 @@ export const guide: TopicGuide = {
         `<text x="260" y="161" text-anchor="end" font-size="8.8" font-weight="700" fill="var(--bad)">ADAPTATION</text>` +
         `<text x="28" y="180" font-size="10" fill="var(--ink)">• S$100B+ century coastal defence budget</text>` +
         `<text x="28" y="196" font-size="10" fill="var(--ink)">• East Coast &lsquo;Long Island&rsquo; (~800 ha barrier)</text>` +
-        `<text x="28" y="212" font-size="10" fill="var(--ink)">• Pulau Tekong polder &amp; Marina Barrage</text>` +
+        `<text x="28" y="212" font-size="10" fill="var(--ink)">• Tekong polder, Marina Barrage, local food</text>` +
         `<text x="28" y="227" font-size="9.2" fill="var(--ink-2)">Protects 30% low-lying land + adds reservoir</text>` +
         `<rect x="288" y="142" width="256" height="94" rx="8" fill="var(--surface-2)" stroke="var(--brand-2)" stroke-width="1.5" />` +
         `<text x="300" y="161" font-size="11.5" font-weight="800" fill="var(--brand-2)">Sustainable Living</text>` +
         `<text x="532" y="161" text-anchor="end" font-size="8.8" font-weight="700" fill="var(--brand-2)">MITIGATION + CIRCULAR</text>` +
         `<text x="300" y="180" font-size="10" fill="var(--ink)">• Expand MRT rail network to 360 km</text>` +
         `<text x="300" y="196" font-size="10" fill="var(--ink)">• Cut waste to Semakau Landfill by 30%</text>` +
-        `<text x="300" y="212" font-size="10" fill="var(--ink)">• Local agri-tech food resilience (2035 targets)</text>` +
+        `<text x="300" y="212" font-size="10" fill="var(--ink)">• Household water use down to 130 L/person/day</text>` +
         `<text x="300" y="227" font-size="9.2" fill="var(--ink-2)">Systemic infrastructure makes green living easy</text>` +
         `</svg>`,
       diagramCaption: "Singapore Green Plan 2030 pairs land-smart mitigation (floating solar, MRT, EVs, carbon tax) with multi-purpose adaptation (Long Island, 1M trees, local food production).",

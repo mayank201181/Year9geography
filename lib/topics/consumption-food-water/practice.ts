@@ -44,11 +44,11 @@ export const practice: TopicPractice = {
       kind: "short",
       difficulty: "warmup",
       guideRef: "global-food-security",
-      question: "Under Singapore's '30 by 30' goal, what percentage of Singapore's nutritional needs does it aim to produce locally by 2030?",
+      question: "Under Singapore's original '30 by 30' goal (set in 2019, replaced in November 2025), what percentage of Singapore's nutritional needs did it aim to produce locally by 2030?",
       answer: { type: "number", value: 30, display: "30%" },
       solution: [
         "Singapore currently imports over 90% of its food.",
-        "The '30 by 30' target aims to produce 30% of Singapore's nutritional needs locally by 2030 (in November 2025 it was replaced by 2035 targets of 20% of fibre and 30% of protein).",
+        "The '30 by 30' target aimed to produce 30% of Singapore's nutritional needs locally by 2030 (in November 2025 it was replaced by 2035 targets of 20% of fibre and 30% of protein).",
       ],
       hints: [
         "Look closely at the first number in the name of the policy: '30 by 30'.",
@@ -639,9 +639,9 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "global-food-security",
           marks: 4,
-          question: "Evaluate Singapore's '30 by 30' agri-tech strategy by explaining two benefits and two challenges.",
+          question: "Evaluate Singapore's agri-tech strategy for raising local food production (the original '30 by 30' goal, replaced in 2025 by 2035 targets) by explaining two benefits and two challenges.",
           modelAnswer:
-            "A first benefit is stronger food resilience: producing 30% of nutritional needs locally buffers Singapore against export bans, droughts or shipping disruptions abroad. A second benefit is resource efficiency: vertical indoor farms and recirculating aquaculture yield far more food per square metre while using up to 90% less water and avoiding monsoon weather damage. However, a key challenge is high operating cost: LED lighting and climate control consume heavy electricity, making local produce pricier than regional imports. A second challenge is tiny land availability (<1% of land), meaning Singapore will still depend on global imports for the remaining 70% of its food.",
+            "A first benefit is stronger food resilience: producing more food locally (the original goal was 30% of nutritional needs) buffers Singapore against export bans, droughts or shipping disruptions abroad. A second benefit is resource efficiency: vertical indoor farms and recirculating aquaculture yield far more food per square metre while using up to 90% less water and avoiding monsoon weather damage. However, a key challenge is high operating cost: LED lighting and climate control consume heavy electricity, making local produce pricier than regional imports. A second challenge is tiny land availability (<1% of land), meaning Singapore will still depend on global imports for most of its food (about 70% even if the original 30% goal had been met).",
           markScheme: [
             {
               point: "Benefit 1: Reduces vulnerability to overseas export bans, supply shocks or climate disruptions",
@@ -656,7 +656,7 @@ export const practice: TopicPractice = {
               keywords: ["electric", "energy", "led", "cost", "pric", "expensive", "capital"],
             },
             {
-              point: "Challenge 2: Limited land (<1%) means Singapore still imports 70% of its food",
+              point: "Challenge 2: Limited land (<1%) means Singapore still imports most of its food (70% even under the original 30% goal)",
               keywords: ["1%", "70%", "scarce land", "land space", "still import", "tiny land"],
             },
           ],

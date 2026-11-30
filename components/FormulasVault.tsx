@@ -48,7 +48,7 @@ const SUBJECT_CARDS = [
     "badge": "Global Issues",
     "lines": [
       "**Water security**: physical scarcity (low rainfall) vs economic scarcity (lack of infrastructure). **Singapore's Four National Taps**: local catchment, imported water, **NEWater**, desalination.",
-      "**Food**: food miles ≠ total carbon footprint (transport is often smaller than land use/methane). Singapore's **'30 by 30'** builds local agri-tech.",
+      "**Food**: food miles ≠ total carbon footprint (transport is often smaller than land use/methane). Singapore builds local agri-tech (the 2019 **'30 by 30'** goal was replaced in Nov 2025 by 2035 targets: 20% of fibre and 30% of protein produced locally).",
       "**Fast fashion**: ultra-fast global TNC supply chains cause massive cotton water use (Aral Sea), polyester microfibres & low-wage factory risks (Rana Plaza 2013)."
     ]
   }

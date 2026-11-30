@@ -221,7 +221,7 @@ export const TOPIC_META: TopicMeta[] = [
       {
         id: "global-food-security",
         heading: "Global Food Chains, Food Miles & Food Security",
-        covers: "Factors affecting food supply (climate, conflict, poverty, technology); why food miles alone can mislead vs total carbon footprint (e.g. beef methane & heated greenhouses vs shipped seasonal produce); Singapore's '30 by 30' agri-tech goal.",
+        covers: "Factors affecting food supply (climate, conflict, poverty, technology); why food miles alone can mislead vs total carbon footprint (e.g. beef methane & heated greenhouses vs shipped seasonal produce); Singapore's local agri-tech food targets ('30 by 30', replaced in 2025 by 2035 fibre and protein targets).",
       },
       {
         id: "global-water-scarcity",
