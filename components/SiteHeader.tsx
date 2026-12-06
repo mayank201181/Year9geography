@@ -89,7 +89,7 @@ export function SiteHeader() {
           <Link href="/cram" className="chip border-bad/30 bg-bad-soft text-bad text-sm lg:hidden" title="Custom Year 9 Geography Exam Cram Sheet">
             🚨 <span className="hidden sm:inline">Cram</span>
           </Link>
-          <Link href="/formulas" className="chip border-brand/30 bg-brand-soft text-brand text-sm lg:hidden" title="Year 9 Geography Exam Traps, Pseudocode & SQL Vault">
+          <Link href="/formulas" className="chip border-brand/30 bg-brand-soft text-brand text-sm lg:hidden" title="Year 9 Geography Exam Traps & Case Study Vault">
             🎯 <span className="hidden sm:inline">Exam Vault</span>
           </Link>
           <Link href="/episodes" className="chip border-brand/30 bg-brand-soft text-brand text-sm lg:hidden" title="Narrated Sitcom Episodes">
