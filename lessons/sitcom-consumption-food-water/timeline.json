@@ -1,0 +1,514 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Four-Earth Lunchbox",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 76.968,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.619,
+     "cap": "Room G3. Year 9 Geography, Singapore. Ryan unveils his self-proclaimed Ultra-Eco Lunchbox.",
+     "who": "narr"
+    },
+    {
+     "id": "ryan1",
+     "start": 7.919,
+     "end": 20.079,
+     "cap": "**Ryan:** Behold! Local **beef** with zero **food miles**, a recycled bottle so I'm **circular**, desert-only water worries, and rainy **Singapore** has zero water stress — skip **NEWater**, isn't that from toilets?!",
+     "who": "ryan"
+    },
+    {
+     "id": "biome1",
+     "start": 20.379,
+     "end": 34.501,
+     "cap": "**Biome:** Hold on! Singapore's average lifestyle needs **~3.7 Earths**, **beef** emits **~60 kg CO₂e/kg** versus **~1 kg** for lentils, and **food miles** are only **6%–10%** of food emissions!",
+     "who": "biome"
+    },
+    {
+     "id": "plate1",
+     "start": 34.801,
+     "end": 49.841,
+     "cap": "**Plate:** Desert-only scarcity?! Wet **DRC** gets over **1,500 mm** of rain yet faces **economic water scarcity**, while arid **Qatar** gets under **80 mm** and pipes clean water to nearly everyone!",
+     "who": "plate"
+    },
+    {
+     "id": "gauge1",
+     "start": 50.141,
+     "end": 61.725,
+     "cap": "**Gauge:** And **Singapore** gets **~2,400 mm** of rain yet IS water-stressed on **~735 km²** — while ultra-clean **NEWater** powers wafer fabs and tops up reservoirs!",
+     "who": "gauge"
+    },
+    {
+     "id": "das1",
+     "start": 62.025,
+     "end": 71.22,
+     "cap": "**Ms Das:** Lunchbox down, Ryan. Today we unpack **ecological footprints**, **circular economies**, **food miles**, Singapore's **agri-tech**, **water scarcity**, and the **Four National Taps**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "title",
+     "start": 71.52,
+     "end": 75.168,
+     "cap": "**FAULT LINE LIVE** — Episode 7: The Four-Earth Lunchbox.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "footprint",
+   "title": "Footprints, overshoot & circular economy",
+   "short": "Footprints",
+   "card": true,
+   "start": 76.968,
+   "end": 189.735,
+   "lines": [
+    {
+     "id": "define",
+     "start": 78.768,
+     "end": 98.352,
+     "cap": "**Ms Das:** Past **8 billion** people, demand surges. **Ecological footprint** measures land and sea in **global hectares (gha)** for resources and CO₂ waste; **biocapacity** is nature's regenerative limit (**~1.6 gha/person**). Humanity uses **~1.7 Earths**, pushing **Earth Overshoot Day** to late July or early August!",
+     "who": "ms_das"
+    },
+    {
+     "id": "uneven",
+     "start": 98.652,
+     "end": 115.953,
+     "cap": "**Gauge:** Starkly uneven! **USA**: **~8.1 gha** (**5.1 Earths**), **Singapore**: **~5.9** (**3.7**), **UK**: **~4.2** (**2.6**) — versus **India** (**~1.2**, **0.8**) and **Bangladesh** (**~0.8**, **0.5 Earths**)! Never confuse total with **per-capita** footprints!",
+     "who": "gauge"
+    },
+    {
+     "id": "deficit",
+     "start": 116.253,
+     "end": 131.421,
+     "cap": "**Ryan:** Country X has a **4.8 gha** footprint and **1.2 gha** local biocapacity. **Ecological deficit** = **4.8 − 1.2 = 3.6 gha/person**! **Earths needed** = **4.8 ÷ 1.6 = 3 Earths**!",
+     "who": "ryan"
+    },
+    {
+     "id": "linear",
+     "start": 131.721,
+     "end": 150.985,
+     "cap": "**Plate:** A **linear economy** is **take → make → use → dispose**! Rich nations ship plastics and **e-waste** (discarded electronics) to scrapyards like **Agbogbloshie, Ghana**, where burning cables releases toxic **lead, dioxins, and heavy metals** — while Singapore's **Semakau Landfill** may fill around **2035**!",
+     "who": "plate"
+    },
+    {
+     "id": "circular",
+     "start": 151.285,
+     "end": 164.896,
+     "cap": "**Biome:** A **circular economy** isn't just recycling! It designs waste out and loops materials via **refuse, reduce, repair, reuse, remanufacture, and recycle** — preserving embodied energy, water, and minerals!",
+     "who": "biome"
+    },
+    {
+     "id": "laptops",
+     "start": 165.196,
+     "end": 180.108,
+     "cap": "**Ms Das:** Suppose a school replaces **120** laptops after 3 years for weak batteries. **Linear**: landfill or e-waste export with toxic **leachate**. **Circular**: **repair** batteries for 3–4 more years, then refurbish and **reuse** before recycling!",
+     "who": "ms_das"
+    },
+    {
+     "id": "rule",
+     "start": 180.408,
+     "end": 188.835,
+     "cap": "**Gauge:** Two golden rules: compare **per-capita** versus **total** figures, and climb the **circular hierarchy** — reduce, repair, and reuse beat recycling alone!",
+     "who": "gauge"
+    }
+   ]
+  },
+  {
+   "id": "foodmiles",
+   "title": "Food security & the food miles myth",
+   "short": "Food Miles",
+   "card": true,
+   "start": 189.735,
+   "end": 287.396,
+   "lines": [
+    {
+     "id": "pillars",
+     "start": 191.535,
+     "end": 209.497,
+     "cap": "**Ms Das:** The UN **FAO** defines **food security** as all people, at all times, having access to safe, nutritious food — **A-A-U-S** (**Availability, Access, Utilisation, Stability**)! **One-third** of food is lost or wasted, shaped by **physical** weather, soil, and pests plus **human** poverty, conflict, tech, and trade!",
+     "who": "ms_das"
+    },
+    {
+     "id": "tomatoes",
+     "start": 209.797,
+     "end": 231.515,
+     "cap": "**Biome:** London in January! Local British tomatoes **40 km** away in **gas-heated glasshouses** vs Spanish sunny open-field tomatoes **1,600 km** away by lorry. **Spanish** ones emit LESS carbon — winter heating burns more fuel than trucking! **Food miles** track transport only: **~6%–10%** of food emissions!",
+     "who": "biome"
+    },
+    {
+     "id": "carbon",
+     "start": 231.815,
+     "end": 245.105,
+     "cap": "**Gauge:** **What** you eat and **how** it's farmed dominate! Per kg: **beef ~60 kg CO₂e** (cattle **methane** + deforestation), **cheese ~21 kg**, **chicken ~6 kg**, **tofu ~3 kg**, and **peas or lentils ~1 kg**!",
+     "who": "gauge"
+    },
+    {
+     "id": "airfreight",
+     "start": 245.405,
+     "end": 259.976,
+     "cap": "**Plate:** One huge exception: **air freight**! Flying berries or green beans emits **~50× more CO₂ per tonne-km** than container ships — spiking flown veg to **~11 kg CO₂e/kg**, while ships stay remarkably efficient!",
+     "who": "plate"
+    },
+    {
+     "id": "beefcalc",
+     "start": 260.276,
+     "end": 276.788,
+     "cap": "**Ryan:** Canteen math! **10 kg local beef** (**10 × 60 = 600 kg CO₂e**) vs **10 kg shipped lentils** from **8,000 km** (**10 × 1.2 = 12 kg**). Saving: **600 − 12 = 588 kg CO₂e** — a **98% cut** despite huge food miles!",
+     "who": "ryan"
+    },
+    {
+     "id": "check",
+     "start": 277.088,
+     "end": 286.496,
+     "cap": "**Ms Das:** Exam rule: check **transport mode** (ship vs plane) AND **production**, not just distance — and ask whether hunger is missing supply or affordability blocking **access**!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "sgfood",
+   "title": "Singapore's high-tech food resilience",
+   "short": "SG Food",
+   "card": true,
+   "start": 287.396,
+   "end": 369.013,
+   "lines": [
+    {
+     "id": "vuln",
+     "start": 289.196,
+     "end": 306.796,
+     "cap": "**Plate:** With **<1%** farmland, **Singapore imports >90% of its food** from **>180 countries**! Diversification helps, yet climate shocks, pandemics, or export bans — like **Malaysia's 2022 chicken export ban** — still squeeze supplies!",
+     "who": "plate"
+    },
+    {
+     "id": "targets",
+     "start": 307.096,
+     "end": 324.973,
+     "cap": "**Gauge:** In **2019**, the **Singapore Food Agency** launched **'30 by 30'** (30% local nutrition by 2030). In **November 2025**, **'Singapore Food Story 2'** updated it to **2035 targets**: **20% fibre** (veg, beansprouts, mushrooms) and **30% protein** (eggs, seafood)!",
+     "who": "gauge"
+    },
+    {
+     "id": "vertical",
+     "start": 325.273,
+     "end": 344.132,
+     "cap": "**Biome:** High-tech **agri-tech**! **Vertical farms** (**Sky Greens** and LED farms in **Lim Chu Kang**) use **hydroponics** (nutrient water) and **aeroponics** (mist) with **up to 90% less water** — plus **closed-containment aquaculture** tanks dodging algae blooms and oil spills, and **alternative proteins**!",
+     "who": "biome"
+    },
+    {
+     "id": "eval",
+     "start": 344.432,
+     "end": 357.552,
+     "cap": "**Ms Das:** Both sides! **Advantage**: high yield per m², **90% less water**, weather-proof harvests. **Challenge**: **LED lights** and climate control consume heavy electricity, making local greens pricier than imports!",
+     "who": "ms_das"
+    },
+    {
+     "id": "pair",
+     "start": 357.852,
+     "end": 368.113,
+     "cap": "**Ryan:** That's why Singapore doesn't chase **100%** self-sufficiency — resilience pairs a local **agri-tech buffer** with imports from **>180 countries**!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "scarcity",
+   "title": "Freshwater, scarcity & virtual water",
+   "short": "Water Scarcity",
+   "card": true,
+   "start": 369.013,
+   "end": 477.427,
+   "lines": [
+    {
+     "id": "fresh",
+     "start": 370.813,
+     "end": 390.312,
+     "cap": "**Biome:** Water covers **71%** of Earth, yet **~97.5%** is salty ocean! Only **~2.5%** is freshwater — **~69%** frozen in glaciers and **~30%** underground in aquifers, leaving **<1%** (**~0.3%**) accessible in surface rivers and lakes!",
+     "who": "biome"
+    },
+    {
+     "id": "thresh",
+     "start": 390.612,
+     "end": 400.489,
+     "cap": "**Gauge:** Key limits per person per year: **water stress** below **1,700 m³**, **water scarcity** below **1,000 m³**, and **absolute scarcity** below **500 m³**!",
+     "who": "gauge"
+    },
+    {
+     "id": "types",
+     "start": 400.789,
+     "end": 423.36,
+     "cap": "**Ms Das:** Ask: **'Is rain missing, or are pipes missing?'** **Physical scarcity** means arid nature lacks water (**Qatar <80 mm**, MENA, SW USA) — needing conservation and recycling. **Economic scarcity** means rain exists (**DRC >1,500 mm**, Ethiopia), yet poverty or weak pipes block access — needing infrastructure and governance!",
+     "who": "ms_das"
+    },
+    {
+     "id": "virtual",
+     "start": 423.66,
+     "end": 443.671,
+     "cap": "**Plate:** Farming withdraws **~70%** of global freshwater, hiding **virtual water** — embedded supply-chain water! **1 kg beef**: **~15,400 L**; **cotton T-shirt**: **~2,700 L**; **1 kg rice**: **~2,500 L**; **100 g chocolate**: **~1,700 L**; **coffee (125 ml)**: **~140 L**!",
+     "who": "plate"
+    },
+    {
+     "id": "mealcalc",
+     "start": 443.971,
+     "end": 458.712,
+     "cap": "**Ryan:** Meal math! **0.25 kg beef (3,850 L)** + **0.2 kg rice (500 L)** + **coffee (140 L)** = **4,490 litres** in ONE meal — nearly **32 days** of one Singaporean's tap use!",
+     "who": "ryan"
+    },
+    {
+     "id": "rivers",
+     "start": 459.012,
+     "end": 476.527,
+     "cap": "**Gauge:** Over **260 river basins** cross borders! On the **Nile**, Ethiopia's **Grand Ethiopian Renaissance Dam (GERD)** brings upstream power, while downstream **Egypt** (**>90%** Nile-reliant) fears shrinking flow, crop loss, and **salinisation** (salt build-up) — like the **Mekong** and **Tigris–Euphrates**!",
+     "who": "gauge"
+    }
+   ]
+  },
+  {
+   "id": "sgtaps",
+   "title": "Singapore's Four National Taps",
+   "short": "SG Four Taps",
+   "card": true,
+   "start": 477.427,
+   "end": 605.98,
+   "lines": [
+    {
+     "id": "paradox",
+     "start": 479.227,
+     "end": 497.061,
+     "cap": "**Ms Das:** Paradox! **Singapore** gets **~2,400 mm** rain/year (~4× London!), yet is **water-stressed**: tiny **~735 km²** area, no lakes or aquifers, **~6M** people! **PUB** secures **~440 MGD** via **Four National Taps (L-I-N-D)**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "tap1",
+     "start": 497.361,
+     "end": 516.348,
+     "cap": "**Plate:** **Tap 1 — Local Catchment**: drains collect rain across **two-thirds** of Singapore into **17 reservoirs**! Flagship **Marina Barrage** (opened **2008**, **350 m** dam) is **3-in-1**: reservoir, tidal flood barrier for Chinatown/Boat Quay, and park — though drought-vulnerable!",
+     "who": "plate"
+    },
+    {
+     "id": "tap2",
+     "start": 516.648,
+     "end": 532.328,
+     "cap": "**Plate:** **Tap 2 — Imported Water**: piped from Malaysia's **Johor River** under the **1962 Water Agreement** — up to **250 MGD** until it expires in **2061**, risking Johor droughts and geopolitical reliance!",
+     "who": "plate"
+    },
+    {
+     "id": "newater",
+     "start": 532.628,
+     "end": 555.519,
+     "cap": "**Biome:** **Tap 3 — NEWater**: weather-independent reclaimed water via **M-R-U** — **Microfiltration** (solids, bacteria) → **Reverse Osmosis** (viruses, metals, salts) → **UV disinfection**! Cleaner than WHO standards, serving **wafer-fab** plants plus reservoir top-ups (**indirect potable use**): **~40%** now, **~55% by 2060**!",
+     "who": "biome"
+    },
+    {
+     "id": "desal",
+     "start": 555.819,
+     "end": 575.168,
+     "cap": "**Gauge:** **Tap 4 — Desalination**: seawater via **Reverse Osmosis** (like dual-mode **Keppel Marina East**)! Drought-proof yet **energy-intensive** with salty **brine** (**~25%** now, **~30% by 2060**) — smaller than NEWater's **55%**, since used water is far less salty, saving power and avoiding ocean brine!",
+     "who": "gauge"
+    },
+    {
+     "id": "demand",
+     "start": 575.468,
+     "end": 589.868,
+     "cap": "**Ms Das:** Pair supply with **demand-side conservation**: progressive tariffs, **Water Conservation Tax**, **WELS** (Water Efficiency Labelling Scheme) ticks, **smart meters**, and cutting home use from **~141** to **130 L/person/day by 2030**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "watercalc",
+     "start": 590.168,
+     "end": 605.08,
+     "cap": "**Ryan:** WELS math! A **4-person** home cuts **145 → 130 L/day** (**15 L** each) = **60 L/day** total. Over **30 days**: **60 × 30 = 1,800 litres saved**!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 605.98,
+   "end": 705.075,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 607.78,
+     "end": 612.985,
+     "cap": "**Ms Das:** Final bell in Room G3 — three memory hooks and seven Resource Security traps to dodge!",
+     "who": "ms_das"
+    },
+    {
+     "id": "hooks",
+     "start": 613.285,
+     "end": 623.547,
+     "cap": "**Ryan:** **A-A-U-S** for Food Security! **L-I-N-D** for Singapore's Four Taps! And **M-R-U** for NEWater (**Microfiltration → Reverse Osmosis → UV** — 'M-R-U clean?')!",
+     "who": "ryan"
+    },
+    {
+     "id": "t1",
+     "start": 623.847,
+     "end": 635.58,
+     "cap": "**Gauge:** Trap 1: NEVER mix up **total** and **per-capita** footprints (India **1.2** vs Singapore **5.9 gha**)! And **circular economy** means **reduce, repair, reuse** — not just recycling!",
+     "who": "gauge"
+    },
+    {
+     "id": "t2",
+     "start": 635.88,
+     "end": 647.507,
+     "cap": "**Biome:** Trap 2: **food miles** measure distance ONLY (**~6%–10%** of food emissions)! Production and **beef methane (~60 kg)** dominate — EXCEPT **air freight (~50× shipping)**!",
+     "who": "biome"
+    },
+    {
+     "id": "t3",
+     "start": 647.807,
+     "end": 660.5,
+     "cap": "**Plate:** Trap 3: **2.5%** freshwater is NOT all drinkable! **~69%** is frozen and **~30%** underground — leaving **<1%** (**~0.3%**) accessible in surface rivers and lakes!",
+     "who": "plate"
+    },
+    {
+     "id": "t4",
+     "start": 660.8,
+     "end": 672.363,
+     "cap": "**Ms Das:** Trap 4: scarcity doesn't only hit deserts! Separate **physical scarcity** (arid **Qatar** — rain missing) from **economic scarcity** (wet **DRC** — pipes missing)!",
+     "who": "ms_das"
+    },
+    {
+     "id": "t5",
+     "start": 672.663,
+     "end": 683.991,
+     "cap": "**Gauge:** Trap 5: **Singapore** isn't water-stressed from low rain (**~2,400 mm/yr**) — tiny **~735 km²** area, **~6M** people, and no natural lakes or aquifers limit storage!",
+     "who": "gauge"
+    },
+    {
+     "id": "t6",
+     "start": 684.291,
+     "end": 693.592,
+     "cap": "**Biome:** Trap 6: **NEWater** isn't straight from toilets — keep **M-R-U** in order! And **desalination** carries **high energy cost** plus salty **brine**!",
+     "who": "biome"
+    },
+    {
+     "id": "t7",
+     "start": 693.892,
+     "end": 704.175,
+     "cap": "**Ryan:** Trap 7: NEVER cite only the Four Taps — pair supply with **demand-side** tariffs, **WELS** ticks, smart meters, and **130 L/person/day** by 2030!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 705.075,
+   "end": 847.9,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 706.875,
+     "end": 712.485,
+     "cap": "**Ryan:** Five quick-fire Room G3 questions! Say each answer out loud before time runs out.",
+     "who": "ryan"
+    },
+    {
+     "id": "q1",
+     "start": 712.785,
+     "end": 721.745,
+     "cap": "**Gauge:** Country Y has a footprint of **6.4 gha/person**. With **1.6 gha** global biocapacity, how many Earths are needed?",
+     "who": "gauge"
+    },
+    {
+     "id": "a1",
+     "start": 726.045,
+     "end": 730.035,
+     "cap": "**Gauge:** **4 Earths**! (**6.4 ÷ 1.6 = 4 Earths**!)",
+     "who": "gauge"
+    },
+    {
+     "id": "q2",
+     "start": 730.335,
+     "end": 740.468,
+     "cap": "**Biome:** Swapping **2 kg beef (60 kg CO₂e/kg)** for **2 kg chicken (6 kg/kg)** saves how much CO₂e — plus the transport exception?",
+     "who": "biome"
+    },
+    {
+     "id": "a2",
+     "start": 744.768,
+     "end": 753.024,
+     "cap": "**Biome:** **108 kg CO₂e saved** (**120 − 12**)! Exception: **air freight** (~**50×** container shipping)!",
+     "who": "biome"
+    },
+    {
+     "id": "q3",
+     "start": 753.324,
+     "end": 764.396,
+     "cap": "**Plate:** What share of Earth's **freshwater** is surface water — and classify **DRC (>1,500 mm, poor pipes)** vs **Qatar (<80 mm)**!",
+     "who": "plate"
+    },
+    {
+     "id": "a3",
+     "start": 768.696,
+     "end": 776.504,
+     "cap": "**Plate:** **<1%** (**~0.3%**)! **DRC** = **economic scarcity**; **Qatar** = **physical scarcity**!",
+     "who": "plate"
+    },
+    {
+     "id": "q4",
+     "start": 776.804,
+     "end": 786.169,
+     "cap": "**Ms Das:** Buying **2 cotton T-shirts (2,700 L each)** and **1 kg rice (2,500 L)** contains how much **virtual water**?",
+     "who": "ms_das"
+    },
+    {
+     "id": "a4",
+     "start": 790.469,
+     "end": 795.632,
+     "cap": "**Ms Das:** **7,900 litres**! (**2 × 2,700 = 5,400 L** + **2,500 L**!)",
+     "who": "ms_das"
+    },
+    {
+     "id": "q5",
+     "start": 795.932,
+     "end": 805.724,
+     "cap": "**Ryan:** Name Singapore's **Four Taps (L-I-N-D)**, NEWater's **3 stages (M-R-U)**, and PUB's **2030 daily target**!",
+     "who": "ryan"
+    },
+    {
+     "id": "a5",
+     "start": 810.024,
+     "end": 819.773,
+     "cap": "**Ryan:** **Local Catchment, Imported (Johor), NEWater, Desalination**; **Microfiltration → Reverse Osmosis → UV**; **130 L/person/day**!",
+     "who": "ryan"
+    },
+    {
+     "id": "outro",
+     "start": 820.073,
+     "end": 827.604,
+     "cap": "**Ryan:** How many did you nail? Head to **Practise** to lock in footprints, food miles, water scarcity, and the **Four National Taps** of Singapore!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting1",
+     "start": 827.904,
+     "end": 839.787,
+     "cap": "**Ryan:** Behold my **One-Earth Smart Lunchbox**! Repaired laptop battery, ocean-shipped **lentils** cutting **98%** CO₂, zero air freight, and a bottle under **130 L/day**!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting2",
+     "start": 840.087,
+     "end": 846.7,
+     "cap": "**Gauge:** Circular repair, low-carbon lentils, AND demand-side conservation without blaming rain?! Stamp it — **Resource Smart**!",
+     "who": "gauge"
+    }
+   ]
+  }
+ ],
+ "total": 847.9
+}

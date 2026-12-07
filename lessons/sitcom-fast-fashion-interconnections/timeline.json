@@ -1,0 +1,493 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The $15 World Tour",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 79.592,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.832,
+     "cap": "Room G3. Year 9 Geography, Singapore. Ryan struts in wearing a brand-new $15 mall T-shirt.",
+     "who": "narr"
+    },
+    {
+     "id": "ryan1",
+     "start": 8.132,
+     "end": 22.916,
+     "cap": "**Ryan:** Behold! **$15**! **Polyester** saves water so it's eco, **charity bins** erase waste, boycott **Bangladesh**, doubling **50** shirts to **100** is **+50%**, and India's **1.2 gha** choropleth fits every town!",
+     "who": "ryan"
+    },
+    {
+     "id": "biome1",
+     "start": 23.216,
+     "end": 38.128,
+     "cap": "**Biome:** Hold on! A **$15** cotton shirt travels **>25,000 km** and drinks **2,700 litres** of water — yet oil-based **polyester** sheds marine **microplastic fibres** and lasts **200+ years**!",
+     "who": "biome"
+    },
+    {
+     "id": "plate1",
+     "start": 38.428,
+     "end": 52.188,
+     "cap": "**Plate:** Charity bins and boycotts?! **~40%** of charity bales in **Accra's Kantamanto Market** end up dumped — while boycotting Bangladesh threatens **>4 million** jobs and **>80%** of its exports!",
+     "who": "plate"
+    },
+    {
+     "id": "gauge1",
+     "start": 52.488,
+     "end": 65.181,
+     "cap": "**Gauge:** Doubling **50** to **100** divides by the **original 50** — **+100%**, not 50%! And India's **1.2 gha** choropleth average hides huge gaps between **Mumbai** and rural **Bihar**!",
+     "who": "gauge"
+    },
+    {
+     "id": "das1",
+     "start": 65.481,
+     "end": 73.737,
+     "cap": "**Ms Das:** Price tag off, Ryan. Today we trace **garment supply chains**, **global impacts**, **slow fashion**, and master **maps, TEA graphs, numeracy, and PEEL**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "title",
+     "start": 74.037,
+     "end": 77.792,
+     "cap": "**FAULT LINE LIVE** — Episode 8: The $15 World Tour.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "chains",
+   "title": "Globalisation & garment supply chains",
+   "short": "Supply Chains",
+   "card": true,
+   "start": 79.592,
+   "end": 182.053,
+   "lines": [
+    {
+     "id": "global",
+     "start": 81.392,
+     "end": 101.232,
+     "cap": "**Ms Das:** **Globalisation** interconnects places via trade, tech, and **Transnational Corporations (TNCs)** operating across borders. Fast-fashion TNCs (**Zara, H&M, Shein**) replaced 2–4 seasons with **52 micro-seasons/year**, doubling output from 2000–2020 to **>100 billion garments** while wears plunged to **7–10**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "division",
+     "start": 101.532,
+     "end": 122.737,
+     "cap": "**Plate:** TNCs use a **spatial division of labour**: **HIC** HQs design (Spain, UK, USA, Sweden); **India, China, USA, Uzbekistan** supply cotton or oil; **Bangladesh, Vietnam, Cambodia** dye and stitch via **outsourcing**; ports (**Shanghai, Singapore, Rotterdam**) ship to HIC malls; waste hits **Chile or Ghana**!",
+     "who": "plate"
+    },
+    {
+     "id": "container",
+     "start": 123.037,
+     "end": 138.227,
+     "cap": "**Biome:** Why is shipping **9,000 km** so cheap? **Containerisation**! Standardised steel containers (**TEUs**) transfer smoothly between ships, cranes, trains, and lorries (**intermodal freight**) — slashing sea freight to **cents per shirt**!",
+     "who": "biome"
+    },
+    {
+     "id": "twenty",
+     "start": 138.527,
+     "end": 156.788,
+     "cap": "**Gauge:** On a **$20** shirt, brand retail, rent, marketing, and profit take **$10–$12 (50%–60%)**; cotton and fabric **~$3–$4 (15%–20%)**; factory overhead and shipping **~$3–$4**; the **worker** gets **$0.40–$0.60 (2%–3%)**! **Footloose capital** lets TNCs shift orders fast, squeezing wages razor-thin.",
+     "who": "gauge"
+    },
+    {
+     "id": "calc",
+     "start": 157.088,
+     "end": 171.765,
+     "cap": "**Ryan:** Wage math! A **$40** jacket pays the stitcher **2.5%**: **0.025 × $40 = $1.00**! Doubling pay to **$2.00** adds only **$1.00 (2.5%)** to the shop price!",
+     "who": "ryan"
+    },
+    {
+     "id": "external",
+     "start": 172.065,
+     "end": 181.153,
+     "cap": "**Ms Das:** **Follow the money and follow the matter**: cheap fashion isn't truly cheap — its ecological and labour costs are **externalised** onto distant rivers and low-paid workers.",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "impacts",
+   "title": "Environmental & social impacts",
+   "short": "Impacts",
+   "card": true,
+   "start": 182.053,
+   "end": 291.789,
+   "lines": [
+    {
+     "id": "aral",
+     "start": 183.853,
+     "end": 203.331,
+     "cap": "**Biome:** In **1960**, the **Aral Sea** was Earth's fourth-largest lake. Diverting the **Amu Darya** and **Syr Darya** rivers for desert **cotton** (**~2,700 L** per T-shirt, **7,500–10,000 L** per jeans) shrank it **~90%**, leaving rusted ships **100 km** from water amid salt dust storms!",
+     "who": "biome"
+    },
+    {
+     "id": "watercalc",
+     "start": 203.631,
+     "end": 217.988,
+     "cap": "**Ryan:** Virtual water! **8 T-shirts** (**8 × 2,700 = 21,600 L**) + **2 jeans** (**2 × 7,500 = 15,000 L**) = **36,600 L**! At **3 L/day**, **36,600 ÷ 3 = 12,200 days** — over **33 years** of drinking water!",
+     "who": "ryan"
+    },
+    {
+     "id": "dyes",
+     "start": 218.288,
+     "end": 239.941,
+     "cap": "**Plate:** Textile dyeing causes **~20%** of global industrial water pollution — untreated **azo dyes**, **chromium**, and **lead** turn Dhaka's **Buriganga River** black or violet! Over **60%** of clothes use oil-based **polyester, nylon, or acrylic**, shedding **microplastic fibres**, while fashion emits **~8%–10%** of global CO₂!",
+     "who": "plate"
+    },
+    {
+     "id": "landfill",
+     "start": 240.241,
+     "end": 256.796,
+     "cap": "**Gauge:** Waste piles up worldwide! Chile's **Atacama Desert** gets **~39,000 tonnes/year** of synthetics lasting **200+ years**, while **Kantamanto Market, Accra** receives **~15 million garments/week** — **~40%** unusable waste clogging drains and beaches!",
+     "who": "gauge"
+    },
+    {
+     "id": "rana",
+     "start": 257.096,
+     "end": 275.464,
+     "cap": "**Ms Das:** Tight TNC deadlines drive poverty pay, **12–14 hour shifts**, and ignored safety. On **24 April 2013**, Dhaka's eight-storey **Rana Plaza** factory collapsed after structural cracks were ignored — killing **1,134 workers** and injuring **>2,500**.",
+     "who": "ms_das"
+    },
+    {
+     "id": "balance",
+     "start": 275.764,
+     "end": 290.889,
+     "cap": "**Ms Das:** Stay balanced! Bangladesh's garment sector employs **>4 million people** (mostly **women** gaining independence), earns **>80% of exports**, and boosts schools and clinics via the **multiplier effect**. Push for **safer factories and living wages**, not boycotts!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "solutions",
+   "title": "Sustainable & circular fashion",
+   "short": "Slow Fashion",
+   "card": true,
+   "start": 291.789,
+   "end": 404.853,
+   "lines": [
+    {
+     "id": "costwear",
+     "start": 293.589,
+     "end": 314.325,
+     "cap": "**Ryan:** **Cost per wear** flips the deal! Maya's **$12** shirt (4 wears) = **$3.00/wear**; Ravi's **$48** shirt (60 wears) = **$0.80/wear** (nearly **4× cheaper**, **>90%** less footprint)! Jumpers: fast **$18** (12 kg CO₂e, 6 wears) = **$3.00 & 2.0 kg/wear** vs durable **$72** (16 kg, 80 wears) = **$0.90 & 0.2 kg/wear** — **10× less CO₂e**!",
+     "who": "ryan"
+    },
+    {
+     "id": "citizens",
+     "start": 314.625,
+     "end": 333.825,
+     "cap": "**Biome:** Level 1 — **Citizens (Slow Fashion)**: a **capsule wardrobe** wearing items **2× longer** cuts footprint per wear **~50%**! Repair, swap, and thrift at Singapore's **Refash and Cloop** (saving **Semakau Landfill**), **upcycle** fabrics, wash cold, line-dry, and use **microfibre filters**!",
+     "who": "biome"
+    },
+    {
+     "id": "materials",
+     "start": 334.125,
+     "end": 354.605,
+     "cap": "**Plate:** Level 2 — **Materials & Fairtrade**: **organic cotton** skips synthetic pesticides (still needs water); **recycled rPET** diverts bottles (still sheds microfibres!); **closed-loop Tencel** recycles **~99%** of water and solvents; **Fairtrade Cotton** guarantees a **Minimum Price** plus a **Community Premium**!",
+     "who": "plate"
+    },
+    {
+     "id": "greenwash",
+     "start": 354.905,
+     "end": 372.527,
+     "cap": "**Gauge:** Spot **greenwashing** — misleading 'eco' ads hiding massive waste! Brand X's 50-shirt 'Conscious Line' (**20%** rPET) beside **1,000** weekly styles and secret factories is greenwashing! Demand **Tier 1–3 factory lists** ('Who Made My Clothes?') and lower total output!",
+     "who": "gauge"
+    },
+    {
+     "id": "laws",
+     "start": 372.827,
+     "end": 393.541,
+     "cap": "**Ms Das:** Level 3 — **Binding Laws** stop polluters undercutting ethical brands! After Rana Plaza, **>200** brands signed the legally binding **Bangladesh Accord on Fire and Building Safety**. Now **Extended Producer Responsibility (EPR)** — EU **Digital Product Passports**, unsold-burning bans, and France's **repair bonus** — holds TNCs accountable!",
+     "who": "ms_das"
+    },
+    {
+     "id": "wardrobe",
+     "start": 393.841,
+     "end": 403.953,
+     "cap": "**Ryan:** Bottom line: the greenest garment is the one **already in your wardrobe** — pairing slow habits, thrifting, transparency, and EPR laws makes fair fashion accessible!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "mapsgraphs",
+   "title": "Thematic maps & TEA graph analysis",
+   "short": "Maps & TEA",
+   "card": true,
+   "start": 404.853,
+   "end": 483.164,
+   "lines": [
+    {
+     "id": "choro",
+     "start": 406.653,
+     "end": 424.744,
+     "cap": "**Plate:** **Choropleth maps** shade regions on a colour scale — darker means a higher **rate or density**. Strength: instant global pattern. Limitation: **hides internal variation** (India's **1.2 gha** average hides **Mumbai** vs rural **Bihar**) and creates sharp border jumps!",
+     "who": "plate"
+    },
+    {
+     "id": "prop",
+     "start": 425.044,
+     "end": 442.516,
+     "cap": "**Biome:** **Proportional symbol maps** scale circles or bars to **total magnitude** — like garment exports in US$ billions! Strength: true totals independent of land area, so tiny **Singapore** or **Bangladesh** stands out! Limitation: big symbols **overlap** in dense clusters.",
+     "who": "biome"
+    },
+    {
+     "id": "tea",
+     "start": 442.816,
+     "end": 456.725,
+     "cap": "**Ms Das:** Describe ANY graph with **T-E-A**! **T — Trend**: overall direction or correlation. **E — Evidence**: exact figures with **units** from BOTH axes plus change. **A — Anomaly**: any outlier breaking the pattern, with its exact value!",
+     "who": "ms_das"
+    },
+    {
+     "id": "teawork",
+     "start": 457.025,
+     "end": 474.604,
+     "cap": "**Gauge:** 3-mark **TEA** on clothing output (**2000–2024**): **Trend**: steep upward rise. **Evidence**: **50 bn** garments in **2000** to **125 bn** in **2024** — up **75 bn (+150%)**! **Anomaly**: **2020** dipped to **80 bn** during COVID-19 lockdowns!",
+     "who": "gauge"
+    },
+    {
+     "id": "mapcheck",
+     "start": 474.904,
+     "end": 482.264,
+     "cap": "**Ryan:** Quick rule: **rates** use **choropleth**, **totals** use **proportional symbols**, and ALWAYS tick **T, E, A** in the margin!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "numpeel",
+   "title": "Geo-numeracy & PEEL evaluations",
+   "short": "Stats & PEEL",
+   "card": true,
+   "start": 483.164,
+   "end": 571.971,
+   "lines": [
+    {
+     "id": "pct",
+     "start": 484.964,
+     "end": 498.745,
+     "cap": "**Gauge:** Percentage change: **N-O-O** — **(New − Old) ÷ Old × 100**! **ALWAYS** divide by **Old**! Doubling **50 → 100** is **+100%** (NOT +50%!), while halving **100 → 50** is **−50%**!",
+     "who": "gauge"
+    },
+    {
+     "id": "factory",
+     "start": 499.045,
+     "end": 515.92,
+     "cap": "**Ryan:** Factory output (thousands): **40, 44, 48, 36, 52**. Sum = **220** → **Mean** = **220 ÷ 5 = 44k**! **Range** = **52 − 36 = 16k**! Percentage rise **40 → 52**: **(52 − 40) ÷ 40 × 100 = +30%**!",
+     "who": "ryan"
+    },
+    {
+     "id": "median",
+     "start": 516.22,
+     "end": 538.108,
+     "cap": "**Biome:** **Mean vs Median** outlier trap! Four workers earn **$110, $115, $120, $125** and one director earns **$3,030**. Sum = **$3,500** → **Mean = $700** (skewed!). Sorted middle value: **Median = $120** — honest typical pay!",
+     "who": "biome"
+    },
+    {
+     "id": "peel",
+     "start": 538.408,
+     "end": 549.715,
+     "cap": "**Ms Das:** For 6- or 8-mark **'To what extent'** essays, use **PEEL**! State an **Opening Judgement**, write **PEEL 1** (**Point → Evidence → Explain → Link**), add **PEEL 2** ('However…'), and end with a **Weighed Conclusion**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "peeldemo",
+     "start": 550.015,
+     "end": 571.071,
+     "cap": "**Plate:** Live **PEEL** on boycotting Bangladesh clothes: **Opening**: disagree largely. **PEEL 1**: Rana Plaza (**2013**, **1,134 deaths**) & **2%–3%** pay show harm. **PEEL 2**: however, **>4M jobs** & **>80%** exports lift families. **Verdict**: binding accords & living wages beat boycotts!",
+     "who": "plate"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 571.971,
+   "end": 672.58,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 573.771,
+     "end": 579.488,
+     "cap": "**Ms Das:** Final bell in Room G3 — three memory hooks and seven Fast Fashion & Geo-Skills traps to dodge!",
+     "who": "ms_das"
+    },
+    {
+     "id": "hooks",
+     "start": 579.788,
+     "end": 591.692,
+     "cap": "**Ryan:** **T-E-A** for graphs (**Trend, Evidence, Anomaly**)! **P-E-E-L** for evaluations (**Point, Evidence, Explain, Link**)! And **N-O-O** for percentage change (**New minus Old, over Old**)!",
+     "who": "ryan"
+    },
+    {
+     "id": "t1",
+     "start": 591.992,
+     "end": 600.675,
+     "cap": "**Gauge:** Trap 1: NEVER divide by **NEW** in percentage change! Put **Old** on the bottom: doubling **50 → 100** is **+100%**, never +50%!",
+     "who": "gauge"
+    },
+    {
+     "id": "t2",
+     "start": 600.975,
+     "end": 612.985,
+     "cap": "**Biome:** Trap 2: swapping cotton for **polyester** isn't automatically green — it saves water, BUT uses oil (**CO₂**), sheds **microfibres**, and lasts **200+ years**!",
+     "who": "biome"
+    },
+    {
+     "id": "t3",
+     "start": 613.285,
+     "end": 628.795,
+     "cap": "**Plate:** Trap 3: NEVER write one-sidedly on Bangladesh! Balance **Rana Plaza 2013 (1,134 deaths)** with **>4M jobs** and **>80% of exports** — back binding accords and living wages!",
+     "who": "plate"
+    },
+    {
+     "id": "t4",
+     "start": 629.095,
+     "end": 640.593,
+     "cap": "**Ms Das:** Trap 4: **charity bins** don't erase overproduction — **~40%** of bales at **Kantamanto Market, Accra** become waste! Buy less, wear **2× longer (−50%)**, and repair first!",
+     "who": "ms_das"
+    },
+    {
+     "id": "t5",
+     "start": 640.893,
+     "end": 650.301,
+     "cap": "**Gauge:** Trap 5: separate maps! **Choropleth** shades **rates** (hiding gaps like Mumbai vs Bihar); **proportional symbols** scale circles for **totals** independent of area!",
+     "who": "gauge"
+    },
+    {
+     "id": "t6",
+     "start": 650.601,
+     "end": 660.585,
+     "cap": "**Biome:** Trap 6: NEVER just write 'the line goes up'! Check **Trend**, exact **Evidence with units** from BOTH axes, AND any **Anomaly** (2020's **80 bn** dip)!",
+     "who": "biome"
+    },
+    {
+     "id": "t7",
+     "start": 660.885,
+     "end": 671.68,
+     "cap": "**Ryan:** Trap 7: pick **median** over mean when outliers skew data — and name exact mechanisms like **Buriganga azo dyes**, **Aral Sea ~90% loss**, and **microfibres**!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 672.58,
+   "end": 815.299,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 674.38,
+     "end": 679.991,
+     "cap": "**Ryan:** Five quick-fire Room G3 questions! Say each answer out loud before time runs out.",
+     "who": "ryan"
+    },
+    {
+     "id": "q1",
+     "start": 680.291,
+     "end": 688.163,
+     "cap": "**Gauge:** A hoodie sells for **$50** and the stitcher receives **2%** of retail price. How much does the stitcher earn per hoodie?",
+     "who": "gauge"
+    },
+    {
+     "id": "a1",
+     "start": 692.463,
+     "end": 699.481,
+     "cap": "**Gauge:** **$1.00 per hoodie**! (**0.02 × $50 = $1.00** — workers typically get **1%–3%**!)",
+     "who": "gauge"
+    },
+    {
+     "id": "q2",
+     "start": 699.781,
+     "end": 712.197,
+     "cap": "**Biome:** **5 cotton T-shirts (2,700 L each)** + **1 pair of jeans (7,500 L)**: total virtual water — and which lake shrank **~90%**?",
+     "who": "biome"
+    },
+    {
+     "id": "a2",
+     "start": 716.497,
+     "end": 723.623,
+     "cap": "**Biome:** **21,000 litres** (**13,500 + 7,500**) — and Central Asia's **Aral Sea**!",
+     "who": "biome"
+    },
+    {
+     "id": "q3",
+     "start": 723.923,
+     "end": 734.141,
+     "cap": "**Plate:** A **$90** jacket worn **75 times**: what is its **cost per wear** — and what binding accord followed **Rana Plaza (2013)**?",
+     "who": "plate"
+    },
+    {
+     "id": "a3",
+     "start": 738.441,
+     "end": 746.271,
+     "cap": "**Plate:** **$1.20 per wear** (**$90 ÷ 75**) — and the **Bangladesh Accord on Fire and Building Safety**!",
+     "who": "plate"
+    },
+    {
+     "id": "q4",
+     "start": 746.571,
+     "end": 755.232,
+     "cap": "**Ms Das:** Country K's exports rose from **$25 billion** to **$40 billion**. Calculate the **percentage increase** using **N-O-O**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "a4",
+     "start": 759.532,
+     "end": 765.1,
+     "cap": "**Ms Das:** **+60%**! (**15 ÷ 25 × 100 = +60%** — always divide by Old!)",
+     "who": "ms_das"
+    },
+    {
+     "id": "q5",
+     "start": 765.4,
+     "end": 775.981,
+     "cap": "**Ryan:** Name **T-E-A**, pick **choropleth** or **proportional symbols** for Singapore's total garment imports, and choose **mean** or **median** with a CEO outlier!",
+     "who": "ryan"
+    },
+    {
+     "id": "a5",
+     "start": 780.281,
+     "end": 788.388,
+     "cap": "**Ryan:** **Trend, Evidence, Anomaly**; **proportional symbol map** (true totals regardless of area); and **median** (resists outliers)!",
+     "who": "ryan"
+    },
+    {
+     "id": "outro",
+     "start": 788.688,
+     "end": 796.155,
+     "cap": "**Ryan:** How many did you nail? Head to **Practise** to lock in supply chains, impacts, slow fashion, and Year 9 geographical skills!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting1",
+     "start": 796.455,
+     "end": 807.484,
+     "cap": "**Ryan:** Behold my **Slow-Fashion Capsule Shirt**! Thrifted at **Cloop** in Singapore, worn **60 times** for **80 cents a wear**, **Fairtrade**, and tracked on a **TEA** graph!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting2",
+     "start": 807.784,
+     "end": 814.099,
+     "cap": "**Gauge:** Low cost per wear, zero greenwashing, balanced **PEEL**, AND dividing by **Old**?! Stamp it — **Geo-Skills Pro**!",
+     "who": "gauge"
+    }
+   ]
+  }
+ ],
+ "total": 815.299
+}

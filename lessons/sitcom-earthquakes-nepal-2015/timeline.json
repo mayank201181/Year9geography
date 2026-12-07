@@ -1,0 +1,584 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Earthquake Crystal Ball",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.021,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.645,
+     "cap": "Room G3. Year 9 Geography, Singapore. Showcase day, and Ryan unveils a cardboard crystal ball beside a glue-stiff brick tower.",
+     "who": "narr"
+    },
+    {
+     "id": "ryan1",
+     "start": 9.945,
+     "end": 21.785,
+     "cap": "**Ryan:** Behold my **Quake Predictor 3000**! It predicts Tuesday's quake, puts the **epicentre** underground, shows **M7.8** barely beats **M5.8**, and my rigid tower NEVER bends!",
+     "who": "ryan"
+    },
+    {
+     "id": "plate1",
+     "start": 22.085,
+     "end": 31.109,
+     "cap": "**Plate:** Exact quake prediction is **impossible**! And the underground break is the **focus** — the **epicentre** sits on **Earth's surface** directly above it!",
+     "who": "plate"
+    },
+    {
+     "id": "gauge1",
+     "start": 31.409,
+     "end": 40.967,
+     "cap": "**Gauge:** Worse — **Moment Magnitude** is **logarithmic**! Jumping from **M5.8** to **M7.8** means **100×** bigger waves and **1,000×** more energy!",
+     "who": "gauge"
+    },
+    {
+     "id": "biome1",
+     "start": 41.267,
+     "end": 49.992,
+     "cap": "**Biome:** And Nepal's **Everest avalanche** was a **secondary** effect, NOT primary! Plus rigid towers snap; safe buildings **flex and absorb** shaking!",
+     "who": "biome"
+    },
+    {
+     "id": "das1",
+     "start": 50.292,
+     "end": 59.231,
+     "cap": "**Ms Das:** Deep breath! Today Room G3 decodes seismic waves, logarithmic scales, **Nepal's 2015 Gorkha earthquake**, and how the **3 Ps** save lives!",
+     "who": "ms_das"
+    },
+    {
+     "id": "title",
+     "start": 59.531,
+     "end": 63.221,
+     "cap": "**FAULT LINE LIVE** — Episode 2: The Earthquake Crystal Ball.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "waves",
+   "title": "Stick-slip faults, focus & seismic waves",
+   "short": "Focus & Waves",
+   "card": true,
+   "start": 65.021,
+   "end": 141.949,
+   "lines": [
+    {
+     "id": "quote",
+     "start": 66.821,
+     "end": 74.181,
+     "cap": "**Ms Das:** Geographers say: \"earthquakes don't kill people; collapsing buildings do.\" First, let's see how locked faults unleash **seismic waves**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "stickslip",
+     "start": 74.481,
+     "end": 84.956,
+     "cap": "**Plate:** Quakes strike along **all four plate margins** via a **stick-slip** cycle: plates move, jagged faults lock by **friction**, elastic pressure builds, then rock snaps suddenly!",
+     "who": "plate"
+    },
+    {
+     "id": "pwaves",
+     "start": 85.256,
+     "end": 95.283,
+     "cap": "**Biome:** Rupture radiates **seismic waves** outward. Fast push-pull **P-waves** (~**6 km/s**) arrive first and travel through **both solids and liquids**!",
+     "who": "biome"
+    },
+    {
+     "id": "swaves",
+     "start": 95.583,
+     "end": 107.188,
+     "cap": "**Plate:** Slower side-to-side **S-waves** (~**3.5 km/s**) travel through **solids only** — followed by rolling **surface waves** that cause the worst building collapse!",
+     "who": "plate"
+    },
+    {
+     "id": "focusepi",
+     "start": 107.488,
+     "end": 116.021,
+     "cap": "**Gauge:** Never swap these! The **focus (hypocentre)** is the **underground** rupture point along the fault; the **epicentre** is on **Earth's surface** directly above it!",
+     "who": "gauge"
+    },
+    {
+     "id": "mnemonic",
+     "start": 116.321,
+     "end": 122.679,
+     "cap": "**Ryan:** Memory hook! **F** is **Fault** below the floor for **Focus**; **E** is **Earth's surface** directly above for **Epicentre**!",
+     "who": "ryan"
+    },
+    {
+     "id": "depth",
+     "start": 122.979,
+     "end": 133.944,
+     "cap": "**Ms Das:** Depth matters! **Shallow-focus quakes (< 70 km)** shake far harder than **deep-focus quakes (> 300 km)** of identical magnitude, because waves lose less energy!",
+     "who": "ms_das"
+    },
+    {
+     "id": "wrap",
+     "start": 134.244,
+     "end": 141.049,
+     "cap": "**Ryan:** Locked in! Stick-slip rupture sends **P-waves**, **S-waves**, and **surface waves** from a **focus** beneath the **epicentre**!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "scales",
+   "title": "Logarithmic magnitude vs Mercalli scale",
+   "short": "Magnitude & Mercalli",
+   "card": true,
+   "start": 141.949,
+   "end": 244.797,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 143.749,
+     "end": 154.587,
+     "cap": "**Ms Das:** Puzzle! Nepal's **M7.8** quake killed nearly **9,000** people, while an **M5.8** two steps down causes modest damage. Twice as big? Not even close!",
+     "who": "ms_das"
+    },
+    {
+     "id": "mag",
+     "start": 154.887,
+     "end": 164.7,
+     "cap": "**Gauge:** **Moment Magnitude** — replacing the older **Richter Scale** — uses a **seismometer** or **seismograph** to measure objective energy at the focus: **one** decimal number per quake!",
+     "who": "gauge"
+    },
+    {
+     "id": "jumps",
+     "start": 165.0,
+     "end": 177.885,
+     "cap": "**Gauge:** It is **logarithmic**! Each **+1.0** step means **10×** wave amplitude and **≈ 32×** energy (**31.6×** exact). Each **+2.0** means **100×** amplitude and **1,000×** energy!",
+     "who": "gauge"
+    },
+    {
+     "id": "ex1",
+     "start": 178.185,
+     "end": 193.652,
+     "cap": "**Ryan:** Worked math: **M5.0** to **M7.0** is **+2.0** steps → **10² = 100×** amplitude and **31.623² = 1,000×** energy! **M5.0** to **M8.0** (+3.0) gives **10³ = 1,000×** amplitude!",
+     "who": "ryan"
+    },
+    {
+     "id": "mercalli",
+     "start": 193.952,
+     "end": 206.56,
+     "cap": "**Biome:** The **Modified Mercalli Scale (I–XII)** is **subjective**! Using eyewitnesses and damage surveys, **Roman numerals I** (barely felt) to **XII** (total destruction) give **many** values per quake!",
+     "who": "biome"
+    },
+    {
+     "id": "compare",
+     "start": 206.86,
+     "end": 218.849,
+     "cap": "**Plate:** Compare cleanly: **Moment Magnitude** is objective, logarithmic, and **one value**; **Mercalli** is subjective local shaking and damage, varying with distance, soil, and building strength!",
+     "who": "plate"
+    },
+    {
+     "id": "ex2",
+     "start": 219.149,
+     "end": 232.483,
+     "cap": "**Ms Das:** One **M6.8** quake hits two equidistant towns: Town X on **soft river mud** — which amplifies waves and can **liquefy** — with weak brick hits **Mercalli X**; Town Y on **bedrock** with steel frames stays **Mercalli V**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "tip",
+     "start": 232.783,
+     "end": 243.897,
+     "cap": "**Gauge:** Exam check! Read carefully: **amplitude** uses powers of **10** (**10×, 100×**), while **energy** uses **≈ 32×** (+1.0) and **1,000×** (+2.0)!",
+     "who": "gauge"
+    }
+   ]
+  },
+  {
+   "id": "nepal",
+   "title": "Nepal 2015: causes, primary & secondary",
+   "short": "Nepal 2015 Effects",
+   "card": true,
+   "start": 244.797,
+   "end": 377.961,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 246.597,
+     "end": 257.712,
+     "cap": "**Ms Das:** Mystery! Nepal's **M7.8** quake released **~63× LESS energy** than Japan's **M9.0** in 2011 — yet Kathmandu crumbled in 60 seconds. Why?",
+     "who": "ms_das"
+    },
+    {
+     "id": "cause",
+     "start": 258.012,
+     "end": 275.079,
+     "cap": "**Plate:** On Saturday **25 April 2015** (**11:56 am**), a **collision margin** snapped along the **Main Himalayan Thrust** as the **Indian Plate** drove into the **Eurasian Plate** at **4.5 cm/yr** — with **NO active volcanoes**!",
+     "who": "plate"
+    },
+    {
+     "id": "shallow",
+     "start": 275.379,
+     "end": 289.011,
+     "cap": "**Gauge:** Epicentre: **Barpak, Gorkha District** (**~80 km** NW of Kathmandu), **M7.8**, **very shallow focus (8–15 km; USGS 8.2 km)** — plus an **M7.3 aftershock** on **12 May 2015**!",
+     "who": "gauge"
+    },
+    {
+     "id": "vuln",
+     "start": 289.311,
+     "end": 302.943,
+     "cap": "**Biome:** **Kathmandu's soft ancient lake-bed clay** amplified shaking like jelly under dense **LIC unreinforced brick homes**. Luckily, Saturday midday timing meant schools were closed and farmers were outdoors!",
+     "who": "biome"
+    },
+    {
+     "id": "primary",
+     "start": 303.243,
+     "end": 317.643,
+     "cap": "**Gauge:** **Primary effects** (direct shaking): **~9,000 killed** (**~8,964**), **~22,000 injured**, **3.5 million homeless** (**>600,000** homes destroyed), **UNESCO Durbar Square**, **Dharahara Tower**, and **>7,000 schools** wrecked!",
+     "who": "gauge"
+    },
+    {
+     "id": "sec1",
+     "start": 317.943,
+     "end": 333.943,
+     "cap": "**Plate:** **Secondary effects** (knock-on): **Mount Everest avalanches** (**19–22** dead at Base Camp), a huge avalanche burying **Langtang Valley** (**250+** dead/missing), and **landslides** blocking roads and the **Kali Gandaki River**!",
+     "who": "plate"
+    },
+    {
+     "id": "sec2",
+     "start": 334.243,
+     "end": 350.691,
+     "cap": "**Gauge:** Economic hit: **~$5 billion** out of Nepal's **~$20 billion** annual GDP → **5 ÷ 20 × 100 = 25%** (**25–35% of GDP**!), plus a **tourism slump** (~800,000/yr), buried rice harvests, and tent-camp disease risks!",
+     "who": "gauge"
+    },
+    {
+     "id": "test",
+     "start": 350.991,
+     "end": 362.447,
+     "cap": "**Ms Das:** Use the **Direct Shaking Test**! Broken directly in 60 seconds (**Dharahara Tower**, homes) = **Primary**. Triggered afterward (**Everest avalanches**, road **landslides**) = **Secondary**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "ryan1",
+     "start": 362.747,
+     "end": 377.061,
+     "cap": "**Ryan:** Anchor facts: **25 April 2015**, **Indian–Eurasian collision**, **M7.8**, shallow **8–15 km**, **~9,000 dead**, **3.5M homeless**, **Langtang/Everest**, and **~$5 billion** lost!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "respond",
+   "title": "Nepal 2015: immediate vs long-term",
+   "short": "Nepal Responses",
+   "card": true,
+   "start": 377.961,
+   "end": 492.756,
+   "lines": [
+    {
+     "id": "bottleneck",
+     "start": 379.761,
+     "end": 392.049,
+     "cap": "**Ms Das:** Indian Air Force C-17 planes landed in **6 hours**, yet villages waited **over a week**! Three bottlenecks: single-runway **Tribhuvan Airport**, **landslide-cut roads**, and scarce **helicopters**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "imm1",
+     "start": 392.349,
+     "end": 407.624,
+     "cap": "**Gauge:** **Immediate responses** (hours–weeks): locals dug by hand alongside **India's Operation Maitri**, China, UK, USA, Japan, and **Singapore's SCDF Operation Lionheart** plus **SAF** medical & C-130 teams!",
+     "who": "gauge"
+    },
+    {
+     "id": "imm2",
+     "start": 407.924,
+     "end": 425.865,
+     "cap": "**Biome:** Charities — UK **DEC** (**>£85M**), Red Cross, Oxfam, UN — rushed **tents, clean water, rations, and field hospitals** before the monsoon, while **Facebook Safety Check** & **OpenStreetMap** tracked rubble!",
+     "who": "biome"
+    },
+    {
+     "id": "long1",
+     "start": 426.165,
+     "end": 440.032,
+     "cap": "**Plate:** **Long-term** (months–years — **Build Back Better**): Nepal's **NRA** enforced seismic codes, trained **>50,000 local masons**, and paid **~$3,000** housing grants in **3 inspected stages**!",
+     "who": "plate"
+    },
+    {
+     "id": "eval",
+     "start": 440.332,
+     "end": 452.897,
+     "cap": "**Ms Das:** Evaluate those staged grants! **Advantage:** inspections enforced real corner and timber-band seismic features. **Drawback:** remote engineer delays left families in iron shelters through cold winters and monsoons!",
+     "who": "ms_das"
+    },
+    {
+     "id": "long2",
+     "start": 453.197,
+     "end": 466.808,
+     "cap": "**Biome:** Long-term work rebuilt **>7,000 schools**, clinics, hydropower, and the **Araniko Highway** to China — while restoring **Durbar Square**, reinforced **Dharahara Tower**, and **Everest trails** to revive tourism!",
+     "who": "biome"
+    },
+    {
+     "id": "lic",
+     "start": 467.108,
+     "end": 480.036,
+     "cap": "**Gauge:** Even with **~$4 billion** pledged, LIC recovery took **5+ years**: rugged mountains, monsoons, low tax revenue, constitution disputes, grant bureaucracy, and a late-2015 border fuel blockade!",
+     "who": "gauge"
+    },
+    {
+     "id": "clock",
+     "start": 480.336,
+     "end": 491.856,
+     "cap": "**Ryan:** **Monsoon Clock** test! Rescue dogs, tents, water, and **Safety Check** (days) = **Immediate**. Codes, **50,000 masons**, schools, and **Durbar Square** (years) = **Long-Term**!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "manage",
+   "title": "Reducing risk: Predict, Protect & Prepare",
+   "short": "The 3 Ps",
+   "card": true,
+   "start": 492.756,
+   "end": 619.307,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 494.556,
+     "end": 508.081,
+     "cap": "**Ms Das:** Volcanoes give days of warning — yet Japan's billion-dollar network couldn't predict **11 March 2011 (M9.0, 2:46 pm)**! Buried fault stress snaps in milliseconds without reliable precursors.",
+     "who": "ms_das"
+    },
+    {
+     "id": "predict",
+     "start": 508.381,
+     "end": 525.107,
+     "cap": "**Plate:** First P — **PREDICT**! Exact date, time, and size prediction is **impossible**. Scientists map **30-year probabilities** via **seismic gaps** (western Nepal, southern San Andreas) and track weak precursors like foreshocks, GPS strain, and radon.",
+     "who": "plate"
+    },
+    {
+     "id": "eew",
+     "start": 525.407,
+     "end": 540.276,
+     "cap": "**Gauge:** **Early Warning (EEW)** like **J-Alert** detects **P-waves** AFTER rupture starts, warning **5–60 s** before **S-waves** — braking **27 Shinkansen trains** in 2011! That is **detection**, NOT prediction!",
+     "who": "gauge"
+    },
+    {
+     "id": "eewmath",
+     "start": 540.576,
+     "end": 555.189,
+     "cap": "**Ryan:** Warning math at **210 km**! S-waves (**3.5 km/s**) take **210 ÷ 3.5 = 60 s**; P-waves (**6.0 km/s**) take **210 ÷ 6.0 = 35 s** → **25 s gap** at the city, or **60 s** from an epicentre sensor!",
+     "who": "ryan"
+    },
+    {
+     "id": "protect1",
+     "start": 555.489,
+     "end": 573.047,
+     "cap": "**Plate:** Second P — **PROTECT** via **aseismic design** that **flexes**: rubber-and-lead **base isolation**, steel **cross-bracing**, and **Taipei 101's 660-tonne damper** cutting sway **40%**!",
+     "who": "plate"
+    },
+    {
+     "id": "protect2",
+     "start": 573.347,
+     "end": 584.312,
+     "cap": "**Biome:** Protect also adds **deep bedrock piles**, ductile steel frames, **shatterproof glass**, **automatic gas shut-off valves** to prevent secondary fires, and open **evacuation parks**!",
+     "who": "biome"
+    },
+    {
+     "id": "lictech",
+     "start": 584.612,
+     "end": 596.665,
+     "cap": "**Ms Das:** LIC contrast! Rural Nepal cannot afford $50M dampers — so **appropriate low-cost tech** saves more lives per dollar: horizontal **timber or concrete ring-beams**, **lightweight roofs**, and wire-mesh walls!",
+     "who": "ms_das"
+    },
+    {
+     "id": "prepare",
+     "start": 596.965,
+     "end": 610.213,
+     "cap": "**Ryan:** Third P — **PREPARE**! Practise **Drop, Cover, and Hold On** drills (Japan's **1 September** day), pack a **72-hour kit** with water, food, torch, **whistle**, radio, first-aid, and IDs, and bolt tall shelves!",
+     "who": "ryan"
+    },
+    {
+     "id": "eval",
+     "start": 610.513,
+     "end": 618.407,
+     "cap": "**Ms Das:** Six-mark verdict: since exact **Predict** is impossible, **Protect** and **Prepare** outperform it — matched to **HIC** versus **LIC** wealth!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 619.307,
+   "end": 703.787,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 621.107,
+     "end": 626.013,
+     "cap": "**Ms Das:** Final bell in Room G3! Lock in **four memory hooks** and dodge **six exam traps**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "hooks",
+     "start": 626.313,
+     "end": 640.095,
+     "cap": "**Ryan:** **F = Fault below / E = Earth's surface**! **10× Shake, 32× Energy (+1.0) · 100×, 1,000× (+2.0)**! **Drop, Cover, Hold On!** And the **3 Ps — Predict, Protect, Prepare**!",
+     "who": "ryan"
+    },
+    {
+     "id": "t1",
+     "start": 640.395,
+     "end": 650.165,
+     "cap": "**Plate:** Trap 1: NEVER put the **epicentre** underground! **Focus (hypocentre)** = underground break; **epicentre** = surface point directly above!",
+     "who": "plate"
+    },
+    {
+     "id": "t2",
+     "start": 650.465,
+     "end": 662.732,
+     "cap": "**Gauge:** Trap 2: magnitude is **logarithmic**! Separate **amplitude** (**10×** per +1.0) from **energy** (**≈ 32×** per +1.0; **1,000×** per +2.0), and note **Mercalli (I–XII)** varies by site!",
+     "who": "gauge"
+    },
+    {
+     "id": "t3",
+     "start": 663.032,
+     "end": 672.312,
+     "cap": "**Biome:** Trap 3: Nepal 2015 was a **collision margin** with **NO active volcanoes** — and the **Everest and Langtang avalanches** were **secondary effects**!",
+     "who": "biome"
+    },
+    {
+     "id": "t4",
+     "start": 672.612,
+     "end": 683.236,
+     "cap": "**Ms Das:** Trap 4: separate **immediate** (SAR, tents, water — hours–weeks) from **long-term** (codes, **50,000 masons**, schools — months–years) — and cite exact Nepal numbers!",
+     "who": "ms_das"
+    },
+    {
+     "id": "t5",
+     "start": 683.536,
+     "end": 691.877,
+     "cap": "**Plate:** Trap 5: seismometers CANNOT predict quake dates! **Earthquake Early Warning** detects **P-waves** **after** rupture starts — NOT before!",
+     "who": "plate"
+    },
+    {
+     "id": "t6",
+     "start": 692.177,
+     "end": 702.887,
+     "cap": "**Ryan:** Trap 6: safe towers **flex and absorb** energy — and rural Nepal needs **low-cost LIC retrofits** like **timber ring-beams**, never $50 million dampers!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 703.787,
+   "end": 841.791,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 705.587,
+     "end": 711.389,
+     "cap": "**Ryan:** Five quick-fire Room G3 questions! Say each answer out loud before the timer runs out.",
+     "who": "ryan"
+    },
+    {
+     "id": "q1",
+     "start": 711.689,
+     "end": 718.9,
+     "cap": "**Plate:** Distinguish **focus** from **epicentre** — and why do **shallow foci (< 70 km)** shake harder?",
+     "who": "plate"
+    },
+    {
+     "id": "a1",
+     "start": 723.2,
+     "end": 732.715,
+     "cap": "**Plate:** **Focus** = underground rupture point; **epicentre** = surface point directly above. Shallow waves travel less rock and lose less energy!",
+     "who": "plate"
+    },
+    {
+     "id": "q2",
+     "start": 733.015,
+     "end": 741.676,
+     "cap": "**Gauge:** Compared with **M5.0**, how many times larger is an **M7.0** quake's **wave amplitude** AND **energy released**?",
+     "who": "gauge"
+    },
+    {
+     "id": "a2",
+     "start": 745.976,
+     "end": 751.352,
+     "cap": "**Gauge:** +2.0 steps = **100×** wave amplitude (**10²**) and **1,000×** more energy (**31.623²**)!",
+     "who": "gauge"
+    },
+    {
+     "id": "q3",
+     "start": 751.652,
+     "end": 760.441,
+     "cap": "**Biome:** Which **plate margin** caused Nepal's **2015 M7.8** quake, and were the **Everest avalanches** primary or secondary?",
+     "who": "biome"
+    },
+    {
+     "id": "a3",
+     "start": 764.741,
+     "end": 772.08,
+     "cap": "**Biome:** A **collision margin** (Indian & Eurasian plates, NO volcanoes) — and the avalanches were **secondary effects**!",
+     "who": "biome"
+    },
+    {
+     "id": "q4",
+     "start": 772.38,
+     "end": 778.183,
+     "cap": "**Ms Das:** Name ONE **immediate response** and ONE **long-term response** to Nepal's 2015 earthquake!",
+     "who": "ms_das"
+    },
+    {
+     "id": "a4",
+     "start": 782.483,
+     "end": 794.408,
+     "cap": "**Ms Das:** **Immediate:** SAR teams (India, Singapore's Lionheart), tents, clean water, or **Safety Check**. **Long-term:** seismic codes, **50,000+ masons**, or rebuilding schools and **Durbar Square**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "q5",
+     "start": 794.708,
+     "end": 802.004,
+     "cap": "**Ryan:** Does **Early Warning** predict quakes before rupture — and name ONE **low-cost LIC retrofit** under Protect!",
+     "who": "ryan"
+    },
+    {
+     "id": "a5",
+     "start": 806.304,
+     "end": 817.035,
+     "cap": "**Ryan:** **No!** EEW detects fast **P-waves** **after** rupture starts. Low-cost LIC retrofits: **timber ring-beams**, lightweight roofs, or wire-mesh walls!",
+     "who": "ryan"
+    },
+    {
+     "id": "outro",
+     "start": 817.335,
+     "end": 824.396,
+     "cap": "**Ryan:** How many did you nail? Head to **Practise** now to lock in seismic waves, scales, Nepal 2015, and the 3 Ps!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting1",
+     "start": 824.696,
+     "end": 834.467,
+     "cap": "**Ryan:** Showcase fixed! Crystal ball swapped for a **P-wave detector**, rigid tower rebuilt with **base pads** and **timber ring-beams**, plus a **72-hour whistle kit**!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting2",
+     "start": 834.767,
+     "end": 840.591,
+     "cap": "**Plate:** Wait — it flexes cleanly AND the **focus** is underground?! Stamp it — **Quake-Safe Approved**!",
+     "who": "plate"
+    }
+   ]
+  }
+ ],
+ "total": 841.791
+}

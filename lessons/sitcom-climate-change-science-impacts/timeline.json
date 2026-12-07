@@ -1,0 +1,570 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Ozone Hole Heater",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.363,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.387,
+     "cap": "Room G3. Year 9 Geography, Singapore. Ten minutes before showcase, Ryan unveils his Climate Myth-Buster booth.",
+     "who": "narr"
+    },
+    {
+     "id": "ryan1",
+     "start": 8.687,
+     "end": 19.78,
+     "cap": "**Ryan:** Relax! One cool **Orchard Road** storm paused warming — plus the **ozone hole** heats Earth, **volcanoes** warm us, floating **sea ice** floods cities, and **positive feedback** sounds great!",
+     "who": "ryan"
+    },
+    {
+     "id": "biome1",
+     "start": 20.08,
+     "end": 29.104,
+     "cap": "**Biome:** Stop! One storm is **weather**, NOT **30-year climate**! And the **ozone hole** lets in **UV light** — climate change traps outgoing **infrared heat**!",
+     "who": "biome"
+    },
+    {
+     "id": "plate1",
+     "start": 29.404,
+     "end": 40.647,
+     "cap": "**Plate:** Leave volcanoes alone! Big eruptions blast **sulphate aerosols** that **cool** Earth for 1–3 years! And melting **floating sea ice** does NOT directly raise sea levels!",
+     "who": "plate"
+    },
+    {
+     "id": "gauge1",
+     "start": 40.947,
+     "end": 48.541,
+     "cap": "**Gauge:** And **positive feedback** NEVER means good news — it means **self-amplifying** warming that accelerates Arctic melt and permafrost thaw!",
+     "who": "gauge"
+    },
+    {
+     "id": "das1",
+     "start": 48.841,
+     "end": 59.679,
+     "cap": "**Ms Das:** Deep breath. Today we unpack the **enhanced greenhouse effect**, natural vs human causes, **800,000-year ice cores**, and why **+1.2 °C** hits people unequally!",
+     "who": "ms_das"
+    },
+    {
+     "id": "title",
+     "start": 59.979,
+     "end": 63.563,
+     "cap": "**FAULT LINE LIVE** — Episode 5: The Ozone Hole Heater.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "blanket",
+   "title": "Weather, climate & the greenhouse blanket",
+   "short": "Greenhouse Physics",
+   "card": true,
+   "start": 65.363,
+   "end": 149.351,
+   "lines": [
+    {
+     "id": "weather",
+     "start": 67.163,
+     "end": 76.059,
+     "cap": "**Ms Das:** Never confuse **weather** with **climate**. **Weather** is short-term (hours or days, like an Orchard Road storm). **Climate** is the average pattern over at least **30 years**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "venus",
+     "start": 76.359,
+     "end": 88.881,
+     "cap": "**Gauge:** Puzzle! **Venus** sits twice as far from the Sun as Mercury, yet hits **465 °C** vs **430 °C** — thanks to **96% CO₂**! Without air, Earth would freeze at **−18 °C** instead of **+15 °C**!",
+     "who": "gauge"
+    },
+    {
+     "id": "wavelength",
+     "start": 89.181,
+     "end": 103.517,
+     "cap": "**Biome:** Memorise **SW-In, LW-Trap**! Incoming **short-wave solar radiation** passes freely in; Earth emits outgoing **long-wave infrared heat**, which greenhouse gases absorb and re-emit back down!",
+     "who": "biome"
+    },
+    {
+     "id": "trace",
+     "start": 103.817,
+     "end": 116.383,
+     "cap": "**Ms Das:** **Nitrogen (78%)** and **oxygen (21%)** make **99%** of dry air yet stay transparent to heat. Trace molecules — **H₂O**, **CO₂**, **CH₄**, **N₂O** — vibrate and trap infrared!",
+     "who": "ms_das"
+    },
+    {
+     "id": "natural",
+     "start": 116.683,
+     "end": 127.883,
+     "cap": "**Biome:** The **natural greenhouse effect** adds **33 °C** of vital warmth (**−18 °C** to **+15 °C**). Human **enhanced greenhouse** warming thickens that blanket in the **troposphere**!",
+     "who": "biome"
+    },
+    {
+     "id": "ozone",
+     "start": 128.183,
+     "end": 138.209,
+     "cap": "**Gauge:** And **ozone depletion** is separate! **CFCs** thin stratospheric ozone, letting in harmful **UV** light — whereas climate change traps **outgoing infrared heat**!",
+     "who": "gauge"
+    },
+    {
+     "id": "ryanfix",
+     "start": 138.509,
+     "end": 148.451,
+     "cap": "**Ryan:** Locked in! Thirty-year **climate**, **SW-In / LW-Trap**, **natural** vital vs **enhanced** dangerous — and the **ozone hole** on a separate poster!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "causes",
+   "title": "Natural vs human causes & CO₂ math",
+   "short": "M-S-V vs F-A-D",
+   "card": true,
+   "start": 149.351,
+   "end": 260.008,
+   "lines": [
+    {
+     "id": "msvfad",
+     "start": 151.151,
+     "end": 159.556,
+     "cap": "**Ms Das:** Climate shifted naturally before humans — so why blame us for rapid warming since **1750**? Sort drivers with **M-S-V vs F-A-D**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "milan",
+     "start": 159.856,
+     "end": 175.003,
+     "cap": "**Biome:** Natural **M** is **Milankovitch cycles**: slow shifts in orbit (**eccentricity**, ~**100k yrs**), tilt (**obliquity**, ~**41k yrs**), and wobble (**precession**, ~**26k yrs**) — pacing ice ages over millennia!",
+     "who": "biome"
+    },
+    {
+     "id": "solar",
+     "start": 175.303,
+     "end": 186.225,
+     "cap": "**Gauge:** Natural **S** is **solar output**: sunspots follow an **11-year** cycle, plus dips like the **Maunder Minimum** — yet satellites since **1978** show flat solar energy while Earth warmed!",
+     "who": "gauge"
+    },
+    {
+     "id": "volc",
+     "start": 186.525,
+     "end": 201.693,
+     "cap": "**Plate:** Natural **V** is **volcanoes**: **Pinatubo (1991)** injected **SO₂ sulphate aerosols**, cooling Earth **~0.5 °C** for **1–3 years** — and volcanoes emit **<1%** of human CO₂ (**0.2–0.3** vs **~37 Bt/yr**)!",
+     "who": "plate"
+    },
+    {
+     "id": "fossil",
+     "start": 201.993,
+     "end": 214.473,
+     "cap": "**Gauge:** Human **F — Fossil fuels**: coal, oil, and gas release **>75%** of emissions! **CO₂** rose from **~280 ppm** (1750) to **420+ ppm** — tracked since **1958** on Hawaii's **Mauna Loa Keeling Curve**!",
+     "who": "gauge"
+    },
+    {
+     "id": "ag",
+     "start": 214.773,
+     "end": 229.408,
+     "cap": "**Biome:** Human **A — Agriculture**: cattle, sheep, and flooded **rice paddies** emit **methane (CH₄)** — **28–30×** CO₂ over **100 yrs** (**~80×** over **20**). Fertilisers emit **N₂O** (**~273×**)!",
+     "who": "biome"
+    },
+    {
+     "id": "deforest",
+     "start": 229.708,
+     "end": 238.86,
+     "cap": "**Ms Das:** Human **D — Deforestation** is a **double blow**: clearing the **Amazon** or **Southeast Asian peat forests** releases stored **CO₂** AND removes a living **carbon sink**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "co2calc",
+     "start": 239.16,
+     "end": 250.275,
+     "cap": "**Ryan:** CO₂ math! **280 ppm** (1750) to **420 ppm** (2024): **420 − 280 = 140**. Divide by **ORIGINAL 280**: **140 ÷ 280 = 0.5**, × **100 = 50% increase**!",
+     "who": "ryan"
+    },
+    {
+     "id": "pair",
+     "start": 250.575,
+     "end": 259.108,
+     "cap": "**Gauge:** Exam habit: check **timescale & direction** for **M-S-V**, divide by the **original** value, and match each **F-A-D** driver to its exact gas!",
+     "who": "gauge"
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Ice cores, T-E-A & rising sea levels",
+   "short": "Evidence & T-E-A",
+   "card": true,
+   "start": 260.008,
+   "end": 379.816,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 261.808,
+     "end": 273.157,
+     "cap": "**Ms Das:** Thermometers began around **1850** and satellites in the **1970s** — so how do we know **420+ ppm CO₂** breaks an **800,000-year** ceiling? Nature keeps **climate proxies**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "direct",
+     "start": 273.457,
+     "end": 288.412,
+     "cap": "**Gauge:** **Direct records** (stations, **Argo floats**, satellites) show **~+1.2 °C** since **1850–1900**! Since **1979**, Arctic sea ice shrank **12–13%/decade** as glaciers & ice sheets melt!",
+     "who": "gauge"
+    },
+    {
+     "id": "sealevel",
+     "start": 288.712,
+     "end": 306.824,
+     "cap": "**Plate:** Seas rose **20–24 cm** since **1900** (**~1.4 → >3.6–4.5 mm/yr**)! **TWO** causes: **thermal expansion (~40–50%)** (>90% ocean heat) PLUS **melting land ice (~50–60%)**!",
+     "who": "plate"
+    },
+    {
+     "id": "floating",
+     "start": 307.124,
+     "end": 318.943,
+     "cap": "**Plate:** Why NOT floating Arctic sea ice? By **Archimedes' Principle**, floating ice already displaces its own mass of water — like an ice cube melting in a full glass without overflowing!",
+     "who": "plate"
+    },
+    {
+     "id": "icecore",
+     "start": 319.243,
+     "end": 334.688,
+     "cap": "**Biome:** **Proxy records**! Antarctic **ice cores** drilled **3 km** deep (**EPICA Dome C**, **Vostok**) trap bubbles across **800,000 years** — proving CO₂ stayed **180–280 ppm** before spiking past **420 ppm**!",
+     "who": "biome"
+    },
+    {
+     "id": "proxies",
+     "start": 334.988,
+     "end": 348.407,
+     "cap": "**Ms Das:** **Tree rings (dendrochronology)** grow wide in warm wet years and narrow in droughts. **Phenology** shows **Kyoto's 1,200-yr cherry blossom diaries** (since **812 CE**) shifting to late March!",
+     "who": "ms_das"
+    },
+    {
+     "id": "tea",
+     "start": 348.707,
+     "end": 363.192,
+     "cap": "**Gauge:** Describe graphs with **T-E-A**: **Trend** (faster after 1980), **Evidence** (two values + units: **−0.1 °C** in 1900 to **+1.2 °C** in 2023), **Anomaly** (**1945–70** dip or **2016 El Niño** spike)!",
+     "who": "gauge"
+    },
+    {
+     "id": "slrcalc",
+     "start": 363.492,
+     "end": 378.916,
+     "cap": "**Ryan:** Sea-level math! **1.5** to **4.5 mm/yr**: **3.0 ÷ 1.5 × 100 = 200%** (tripled!). Over **50 years** at **4.5 mm/yr**: **4.5 × 50 = 225 mm**, ÷ **10 = 22.5 cm**!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "feedbacks",
+   "title": "Feedback loops, oceans & extreme weather",
+   "short": "Physical Impacts",
+   "card": true,
+   "start": 379.816,
+   "end": 500.477,
+   "lines": [
+    {
+     "id": "albedo",
+     "start": 381.616,
+     "end": 397.04,
+     "cap": "**Ms Das:** Bright ice reflects up to **85%** of sunlight (**albedo ~0.85**), while dark ocean absorbs **>90%** (**albedo ~0.06**). Melt ice and warming speeds up — **positive feedback** means **self-amplifying**, NOT good!",
+     "who": "ms_das"
+    },
+    {
+     "id": "iceloop",
+     "start": 397.34,
+     "end": 412.465,
+     "cap": "**Biome:** **Loop 1 — Ice–Albedo**: warming melts bright sea ice → dark ocean exposed → lower albedo absorbs more sunlight → extra warming melts more ice! That drives **Arctic amplification** (**3–4× faster** warming)!",
+     "who": "biome"
+    },
+    {
+     "id": "arctcalc",
+     "start": 412.765,
+     "end": 426.909,
+     "cap": "**Ryan:** Arctic math! **1.2 °C × 3.5 = 4.2 °C**! Ice reflects **85%** (absorbs **15%**); seawater reflects **10%** (absorbs **90%**) — **75 percentage points** more, **6×** the energy!",
+     "who": "ryan"
+    },
+    {
+     "id": "permloop",
+     "start": 427.209,
+     "end": 443.636,
+     "cap": "**Plate:** **Loop 2 — Permafrost**: ground frozen ≥ **2 yrs** (Siberia, Alaska, Canada) holds **1,400–1,600 Bt** carbon. Thawing lets microbes release **CH₄** & **CO₂**, amplifying warming!",
+     "who": "plate"
+    },
+    {
+     "id": "bleach",
+     "start": 443.936,
+     "end": 458.165,
+     "cap": "**Biome:** Ocean crisis 1 — **Coral bleaching**: **+1–2 °C** marine heatwaves make corals expel symbiotic **zooxanthellae** algae, turning white and starving — **Great Barrier Reef** hit five times (**2016–2024**)!",
+     "who": "biome"
+    },
+    {
+     "id": "acid",
+     "start": 458.465,
+     "end": 473.313,
+     "cap": "**Gauge:** Ocean crisis 2 — **Ocean acidification**: oceans absorb **25–30%** of CO₂, forming **carbonic acid (H₂CO₃)**! Surface pH fell **8.2 → 8.1** (**~30% more acidic**), weakening calcium carbonate shells!",
+     "who": "gauge"
+    },
+    {
+     "id": "weather",
+     "start": 473.613,
+     "end": 488.632,
+     "cap": "**Gauge:** Seas over **26.5 °C** fuel fiercer **tropical cyclones**! Air holds **~7% more water vapour per +1 °C**, driving extreme rain AND megafires (**Australia 2019–20**, **Canada 2023**), squeezing **polar bears** and **pika**!",
+     "who": "gauge"
+    },
+    {
+     "id": "loopchain",
+     "start": 488.932,
+     "end": 499.577,
+     "cap": "**Ms Das:** Exam gold: trace feedbacks as a **4-step closed loop**, separate **bleaching (heat)** from **acidification (CO₂)** — and link Arctic sea-ice loss to faster **Greenland** land-ice melt!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "title": "Climate injustice: four places compared",
+   "short": "Unequal Impacts",
+   "card": true,
+   "start": 500.477,
+   "end": 621.053,
+   "lines": [
+    {
+     "id": "justice",
+     "start": 502.277,
+     "end": 516.272,
+     "cap": "**Ms Das:** **Vulnerability = Exposure × Sensitivity ÷ Adaptive Capacity**. **HICs** hold the largest historical emissions per person, while **LICs** and **SIDS** suffer worst — **climate injustice**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "maldives",
+     "start": 516.572,
+     "end": 532.828,
+     "cap": "**Gauge:** **Maldives (SIDS)**: **<0.01%** global CO₂, ~**1,200 islands**, **80% <1 m**! Erosion, **saltwater intrusion**, and bleaching hit tourism (**>25% GDP**), forcing raised **Hulhumalé (~2 m)**!",
+     "who": "gauge"
+    },
+    {
+     "id": "bangladesh",
+     "start": 533.128,
+     "end": 552.797,
+     "cap": "**Plate:** **Bangladesh (LIC/NEE)**: **Ganges–Brahmaputra–Meghna** delta (**>170M** people, **~0.3%** global CO₂). A **1 m** rise floods **10–15%** of land, displacing **15–20M+** people, while **salinisation** ruins rice paddies!",
+     "who": "plate"
+    },
+    {
+     "id": "sahel",
+     "start": 553.097,
+     "end": 568.479,
+     "cap": "**Biome:** **The Sahel** (Mali, Niger, Chad, Burkina Faso, Sudan): hotter droughts drive **desertification**, crop loss, and **climate migration** — yet the **1951 Refugee Convention** omits climate refugees!",
+     "who": "biome"
+    },
+    {
+     "id": "singapore",
+     "start": 568.779,
+     "end": 583.157,
+     "cap": "**Ms Das:** **Singapore (HIC)**: **~30% of land <5 m**, imports **>90% of food**, and **Urban Heat Island** warms us ~**2×** faster! Yet **high adaptive capacity** (**S$100B+** coastal defences) sharply cuts human danger!",
+     "who": "ms_das"
+    },
+    {
+     "id": "health",
+     "start": 583.457,
+     "end": 596.62,
+     "cap": "**Biome:** Warmer, wetter air expands insect **vectors**: **Aedes** mosquitoes boost **dengue** in Singapore, and **Anopheles** push **malaria** into **East African highlands** — while heat hits low-income outdoor workers hardest!",
+     "who": "biome"
+    },
+    {
+     "id": "ratio",
+     "start": 596.92,
+     "end": 611.192,
+     "cap": "**Ryan:** Inequality math! An HIC emitting **14 tonnes CO₂/person** vs a Sahel LIC at **0.7 tonnes**: **14 ÷ 0.7 = 140 ÷ 7 = 20 times** greater!",
+     "who": "ryan"
+    },
+    {
+     "id": "compare",
+     "start": 611.492,
+     "end": 620.153,
+     "cap": "**Gauge:** Exam rule: compare **exposure** AND **adaptive capacity**, cite exact place figures, and chain physical → social → economic → health impacts!",
+     "who": "gauge"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 621.053,
+   "end": 707.816,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 622.853,
+     "end": 628.251,
+     "cap": "**Ms Das:** Final bell in Room G3 — three memory hooks and six Year 9 Climate Change traps to dodge!",
+     "who": "ms_das"
+    },
+    {
+     "id": "hooks",
+     "start": 628.551,
+     "end": 641.585,
+     "cap": "**Ryan:** **SW-In, LW-Trap**! **M-S-V vs F-A-D** (Milankovitch, Solar, Volcanoes vs Fossil fuels, Agriculture, Deforestation)! And **T-E-A** (Trend, Evidence, Anomaly)!",
+     "who": "ryan"
+    },
+    {
+     "id": "t1",
+     "start": 641.885,
+     "end": 652.552,
+     "cap": "**Biome:** Trap 1: NEVER blame the **ozone hole** (CFCs & UV) — and **natural** greenhouse keeps Earth at **+15 °C**, while human **enhanced** warming is the threat!",
+     "who": "biome"
+    },
+    {
+     "id": "t2",
+     "start": 652.852,
+     "end": 660.468,
+     "cap": "**Ms Das:** Trap 2: never write just traps sunlight! State incoming **short-wave solar** passes in and outgoing **long-wave infrared heat** is trapped!",
+     "who": "ms_das"
+    },
+    {
+     "id": "t3",
+     "start": 660.768,
+     "end": 670.56,
+     "cap": "**Plate:** Trap 3: sea-level rise needs **BOTH** **thermal expansion** AND **melting land ice** — NEVER claim melting **floating sea ice** raises sea level directly!",
+     "who": "plate"
+    },
+    {
+     "id": "t4",
+     "start": 670.86,
+     "end": 682.081,
+     "cap": "**Biome:** Trap 4: **positive feedback** means **self-amplifying**, NOT good! Separate **coral bleaching** (heat stress) from **ocean acidification** (dissolved CO₂ lowering pH)!",
+     "who": "biome"
+    },
+    {
+     "id": "t5",
+     "start": 682.381,
+     "end": 693.795,
+     "cap": "**Plate:** Trap 5: one cold week is **weather**, not **30-year climate** — and **volcanoes** cool Earth short-term via sulphate aerosols while emitting **<1%** of human CO₂!",
+     "who": "plate"
+    },
+    {
+     "id": "t6",
+     "start": 694.095,
+     "end": 706.916,
+     "cap": "**Gauge:** Trap 6: always divide by the **original** value in percentage math — and cite named places (**Maldives 80% <1 m**, **Bangladesh delta**, **Sahel**, **Singapore 30% <5 m**)!",
+     "who": "gauge"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 707.816,
+   "end": 852.156,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 709.616,
+     "end": 715.909,
+     "cap": "**Ryan:** Five quick-fire Room G3 climate questions! Say each answer out loud before the timer runs out.",
+     "who": "ryan"
+    },
+    {
+     "id": "q1",
+     "start": 716.209,
+     "end": 723.292,
+     "cap": "**Biome:** Using wavelengths, explain how greenhouse gases warm Earth — and why the **ozone hole** is separate!",
+     "who": "biome"
+    },
+    {
+     "id": "a1",
+     "start": 727.592,
+     "end": 737.384,
+     "cap": "**Biome:** **Short-wave solar** passes in; greenhouse gases trap outgoing **long-wave infrared heat**! Ozone depletion is **CFCs** letting in **UV** light!",
+     "who": "biome"
+    },
+    {
+     "id": "q2",
+     "start": 737.684,
+     "end": 745.727,
+     "cap": "**Plate:** Name the **TWO** main causes of global **sea-level rise** — and why floating sea ice doesn't directly add to it!",
+     "who": "plate"
+    },
+    {
+     "id": "a2",
+     "start": 750.027,
+     "end": 758.88,
+     "cap": "**Plate:** **Thermal expansion** AND **melting land ice** (glaciers, Greenland, Antarctica)! Floating sea ice already displaces its own mass!",
+     "who": "plate"
+    },
+    {
+     "id": "q3",
+     "start": 759.18,
+     "end": 766.049,
+     "cap": "**Gauge:** If global sea level rises at **4 mm/year** for **40 years**, how many **centimetres** does it rise?",
+     "who": "gauge"
+    },
+    {
+     "id": "a3",
+     "start": 770.349,
+     "end": 777.816,
+     "cap": "**Gauge:** **16 cm**! (**4 × 40 = 160 mm**, ÷ **10 = 16 cm**!)",
+     "who": "gauge"
+    },
+    {
+     "id": "q4",
+     "start": 778.116,
+     "end": 783.193,
+     "cap": "**Ms Das:** What causes **coral bleaching**, and what separately causes **ocean acidification**?",
+     "who": "ms_das"
+    },
+    {
+     "id": "a4",
+     "start": 787.493,
+     "end": 797.712,
+     "cap": "**Ms Das:** **Bleaching** = marine **heat stress** (**+1–2 °C**) expelling symbiotic algae. **Acidification** = **dissolved CO₂** forming **carbonic acid**, lowering pH!",
+     "who": "ms_das"
+    },
+    {
+     "id": "q5",
+     "start": 798.012,
+     "end": 805.5,
+     "cap": "**Ryan:** Give **two** reasons **Singapore** is physically exposed — AND why its risk is lower than the **Maldives** or **Bangladesh**!",
+     "who": "ryan"
+    },
+    {
+     "id": "a5",
+     "start": 809.8,
+     "end": 821.875,
+     "cap": "**Ryan:** **~30% of land <5 m** and **>90% food imports** (plus heat/dengue) — yet **high adaptive capacity** (**S$100B+** coastal defences) lowers risk!",
+     "who": "ryan"
+    },
+    {
+     "id": "outro",
+     "start": 822.175,
+     "end": 829.172,
+     "cap": "**Ryan:** How many did you nail? Head to **Practise** now to lock in greenhouse physics, ice cores, feedback loops, and climate justice!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting1",
+     "start": 829.472,
+     "end": 841.909,
+     "cap": "**Ryan:** Showcase board rebuilt! **SW-In, LW-Trap** separated from ozone, **M-S-V vs F-A-D** sorted, **thermal expansion + land ice** tank bubbling, and **four places** mapped!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting2",
+     "start": 842.209,
+     "end": 850.956,
+     "cap": "**Biome:** Wait — he even relabelled **positive feedback** as **self-amplifying** and hid the Orchard Road umbrella selfie?! Stamp it — **Climate Certified**!",
+     "who": "biome"
+    }
+   ]
+  }
+ ],
+ "total": 852.156
+}

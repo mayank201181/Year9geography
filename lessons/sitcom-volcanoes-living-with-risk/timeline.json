@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Lava-Proof Villa",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.869,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.581,
+     "cap": "Room G3. Year 9 Geography, Singapore. Ryan unveils his volcano holiday brochure — and four instant disaster traps.",
+     "who": "narr"
+    },
+    {
+     "id": "ryan1",
+     "start": 9.881,
+     "end": 22.319,
+     "cap": "**Ryan:** Behold my **Lava-Proof Villa**! Flat sunbathing roof, tiny concrete wall in a steep valley — since only lava kills, shield volcanoes are steep, nobody knows the danger, and eruptions can't be predicted!",
+     "who": "ryan"
+    },
+    {
+     "id": "plate1",
+     "start": 22.619,
+     "end": 32.923,
+     "cap": "**Plate:** Scrap that brochure! **Shield volcanoes** are **wide and gentle** from runny basalt — it's steep **composite cones** with sticky, high-**viscosity** magma that explode!",
+     "who": "plate"
+    },
+    {
+     "id": "biome1",
+     "start": 33.223,
+     "end": 45.852,
+     "cap": "**Biome:** Worse — slow lava rarely kills! A **700 °C pyroclastic flow** at **100+ km/h** will vault your wall, **lahars** will rush that valley, and wet ash will crush your flat roof!",
+     "who": "biome"
+    },
+    {
+     "id": "gauge1",
+     "start": 46.152,
+     "end": 57.139,
+     "cap": "**Gauge:** Plus over **800 million people** live within **100 km** of active volcanoes for rational economic and social reasons — and scientists CAN spot warning signs days ahead!",
+     "who": "gauge"
+    },
+    {
+     "id": "das1",
+     "start": 57.439,
+     "end": 66.335,
+     "cap": "**Ms Das:** Deep breath, Ryan. Let's link magma viscosity to volcano shape, split primary from secondary hazards, weigh why millions stay, and master the **3 Ps**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "title",
+     "start": 66.635,
+     "end": 70.069,
+     "cap": "**FAULT LINE LIVE** — Episode 3: The Lava-Proof Villa.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "shapes",
+   "title": "Shield vs composite volcanoes",
+   "short": "Volcano Shapes",
+   "card": true,
+   "start": 71.869,
+   "end": 201.192,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 73.669,
+     "end": 86.107,
+     "cap": "**Ms Das:** Pour warm water and cold thick honey onto a plate! Water spreads wide and lets bubbles escape; honey piles steeply and traps gas. That single property is **viscosity** — how thick and resistant to flowing magma is!",
+     "who": "ms_das"
+    },
+    {
+     "id": "silica",
+     "start": 86.407,
+     "end": 99.207,
+     "cap": "**Biome:** **Viscosity** depends on **silica (SiO₂)** content and temperature. Inside molten rock, silica links into long, tangled chains — more silica means stickier magma and trapped gas bubbles!",
+     "who": "biome"
+    },
+    {
+     "id": "shield",
+     "start": 99.507,
+     "end": 118.493,
+     "cap": "**Plate:** **Shield volcanoes** form at **constructive margins** (**Iceland**, Mid-Atlantic Ridge) or **hotspots** (**Mauna Loa**, **Kīlauea** in **Hawaii**). Their **basaltic lava** has low silica (**~50%**), hits **1,100–1,200 °C**, and is **low viscosity** (runny)!",
+     "who": "plate"
+    },
+    {
+     "id": "shieldshape",
+     "start": 118.793,
+     "end": 133.897,
+     "cap": "**Gauge:** Runny lava flows kilometres into **lava-only layers**, forming a **wide base** and **gentle slopes (2°–10°)** — **frequent, effusive** (non-explosive) eruptions! **Mauna Loa** rises over **9 km** from the seafloor yet stays remarkably flat!",
+     "who": "gauge"
+    },
+    {
+     "id": "composite",
+     "start": 134.197,
+     "end": 152.608,
+     "cap": "**Plate:** **Composite volcanoes (stratovolcanoes)** form at **destructive subduction margins** — **Mount Merapi**, **Mount Fuji**, **Mount Vesuvius**. Their **andesitic/acidic magma** is **60–70% silica**, cooler (**800–950 °C**), and **high viscosity**!",
+     "who": "plate"
+    },
+    {
+     "id": "compshape",
+     "start": 152.908,
+     "end": 169.313,
+     "cap": "**Biome:** Sticky lava cools fast near the vent, piling into **steep 25°–35° cones** with **alternating layers of ash and lava**! Trapped water vapour, **CO₂**, and **SO₂** build pressure until eruptions are **infrequent and violently explosive**!",
+     "who": "biome"
+    },
+    {
+     "id": "fieldex",
+     "start": 169.613,
+     "end": 186.808,
+     "cap": "**Ryan:** Field data check! **180 km** inland from a trench, **32° slopes**, **64% silica**, alternating ash and andesite → explosive **composite volcano**! Mid-ocean island, **6° slopes**, **50% silica** basalt → gentle **shield volcano**!",
+     "who": "ryan"
+    },
+    {
+     "id": "chain",
+     "start": 187.108,
+     "end": 200.292,
+     "cap": "**Ms Das:** Always chain: **plate margin → silica & viscosity → gas trapping → slope & eruption style**! Hook it: **SHIELD** (Spreads Horizontally In Easy Lava Drifts) vs **CONE** (Clogged, Oozes slowly, Narrow steep sides, Explodes)!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "hazards",
+   "title": "Primary & secondary volcanic hazards",
+   "short": "Volcanic Hazards",
+   "card": true,
+   "start": 201.192,
+   "end": 349.908,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 202.992,
+     "end": 217.435,
+     "cap": "**Ms Das:** Deadly puzzle! During **Mount Merapi 2010** (**353 deaths**) and Colombia's **Nevado del Ruiz 1985** (**23,000 deaths**), lava killed almost nobody. What hazards move too fast to outrun even by car?",
+     "who": "ms_das"
+    },
+    {
+     "id": "test",
+     "start": 217.735,
+     "end": 228.401,
+     "cap": "**Gauge:** Use the **direct-from-vent test**! **Primary hazards** emerge directly from the eruption; **secondary hazards** are knock-on impacts triggered afterwards by water, weather, or human systems!",
+     "who": "gauge"
+    },
+    {
+     "id": "pyro",
+     "start": 228.701,
+     "end": 248.84,
+     "cap": "**Plate:** Primary killer: **pyroclastic flows** — ground-hugging avalanches of gas, ash, and rock hitting **300–700 °C** and **100–300+ km/h** (**Merapi 2010**; **Pompeii AD 79**)! Plus **tephra** — volcanic bombs down to jagged glass **ashfall**!",
+     "who": "plate"
+    },
+    {
+     "id": "lavagas",
+     "start": 249.14,
+     "end": 267.316,
+     "cap": "**Biome:** Also primary: slow **lava flows** (**700–1,200 °C**) rarely kill but destroy homes and roads (**Kīlauea 2018**, **La Palma 2021**); plus toxic **gases** — **SO₂** (acid rain), dense valley-pooling **CO₂**, and **H₂S**!",
+     "who": "biome"
+    },
+    {
+     "id": "lahar",
+     "start": 267.616,
+     "end": 286.88,
+     "cap": "**Plate:** Secondary killer: **lahars** — volcanic mudflows! Loose ash plus **heavy tropical rain** or **melted summit snow** races down river valleys at **40–70 km/h** like wet concrete — even **weeks or years** later (**Armero 1985**, **Pinatubo 1991**)!",
+     "who": "plate"
+    },
+    {
+     "id": "aviation",
+     "start": 287.18,
+     "end": 299.489,
+     "cap": "**Gauge:** Fine glass ash melts inside jet engines! Iceland's **Eyjafjallajökull** (**2010**) closed European airspace for **6 days**, cancelling **100,000+ flights** and stranding **10 million travellers**!",
+     "who": "gauge"
+    },
+    {
+     "id": "ashroof",
+     "start": 299.789,
+     "end": 319.693,
+     "cap": "**Biome:** Wet rock ash is **2.5× denser than water** — **10–15 cm** weighs over **200 kg/m²**, buckling roofs and smothering crops! Colossal eruptions like **Pinatubo 1991** inject **SO₂** aerosols that cool Earth **~0.5 °C** for **1–2 years**!",
+     "who": "biome"
+    },
+    {
+     "id": "kaliputih",
+     "start": 319.993,
+     "end": 331.428,
+     "cap": "**Ms Das:** Worked example: three weeks after Merapi erupts, monsoon rain washes loose ash down the **Kali Putih** valley burying **40 homes**. That's a **lahar** — a **secondary hazard** triggered later by rainfall!",
+     "who": "ms_das"
+    },
+    {
+     "id": "speedmath",
+     "start": 331.728,
+     "end": 349.008,
+     "cap": "**Ryan:** Travel-time math! A village is **12 km** down-valley; a pyroclastic flow races at **144 km/h**. Time = **12 ÷ 144 = 1/12 hour × 60 = 5 minutes** — impossible to outrun once it starts!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "whylive",
+   "title": "Why 800 million live near volcanoes",
+   "short": "Living with Risk",
+   "card": true,
+   "start": 349.908,
+   "end": 463.123,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 351.708,
+     "end": 365.447,
+     "cap": "**Ms Das:** **Java** in Indonesia — roughly England's size — packs **30+ active volcanoes** yet supports **150+ million people**! That's **risk perception**: certain daily rewards outweigh a rare blast every **50–200 years**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "soils",
+     "start": 365.747,
+     "end": 382.323,
+     "cap": "**Biome:** Economic pull factors (**F-G-T-M**)! **F — Fertile soils**: **weathered** ash and basalt (fresh ash is barren!) release **potassium, phosphorus, magnesium**. Around **Mount Merapi** and Sicily's **Mount Etna**, farmers reap **2–3 crops/yr**!",
+     "who": "biome"
+    },
+    {
+     "id": "geotherm",
+     "start": 382.623,
+     "end": 401.247,
+     "cap": "**Plate:** **G — Geothermal energy**! Underground magma boils groundwater into steam spinning electricity turbines. **Iceland** gets **25–30% of its electricity** and heats **85–90% of its homes** geothermally — even warming pavements and greenhouses!",
+     "who": "plate"
+    },
+    {
+     "id": "tourmine",
+     "start": 401.547,
+     "end": 416.501,
+     "cap": "**Gauge:** **T — Tourism**: **Mount Fuji**, Iceland's **Blue Lagoon**, and **Pompeii** fund hotels and guides. **M — Mining**: **copper, gold, pumice**, and yellow **sulphur** — East Java's **Kawah Ijen** miners carry **70–90 kg** baskets despite toxic gas!",
+     "who": "gauge"
+    },
+    {
+     "id": "social",
+     "start": 416.801,
+     "end": 433.783,
+     "cap": "**Biome:** Pair **F-G-T-M** with social **F-P-M**! **F — Family & cultural ties** (Javanese ceremonies around Merapi); **P — Poverty & lack of choice** (cannot afford safe land elsewhere); **M — Monitoring trust & long dormancy**!",
+     "who": "biome"
+    },
+    {
+     "id": "yieldmath",
+     "start": 434.083,
+     "end": 451.213,
+     "cap": "**Ryan:** Rice harvest math! Non-volcanic soil gives **4.5 t/ha** vs **7.2 t/ha** near Merapi. Increase: **7.2 − 4.5 = 2.7**. Divide by **4.5 = 0.6**, times **100 = 60% higher yield**!",
+     "who": "ryan"
+    },
+    {
+     "id": "balance",
+     "start": 451.513,
+     "end": 462.223,
+     "cap": "**Ms Das:** Exam gold: balance at least one **economic** factor (**F-G-T-M**) with one **social** factor (**F-P-M**), naming real places like **Merapi**, **Etna**, **Iceland**, and **Kawah Ijen**!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "predict",
+   "title": "Monitoring & predicting eruptions",
+   "short": "Monitor & Predict",
+   "card": true,
+   "start": 463.123,
+   "end": 540.495,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 464.923,
+     "end": 477.509,
+     "cap": "**Ms Das:** Earthquakes snap faults abruptly in seconds with no reliable short-term warning. Yet **Pinatubo (1991)** and **Merapi (2010)** WERE predicted days ahead — because rising magma leaves **four measurable signs**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "seismotilt",
+     "start": 477.809,
+     "end": 495.111,
+     "cap": "**Plate:** Meet **S-T-G-T**! **S — Seismometers** log swarms of small quakes and rhythmic **harmonic tremors** as magma cracks rock. **T — Tiltmeters** act like precision spirit levels spotting flank **bulges**, confirmed by **GPS & InSAR** satellites!",
+     "who": "plate"
+    },
+    {
+     "id": "gastherm",
+     "start": 495.411,
+     "end": 510.152,
+     "cap": "**Gauge:** **G — Gas spectrometers** track escaping fumarole gases: as shallow magma depressurises, **sulphur dioxide (SO₂)** spikes! **T — Thermal cameras** and water sensors detect rising crater heat, melting snow, and acidic crater lakes!",
+     "who": "gauge"
+    },
+    {
+     "id": "multi",
+     "start": 510.452,
+     "end": 522.953,
+     "cap": "**Biome:** Why combine ALL four? Rain can trigger tiny landslides on seismometers, or magma can stall underground — cross-checking **S-T-G-T** sensors prevents costly false alarms!",
+     "who": "biome"
+    },
+    {
+     "id": "drill",
+     "start": 523.253,
+     "end": 539.595,
+     "cap": "**Ryan:** 48-hour drill! Tremors jump **5 to 180/hr** (**seismometers**), flank bulges **9 cm** (**tiltmeters/GPS**), and **SO₂ triples** (**gas spectrometers**)! Verdict: raise **Red Warning**, declare an **exclusion zone**, and evacuate now!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "protect",
+   "title": "Protect, prepare & the 3 Ps",
+   "short": "Protect & Prepare",
+   "card": true,
+   "start": 540.495,
+   "end": 606.069,
+   "lines": [
+    {
+     "id": "threeps",
+     "start": 542.295,
+     "end": 553.964,
+     "cap": "**Ms Das:** Volcanoes can't be stopped, so hazard managers use the **3 Ps**: **Predict** (monitor warning signs), **Protect** (engineering & land-use planning), and **Prepare** (evacuation plans & education)!",
+     "who": "ms_das"
+    },
+    {
+     "id": "zones",
+     "start": 554.264,
+     "end": 565.443,
+     "cap": "**Gauge:** **Protect** starts with **hazard maps** banning permanent housing in flow valleys and enforcing temporary **exclusion zones** — like the **10–20 km radius** around **Mount Merapi** in **2010**!",
+     "who": "gauge"
+    },
+    {
+     "id": "sabo",
+     "start": 565.743,
+     "end": 579.78,
+     "cap": "**Plate:** Diversion barriers and concrete **sabo dams** (**Japan** & **Indonesia**) trap boulders, slow small lahars, and divert slow lava — but **NEVER** stop a massive **100+ km/h pyroclastic flow**!",
+     "who": "plate"
+    },
+    {
+     "id": "roofs",
+     "start": 580.08,
+     "end": 590.32,
+     "cap": "**Biome:** And scrap Ryan's flat villa roof! In ash-prone cities, **steep-pitched reinforced roofs** make heavy wet volcanic ash slide safely off instead of buckling the building!",
+     "who": "biome"
+    },
+    {
+     "id": "prep",
+     "start": 590.62,
+     "end": 605.169,
+     "cap": "**Ms Das:** **Prepare** uses **four-tier alerts** (Normal → Advisory → Watch → Warning/Evacuate), drills, shelters, **ash masks**, and **livestock evacuation** so farmers don't sneak back for cattle — saving **350,000+** around Merapi in **2010**!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 606.069,
+   "end": 690.635,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 607.869,
+     "end": 613.437,
+     "cap": "**Ms Das:** Final bell in Room G3 — three memory hooks and six Year 9 Volcano exam traps to dodge!",
+     "who": "ms_das"
+    },
+    {
+     "id": "hooks",
+     "start": 613.737,
+     "end": 623.892,
+     "cap": "**Ryan:** **SHIELD vs CONE** for shapes! **F-G-T-M** plus **F-P-M** for living with risk! And **S-T-G-T** for Shake, Tilt, Gas, and Temperature monitoring!",
+     "who": "ryan"
+    },
+    {
+     "id": "t1",
+     "start": 624.192,
+     "end": 632.917,
+     "cap": "**Plate:** Trap 1: volcanoes do NOT happen at every plate boundary — **conservative** and **collision** margins trigger quakes with **ZERO volcanoes**!",
+     "who": "plate"
+    },
+    {
+     "id": "t2",
+     "start": 633.217,
+     "end": 645.847,
+     "cap": "**Biome:** Trap 2: always use the keyword **viscosity** — and never swap shapes: **shield = gentle (2°–10°)** runny basalt; **composite = steep (25°–35°)** sticky ash and lava!",
+     "who": "biome"
+    },
+    {
+     "id": "t3",
+     "start": 646.147,
+     "end": 655.683,
+     "cap": "**Gauge:** Trap 3: apply the direct-from-vent test! **Pyroclastic flows**, **tephra**, **lava**, and **gases** are **primary**; **lahars**, **roof collapse**, and **flight bans** are **secondary**!",
+     "who": "gauge"
+    },
+    {
+     "id": "t4",
+     "start": 655.983,
+     "end": 666.351,
+     "cap": "**Biome:** Trap 4: pair **economic** pull factors with **social** reasons (poverty, family ties, monitoring trust) — and remember ash only becomes fertile after **weathering**!",
+     "who": "biome"
+    },
+    {
+     "id": "t5",
+     "start": 666.651,
+     "end": 676.976,
+     "cap": "**Plate:** Trap 5: chain **instrument → physical sign → underground cause** (e.g. **tiltmeter → flank bulge → rising magma inflating chamber**)!",
+     "who": "plate"
+    },
+    {
+     "id": "t6",
+     "start": 677.276,
+     "end": 689.735,
+     "cap": "**Ryan:** Trap 6: drop named examples (**Mauna Loa**, **Merapi**, **Fuji**, **Iceland**, **Etna**) and concrete prep (**exclusion zones, sabo dams, steep roofs, ash masks**) — never vague getting ready!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 690.635,
+   "end": 844.788,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 692.435,
+     "end": 698.237,
+     "cap": "**Ryan:** Five quick-fire Room G3 questions! Say each answer out loud before the timer runs out.",
+     "who": "ryan"
+    },
+    {
+     "id": "q1",
+     "start": 698.537,
+     "end": 711.679,
+     "cap": "**Plate:** Which volcano type forms at **destructive margins** with **high-viscosity silica-rich magma**, **25°–35° alternating ash-and-lava cones**, and violent explosions?",
+     "who": "plate"
+    },
+    {
+     "id": "a1",
+     "start": 715.979,
+     "end": 722.443,
+     "cap": "**Plate:** A **composite volcano (stratovolcano)** — like **Mount Merapi**, **Mount Fuji**, or **Mount Vesuvius**!",
+     "who": "plate"
+    },
+    {
+     "id": "q2",
+     "start": 722.743,
+     "end": 733.559,
+     "cap": "**Biome:** Weeks after an eruption, monsoon rain washes loose ash down a river valley like wet concrete. Name this hazard and classify it as **primary** or **secondary**!",
+     "who": "biome"
+    },
+    {
+     "id": "a2",
+     "start": 737.859,
+     "end": 744.941,
+     "cap": "**Biome:** A **lahar** (volcanic mudflow) — a **secondary hazard**, triggered after eruption by rain mixing with loose ash!",
+     "who": "biome"
+    },
+    {
+     "id": "q3",
+     "start": 745.241,
+     "end": 754.585,
+     "cap": "**Gauge:** A pyroclastic flow races at **144 km/h** down a **12 km** valley. How many **minutes** until it hits the village?",
+     "who": "gauge"
+    },
+    {
+     "id": "a3",
+     "start": 758.885,
+     "end": 767.696,
+     "cap": "**Gauge:** **5 minutes**! (**12 ÷ 144 = 1/12 hour × 60 = 5 minutes** — impossible to outrun!)",
+     "who": "gauge"
+    },
+    {
+     "id": "q4",
+     "start": 767.996,
+     "end": 777.617,
+     "cap": "**Ms Das:** Name **ONE economic** reason (**F-G-T-M**) and **ONE social** reason (**F-P-M**) why millions live near active volcanoes!",
+     "who": "ms_das"
+    },
+    {
+     "id": "a4",
+     "start": 781.917,
+     "end": 790.728,
+     "cap": "**Ms Das:** Economic: **fertile weathered soils**, **geothermal energy** (Iceland), **tourism**, or **mining**. Social: **family ties**, **poverty**, or **trust in monitoring**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "q5",
+     "start": 791.028,
+     "end": 800.052,
+     "cap": "**Ryan:** Which slope sensor works like a precision spirit level to spot bulging — and can concrete walls stop a major pyroclastic flow?",
+     "who": "ryan"
+    },
+    {
+     "id": "a5",
+     "start": 804.352,
+     "end": 812.885,
+     "cap": "**Ryan:** A **tiltmeter**! And **NO** — barriers divert slow lava or small lahars, never huge pyroclastic flows, so evacuation saves lives!",
+     "who": "ryan"
+    },
+    {
+     "id": "outro",
+     "start": 813.185,
+     "end": 819.969,
+     "cap": "**Ryan:** How many did you nail? Head to **Practise** now to lock in volcano shapes, hazards, living with risk, and the 3 Ps!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting1",
+     "start": 820.269,
+     "end": 834.307,
+     "cap": "**Ryan:** Brochure binned — **Volcano Safety Guide** unveiled! Steep ash-shedding roofs, **sabo dams** for lahars, a **20 km exclusion zone**, **livestock shelters**, and all four **S-T-G-T** sensors online!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting2",
+     "start": 834.607,
+     "end": 843.588,
+     "cap": "**Plate:** Wait — he moved the hotel out of the pyroclastic valley and swapped flat roofs for steep reinforced ones?! Stamp that — **Geography Approved**!",
+     "who": "plate"
+    }
+   ]
+  }
+ ],
+ "total": 844.788
+}

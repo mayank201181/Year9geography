@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The 40-Metre Tidal Wave",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 62.299,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.341,
+     "cap": "Room G3. Year 9 Geography, Singapore. Ryan wheels in a surfboard beside his tsunami poster.",
+     "who": "narr"
+    },
+    {
+     "id": "ryan1",
+     "start": 7.621,
+     "end": 19.696,
+     "cap": "**Ryan:** Behold! A tsunami is a curling **tidal wave** — safe after wave one! In **Japan 2011**, skyscrapers fell, shaking cracked **Fukushima**, and **Nepal** lost less at **$5 billion**!",
+     "who": "ryan"
+    },
+    {
+     "id": "plate1",
+     "start": 19.976,
+     "end": 27.827,
+     "cap": "**Plate:** NEVER say **tidal wave**! Tides come from the Moon's gravity — tsunamis come from a **submarine megathrust** snapping upward as a **wave train**!",
+     "who": "plate"
+    },
+    {
+     "id": "biome1",
+     "start": 28.107,
+     "end": 39.008,
+     "cap": "**Biome:** Tokyo towers swayed safely! Over **90%** of Japan's **~18,500** deaths were **drowning**, and a **15 m** wave flooded **Fukushima's** backup generators!",
+     "who": "biome"
+    },
+    {
+     "id": "gauge1",
+     "start": 39.288,
+     "end": 48.739,
+     "cap": "**Gauge:** Look at **% of GDP**! Japan's **US$235B+** was **~4% of GDP**, while Nepal's **US$5B** wiped out **~25%**!",
+     "who": "gauge"
+    },
+    {
+     "id": "das1",
+     "start": 49.019,
+     "end": 56.315,
+     "cap": "**Ms Das:** Park the surfboard, Ryan! Let's master **coastal shoaling**, **Japan 2011**, and the **HIC vs LIC** risk gap.",
+     "who": "ms_das"
+    },
+    {
+     "id": "title",
+     "start": 56.595,
+     "end": 60.499,
+     "cap": "**FAULT LINE LIVE** — Episode 4: The 40-Metre Tidal Wave.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "shoaling",
+   "title": "Tsunami generation & coastal shoaling",
+   "short": "Tsunami Physics",
+   "card": true,
+   "start": 62.299,
+   "end": 181.948,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 64.099,
+     "end": 76.28,
+     "cap": "**Ms Das:** Deep Pacific ships barely notice a sea rise **under 1 m** in **15 minutes** — yet **30 minutes** later it slams towns **20–40 m** tall! **Tsunami** means **\"harbour wave\"**, moving the whole ocean column.",
+     "who": "ms_das"
+    },
+    {
+     "id": "megathrust",
+     "start": 76.56,
+     "end": 88.101,
+     "cap": "**Plate:** At a **destructive subduction margin**, locked plates bend the upper crust like a spring — until the **submarine megathrust** snaps **5–10+ m vertically upward**, launching a **wave train**!",
+     "who": "plate"
+    },
+    {
+     "id": "transform",
+     "start": 88.381,
+     "end": 101.032,
+     "cap": "**Plate:** An underwater **conservative (transform)** fault — even **M7.8** — rarely triggers a big tsunami, because plates slide **horizontally sideways** without lifting water vertically!",
+     "who": "plate"
+    },
+    {
+     "id": "deep",
+     "start": 101.312,
+     "end": 112.533,
+     "cap": "**Gauge:** In **deep ocean** (**~4,000 m**), tsunamis race at jet speed (**~720–800 km/h**) with huge **wavelengths** (**100–200+ km**) and tiny heights (**~0.5–1 m**).",
+     "who": "gauge"
+    },
+    {
+     "id": "shoal",
+     "start": 112.813,
+     "end": 128.237,
+     "cap": "**Biome:** Near shore, **coastal shoaling** hits! **S-F-W-H**: **S**hallower seabed → **F**riction slows the front (**30–50 km/h**) → **W**avelength compresses → water bunches like a motorway bottleneck so **H**eight towers **10–40 m**!",
+     "who": "biome"
+    },
+    {
+     "id": "formula",
+     "start": 128.517,
+     "end": 146.971,
+     "cap": "**Gauge:** Speed obeys **v = √(g × d)** (**g ≈ 10 m/s²**)! At **4,000 m**: **v = √40,000 = 200 m/s** × **3.6** = **720 km/h**! Over **180 km**: **180 ÷ 720 = 0.25 h × 60 = 15 min**!",
+     "who": "gauge"
+    },
+    {
+     "id": "shallowcalc",
+     "start": 147.251,
+     "end": 157.661,
+     "cap": "**Ryan:** At **90 m** near shore: **v = √(10 × 90) = √900 = 30 m/s** (**108 km/h**) — far slower than **200 m/s** offshore, so water piles skyward!",
+     "who": "ryan"
+    },
+    {
+     "id": "drawdown",
+     "start": 157.941,
+     "end": 171.68,
+     "cap": "**Biome:** Watch for **coastal drawdown**! When the **trough** arrives first, seawater drains far offshore exposing bare mudflats and fish. Evacuate uphill immediately — and stay high, as **Wave 2 or 3** is often taller!",
+     "who": "biome"
+    },
+    {
+     "id": "sfwh",
+     "start": 171.96,
+     "end": 181.048,
+     "cap": "**Ryan:** Surfboard retired! **Vertical megathrust**, **S-F-W-H** shoaling, **v = √(10 × d)**, and run uphill on **drawdown**!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "tohoku",
+   "title": "Japan 2011: causes & primary impacts",
+   "short": "Japan 2011 Causes",
+   "card": true,
+   "start": 181.948,
+   "end": 270.637,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 183.748,
+     "end": 195.951,
+     "cap": "**Ms Das:** Japan built **10 m seawalls** and earthquake-proof skyscrapers. On **11 March 2011**, Tokyo towers swayed safely — yet **~18,500** died! Over **90%** drowned in the tsunami, not collapsing buildings.",
+     "who": "ms_das"
+    },
+    {
+     "id": "cause",
+     "start": 196.231,
+     "end": 214.641,
+     "cap": "**Plate:** At **14:46 on 11 March 2011**, along the **Japan Trench**, the **Pacific Plate** subducting under the **Okhotsk microplate** (**North American / Eurasian** zone) at **~8–9 cm/yr** tore **~500 km** of seafloor (**24–30 km** deep), **70–130 km east of Sendai**!",
+     "who": "plate"
+    },
+    {
+     "id": "uplift",
+     "start": 214.921,
+     "end": 226.121,
+     "cap": "**Plate:** It triggered a **Magnitude 9.0** quake — Japan's strongest ever! The seabed snapped up **7–10 m**, while eastern **Honshu** sank **~1 m**, lowering seawalls!",
+     "who": "plate"
+    },
+    {
+     "id": "primary",
+     "start": 226.401,
+     "end": 239.948,
+     "cap": "**Gauge:** **Primary impacts** struck in **15–30 minutes**: **~18,500 dead or missing** (~15,900 dead, ~2,500 missing), **6,000+ injured**, **120,000+ buildings destroyed**, flattening **Minamisanriku** and **Rikuzentakata**!",
+     "who": "gauge"
+    },
+    {
+     "id": "sendai",
+     "start": 240.228,
+     "end": 249.401,
+     "cap": "**Biome:** Across the flat **Sendai** plain, **10–15 m** waves surged **10 km inland**, submerging **Sendai Airport**, roads, rails, and ports!",
+     "who": "biome"
+    },
+    {
+     "id": "rias",
+     "start": 249.681,
+     "end": 259.537,
+     "cap": "**Biome:** Inside narrow **V-shaped bays (rias)** along the **Sanriku** coast like **Miyako**, funnelling pushed waves to **38–40.5 m** — overtopping **10 m seawalls**!",
+     "who": "biome"
+    },
+    {
+     "id": "blindspot",
+     "start": 259.817,
+     "end": 269.737,
+     "cap": "**Ms Das:** Engineers built **6–10 m** walls for recent **M8** quakes — overlooking geological sand beds proving rare **M9** megathrusts hit **Tōhoku** once every **~1,000 years**!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "secondary",
+   "title": "Fukushima Daiichi & secondary impacts",
+   "short": "Fukushima & Costs",
+   "card": true,
+   "start": 270.637,
+   "end": 356.233,
+   "lines": [
+    {
+     "id": "rule",
+     "start": 272.437,
+     "end": 280.693,
+     "cap": "**Ms Das:** Separate **primary impacts** (direct shaking and tsunami hits) from **secondary impacts** (knock-on disasters afterward) — starting with **Fukushima Daiichi**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "fukushima1",
+     "start": 280.973,
+     "end": 294.883,
+     "cap": "**Gauge:** **Fukushima's** reactors shut down safely in **M9.0** shaking! Then a **~14–15 m** tsunami topped its **5.7 m** seawall — pouring **15 − 5.7 = 9.3 m** of seawater over the wall!",
+     "who": "gauge"
+    },
+    {
+     "id": "fukushima2",
+     "start": 295.163,
+     "end": 308.539,
+     "cap": "**Plate:** Seawater flooded basement **diesel backup generators**, cutting cooling power! **Three reactor cores** melted down, forcing **~150,000+ residents** out of a **20 km exclusion zone**!",
+     "who": "plate"
+    },
+    {
+     "id": "shelters",
+     "start": 308.819,
+     "end": 320.467,
+     "cap": "**Biome:** Next secondary blow: freezing snow! Over **450,000** sheltered in cold halls, **4.4 million** homes lost electricity, and **1.5 million** lost water!",
+     "who": "biome"
+    },
+    {
+     "id": "economy",
+     "start": 320.747,
+     "end": 332.544,
+     "cap": "**Gauge:** World Bank losses hit **US$235 billion+** — history's costliest disaster! Flooded factories stalled **Toyota, Sony, and Honda** worldwide, and Japan shut its nuclear fleet.",
+     "who": "gauge"
+    },
+    {
+     "id": "anchors",
+     "start": 332.824,
+     "end": 346.499,
+     "cap": "**Ryan:** Five anchors: **11-9-40-18.5-235**! **11 March** · **M9.0** · **40 m** wave · **18,500** dead/missing · **US$235B+** plus **Fukushima**!",
+     "who": "ryan"
+    },
+    {
+     "id": "separate",
+     "start": 346.779,
+     "end": 355.333,
+     "cap": "**Ms Das:** Keep **primary** (drowning, Sendai Airport, flattened towns) apart from **secondary** (Fukushima, cold shelters, power cuts, global car and tech delays)!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "responses",
+   "title": "Japan 2011: immediate & long-term",
+   "short": "Japan's Responses",
+   "card": true,
+   "start": 356.233,
+   "end": 468.627,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 358.033,
+     "end": 368.401,
+     "cap": "**Ms Das:** At **14:46 on 11 March 2011**, **27 Shinkansen bullet trains** sped up to **270 km/h**. How many passengers died? **ZERO!**",
+     "who": "ms_das"
+    },
+    {
+     "id": "pwaves",
+     "start": 368.681,
+     "end": 383.487,
+     "cap": "**Gauge:** Fast **P-waves** (**~6–8 km/s**) beat destructive **S-waves** (**~3.5–4.5 km/s**)! Near-light-speed alerts gave **15–60 s** warning — **JMA** sent SMS, TV, and sirens, while **UrEDAS** auto-braked all **27 Shinkansen** safely!",
+     "who": "gauge"
+    },
+    {
+     "id": "kamaishi",
+     "start": 383.767,
+     "end": 397.612,
+     "cap": "**Biome:** Drills sparked the **\"Miracle of Kamaishi\"**: **99.8%** of **~3,000** pupils ran uphill! Ancient tsunami stones warned **\"Do not build your homes below this point!\"** — obeying villages survived unscathed.",
+     "who": "biome"
+    },
+    {
+     "id": "rescue",
+     "start": 397.892,
+     "end": 413.252,
+     "cap": "**Plate:** More **immediate responses** (seconds–weeks): **~100,000 Self-Defense Force (SDF) troops** in **48 hours**, rescue aid from **20+ nations** (UK, USA, China, Singapore), **2,000+ shelters**, and Fukushima seawater cooling.",
+     "who": "plate"
+    },
+    {
+     "id": "seawalls",
+     "start": 413.532,
+     "end": 428.807,
+     "cap": "**Ms Das:** **Long-term** (months–years): **~400 km** of taller seawalls (**12.5–14.7 m**), pine forests, and elevated roads. **Evaluate!** Pro: blocks moderate waves and buys time. Con: costly, blocks views, harms fisheries and tourism, and risks **false security**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "relocate",
+     "start": 429.087,
+     "end": 439.817,
+     "cap": "**Biome:** Smarter zoning! **Rikuzentakata** and **Minamisanriku** raised ground **10+ m** or moved homes onto **hillsides**, leaving low red zones for parks, ports, and warehouses.",
+     "who": "biome"
+    },
+    {
+     "id": "snet",
+     "start": 440.097,
+     "end": 457.591,
+     "cap": "**Gauge:** Initial 2011 alerts guessed **3–6 m** for **20 minutes**. Now **S-net** links **150+ seafloor pressure gauges** along **5,500 km** of Japan Trench cable! Japan also raised nuclear diesels and grew renewables — though **LNG** briefly raised **CO₂**.",
+     "who": "gauge"
+    },
+    {
+     "id": "sort",
+     "start": 457.871,
+     "end": 467.727,
+     "cap": "**Ryan:** Time-horizon test! **Immediate**: **Shinkansen braking** and **100,000 SDF troops**! **Long-term**: **hillside relocation** and **150+ S-net gauges**!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "hiclic",
+   "title": "HIC vs LIC: Japan 2011 vs Nepal 2015",
+   "short": "HIC vs LIC Paradox",
+   "card": true,
+   "start": 468.627,
+   "end": 591.431,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 470.427,
+     "end": 485.104,
+     "cap": "**Ms Das:** **Japan 2011 (HIC)** hit **M9.0** — **~60× more energy** than **Nepal 2015 (LIC, Gorkha, M7.8, shallow 8–15 km, landlocked)** — plus a **40 m** tsunami! Yet why did Nepal suffer a deeper relative blow?",
+     "who": "ms_das"
+    },
+    {
+     "id": "buildings",
+     "start": 485.384,
+     "end": 502.707,
+     "cap": "**Plate:** **Buildings**: Japan's strict **aseismic** codes (base isolation, cross-bracing) saved towers in **M9.0** shaking. In **Nepal**, unreinforced brick and mud homes collapsed across **Kathmandu** and villages — **~9,000 dead**, **~22,000 injured**, **3.5 million homeless**!",
+     "who": "plate"
+    },
+    {
+     "id": "paradox",
+     "start": 502.987,
+     "end": 520.309,
+     "cap": "**Gauge:** **Economic paradox**! HIC Japan (GDP/capita **~US$46,000**) lost **US$235B+** in insured coastal assets — **47×** more total dollars than LIC Nepal (**~US$750**/capita, **US$5B**)! Now check **% of GDP**!",
+     "who": "gauge"
+    },
+    {
+     "id": "gdpmath",
+     "start": 520.589,
+     "end": 537.549,
+     "cap": "**Gauge:** Japan: **235 ÷ 5,875 × 100 = 4% of GDP** (cushioned by insurance)! Nepal: **5 ÷ 20 × 100 = 25% of GDP** — losing a **quarter** of its economy and mountain tourism — over **6×** deeper shock!",
+     "who": "gauge"
+    },
+    {
+     "id": "aid",
+     "start": 537.829,
+     "end": 553.787,
+     "cap": "**Biome:** **Healthcare & aid**: Japan self-funded recovery, deployed **100,000 SDF troops** in hours, and reopened roads in weeks. In Nepal, landslides blocked **Langtang** and **Gorkha**, forcing heavy foreign **NGO** aid and slow rebuilding.",
+     "who": "biome"
+    },
+    {
+     "id": "physical",
+     "start": 554.067,
+     "end": 566.696,
+     "cap": "**Ms Das:** Dodge the death-toll trap! Japan had more deaths (**~18,500** vs **~9,000**) ONLY because an **M9.0** megathrust launched a **40 m tsunami**, whereas Nepal's inland **M7.8** quake had no tsunami!",
+     "who": "ms_das"
+    },
+    {
+     "id": "risk",
+     "start": 566.976,
+     "end": 579.243,
+     "cap": "**Gauge:** **Disaster Risk Equation**: **Risk = (Hazard × Exposure × Vulnerability) ÷ Capacity to Cope**! Wealth raises exposed dollars while slashing vulnerability and boosting coping capacity.",
+     "who": "gauge"
+    },
+    {
+     "id": "behag",
+     "start": 579.523,
+     "end": 590.531,
+     "cap": "**Ryan:** Checklist **B-E-H-A-G**: **B**uildings · **E**conomy ($ vs % GDP) · **H**ealthcare · **A**id · **G**eography! Write: **Whereas Japan lost 4% of GDP, Nepal lost 25%!**",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 591.431,
+   "end": 665.744,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 593.231,
+     "end": 597.817,
+     "cap": "**Ms Das:** Final bell in Room G3 — three memory hooks and six Tsunami exam traps!",
+     "who": "ms_das"
+    },
+    {
+     "id": "hooks",
+     "start": 598.097,
+     "end": 610.108,
+     "cap": "**Ryan:** **S-F-W-H** for shoaling! **11-9-40-18.5-235** for Japan 2011! And **B-E-H-A-G** for HIC vs LIC!",
+     "who": "ryan"
+    },
+    {
+     "id": "t1",
+     "start": 610.388,
+     "end": 618.068,
+     "cap": "**Plate:** Trap 1: NEVER call a tsunami a **tidal wave** (tides are lunar!) — and stay high after wave one, as tsunamis hit as a **wave train**!",
+     "who": "plate"
+    },
+    {
+     "id": "t2",
+     "start": 618.348,
+     "end": 626.369,
+     "cap": "**Biome:** Trap 2: always name **seabed friction** in **coastal shoaling** — friction slows the front so water piles **10–40 m** high!",
+     "who": "biome"
+    },
+    {
+     "id": "t3",
+     "start": 626.649,
+     "end": 635.396,
+     "cap": "**Gauge:** Trap 3: separate **primary** (40 m waves, >90% drowning, Sendai Airport) from **secondary** impacts (Fukushima diesels, 450,000 in snow, Toyota and Sony delays)!",
+     "who": "gauge"
+    },
+    {
+     "id": "t4",
+     "start": 635.676,
+     "end": 644.572,
+     "cap": "**Ms Das:** Trap 4: separate **immediate** (P-wave alerts, 27 Shinkansen, 100,000 SDF) from **long-term responses** (14 m seawalls, hillside relocation, S-net)!",
+     "who": "ms_das"
+    },
+    {
+     "id": "t5",
+     "start": 644.852,
+     "end": 656.329,
+     "cap": "**Gauge:** Trap 5: never quote **$235B vs $5B** without **% of GDP** (**~4% vs ~25%**) AND physical hazard (**M9.0 + tsunami** vs **M7.8 inland**)!",
+     "who": "gauge"
+    },
+    {
+     "id": "t6",
+     "start": 656.609,
+     "end": 664.844,
+     "cap": "**Ryan:** Trap 6: convert units (**m/s × 3.6 = km/h**; **h × 60 = min**) — and weigh BOTH pros and cons of **14 m seawalls**!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 665.744,
+   "end": 805.92,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 667.544,
+     "end": 672.088,
+     "cap": "**Ryan:** Five quick-fire Room G3 questions! Say each answer out loud first.",
+     "who": "ryan"
+    },
+    {
+     "id": "q1",
+     "start": 672.368,
+     "end": 680.261,
+     "cap": "**Biome:** Using **S-F-W-H**, explain why a **1 m** open-ocean tsunami towers to **10–40 m** at the coast!",
+     "who": "biome"
+    },
+    {
+     "id": "a1",
+     "start": 684.541,
+     "end": 692.2,
+     "cap": "**Biome:** **S**hallower seabed → **F**riction slows the front → **W**avelength shrinks → trailing water piles up so wave **H**eight shoots skyward!",
+     "who": "biome"
+    },
+    {
+     "id": "q2",
+     "start": 692.48,
+     "end": 699.52,
+     "cap": "**Gauge:** Using **v = √(10 × d)**, find the speed in **m/s** of a tsunami in **90 m** coastal water!",
+     "who": "gauge"
+    },
+    {
+     "id": "a2",
+     "start": 703.8,
+     "end": 710.563,
+     "cap": "**Gauge:** **30 m/s**! (**√(10 × 90) = √900 = 30 m/s**, or **108 km/h**!)",
+     "who": "gauge"
+    },
+    {
+     "id": "q3",
+     "start": 710.843,
+     "end": 720.4,
+     "cap": "**Plate:** At **Fukushima**, a **15 m** wave topped a **5.7 m** wall. By how many metres, and what **secondary** failure followed?",
+     "who": "plate"
+    },
+    {
+     "id": "a3",
+     "start": 724.68,
+     "end": 734.963,
+     "cap": "**Plate:** **9.3 m** (**15 − 5.7**)! It flooded basement **backup diesel generators**, cutting cooling power and causing **3 meltdowns** and a **20 km** evacuation!",
+     "who": "plate"
+    },
+    {
+     "id": "q4",
+     "start": 735.243,
+     "end": 741.365,
+     "cap": "**Ms Das:** Which fast seismic waves auto-braked all **27 Shinkansen** — **immediate** or **long-term** response?",
+     "who": "ms_das"
+    },
+    {
+     "id": "a4",
+     "start": 745.645,
+     "end": 750.36,
+     "cap": "**Ms Das:** Fast **P-waves** (ahead of destructive S-waves) — an **immediate** response with **zero deaths**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "q5",
+     "start": 750.64,
+     "end": 759.259,
+     "cap": "**Ryan:** Compare **Japan 2011 (HIC)** and **Nepal 2015 (LIC)** using BOTH total cost AND **% of GDP**!",
+     "who": "ryan"
+    },
+    {
+     "id": "a5",
+     "start": 763.539,
+     "end": 774.845,
+     "cap": "**Ryan:** Japan lost **47×** more total dollars (**US$235B+** vs **US$5B**), yet Nepal lost **~25% of GDP** vs Japan's **~4%** — over **6×** deeper shock!",
+     "who": "ryan"
+    },
+    {
+     "id": "outro",
+     "start": 775.125,
+     "end": 783.659,
+     "cap": "**Ryan:** How many did you nail? Head to **Practise** now to lock in shoaling, Japan 2011, and HIC vs LIC tectonic risk!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting1",
+     "start": 783.939,
+     "end": 797.699,
+     "cap": "**Ryan:** Surfboard gone! Meet my upgraded **Tsunami Briefing Board**: **S-F-W-H**, **Japan's five anchors**, **Fukushima's 9.3 m** flood, **S-net**, and **4% vs 25% of GDP**!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting2",
+     "start": 797.979,
+     "end": 804.72,
+     "cap": "**Gauge:** Zero mention of tidal waves AND a balanced verdict on **14 m seawalls**?! Stamp it — **Geography Approved**!",
+     "who": "gauge"
+    }
+   ]
+  }
+ ],
+ "total": 805.92
+}

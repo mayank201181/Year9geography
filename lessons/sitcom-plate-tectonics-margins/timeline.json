@@ -1,0 +1,598 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Volcano on Mount Everest",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 53.345,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.872,
+     "cap": "Room G3. Year 9 Geography, Singapore. Ryan unveils his glowing tectonic diorama.",
+     "who": "narr"
+    },
+    {
+     "id": "ryan1",
+     "start": 7.152,
+     "end": 15.963,
+     "cap": "**Ryan:** Behold! Plates float on **liquid lava**, thick continental crust sinks first, and volcanoes erupt on **Mount Everest** AND the **San Andreas Fault**!",
+     "who": "ryan"
+    },
+    {
+     "id": "plate1",
+     "start": 16.243,
+     "end": 25.181,
+     "cap": "**Plate:** A volcano on **Mount Everest**?! The **Himalayas** are **collision** and California's **San Andreas Fault** is **conservative** — zero volcanoes!",
+     "who": "plate"
+    },
+    {
+     "id": "biome1",
+     "start": 25.461,
+     "end": 32.715,
+     "cap": "**Biome:** The **mantle** is mostly **solid silicate rock**, NEVER liquid lava — and thin **oceanic crust** sinks because it is **denser**!",
+     "who": "biome"
+    },
+    {
+     "id": "gauge1",
+     "start": 32.995,
+     "end": 39.779,
+     "cap": "**Gauge:** Hazards aren't random either — they form **linear belts** like the **Pacific Ring of Fire**, plus **hotspot** anomalies like **Hawaii**.",
+     "who": "gauge"
+    },
+    {
+     "id": "das1",
+     "start": 40.059,
+     "end": 47.355,
+     "cap": "**Ms Das:** Rock slabs drift at fingernail speed — building the Himalayas, splitting Iceland, and erupting Hawaii. Let's rebuild Ryan's Earth!",
+     "who": "ms_das"
+    },
+    {
+     "id": "title",
+     "start": 47.635,
+     "end": 51.645,
+     "cap": "**FAULT LINE LIVE** — Episode 1: The Volcano on Mount Everest.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "layers",
+   "title": "Inside the Earth & two types of crust",
+   "short": "Earth's Layers",
+   "card": true,
+   "start": 53.345,
+   "end": 162.243,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 55.145,
+     "end": 67.007,
+     "cap": "**Ms Das:** Earth's **inner core** hits **~5,500 °C**, hotter than the Sun's surface, yet iron melts at **1,538 °C**. Crushing pressure from over **5,000 km** of rock locks it **solid**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "four",
+     "start": 67.287,
+     "end": 86.209,
+     "cap": "**Gauge:** Four layers inside-out (**I-O-M-C**): solid **Inner core** (**1,220 km** radius, **6,370 km** centre, **5,000–6,000 °C**); liquid **Outer core** (**2,200 km**, **4,000–5,000 °C**); **Mantle** (**2,900 km**, **1,000–3,700 °C**); brittle **Crust** (**5–70 km**).",
+     "who": "gauge"
+    },
+    {
+     "id": "coremag",
+     "start": 86.489,
+     "end": 92.185,
+     "cap": "**Biome:** Only the **outer core** is liquid iron and nickel — its swirling flow creates **Earth's magnetic field**.",
+     "who": "biome"
+    },
+    {
+     "id": "mantle",
+     "start": 92.465,
+     "end": 107.591,
+     "cap": "**Plate:** The **mantle** is mostly **solid silicate rock** flowing like warm toffee. Its semi-molten top is the **asthenosphere**; crust plus rigid upper mantle form the **lithosphere** (**70–150 km**), broken into **tectonic plates**.",
+     "who": "plate"
+    },
+    {
+     "id": "oceanic",
+     "start": 107.871,
+     "end": 118.495,
+     "cap": "**Gauge:** **Oceanic crust** is thin (**5–10 km**), denser (**≈ 3.0 g/cm³**), dark **basalt**, young (**under 200 Myr**), and **subducts** at trenches.",
+     "who": "gauge"
+    },
+    {
+     "id": "continental",
+     "start": 118.775,
+     "end": 131.233,
+     "cap": "**Biome:** **Continental crust** is thick (**30–70 km**, avg **35 km**), buoyant (**≈ 2.7 g/cm³**), **granite**, ancient (**up to 4 billion years**), and **cannot subduct**.",
+     "who": "biome"
+    },
+    {
+     "id": "bodgcb",
+     "start": 131.513,
+     "end": 141.22,
+     "cap": "**Plate:** **B-O-D vs G-C-B**: **B**asalt–**O**ceanic–**D**ense (**3.0**) sinks; **G**ranite–**C**ontinental–**B**uoyant (**2.7**) stays afloat.",
+     "who": "plate"
+    },
+    {
+     "id": "coreex",
+     "start": 141.5,
+     "end": 154.151,
+     "cap": "**Ms Das:** **80-Myr** Pacific **basalt** (**3.0**) subducts and recycles under **200 Myr**, while **3-Byr** Canadian **granite** (**2.7**) stays at the surface. Link **density → subduction → age**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "ryanfix",
+     "start": 154.431,
+     "end": 161.343,
+     "cap": "**Ryan:** **Density** beats thickness — and rigid **lithosphere** plates glide over the warm-toffee **asthenosphere**, never liquid lava!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "engines",
+   "title": "Why tectonic plates move & plate math",
+   "short": "Plate Engines",
+   "card": true,
+   "start": 162.243,
+   "end": 240.417,
+   "lines": [
+    {
+     "id": "heat",
+     "start": 164.043,
+     "end": 173.899,
+     "cap": "**Ms Das:** Plates like the Pacific, Eurasian, Indian, Nazca, and North American move **1 to 15 cm/yr**, driven by **radioactive decay** heat and **three linked engines**.",
+     "who": "ms_das"
+    },
+    {
+     "id": "conv",
+     "start": 174.179,
+     "end": 182.349,
+     "cap": "**Biome:** One: **mantle convection currents** — hotter, less dense mantle rock rises, spreads sideways, cools, becomes denser, and sinks.",
+     "who": "biome"
+    },
+    {
+     "id": "ridge",
+     "start": 182.629,
+     "end": 191.525,
+     "cap": "**Plate:** Two: **ridge push** — rising magma elevates mid-ocean ridges, and gravity slides newly cooled oceanic lithosphere downhill away.",
+     "who": "plate"
+    },
+    {
+     "id": "slab",
+     "start": 191.805,
+     "end": 202.067,
+     "cap": "**Plate:** Three: **slab pull** — old, cold, dense oceanic crust sinks steeply into subduction zones, pulling the trailing plate. **Slab pull** is the **strongest force**!",
+     "who": "plate"
+    },
+    {
+     "id": "pacaf",
+     "start": 202.347,
+     "end": 211.52,
+     "cap": "**Gauge:** Proof: the **Pacific Plate**, pulled by huge subduction slabs, moves **8–10 cm/yr**, while the **African Plate** creeps at **~2 cm/yr**.",
+     "who": "gauge"
+    },
+    {
+     "id": "atlcalc",
+     "start": 211.8,
+     "end": 221.464,
+     "cap": "**Ryan:** Atlantic widens **2.5 cm/yr** for **4 million years**: **10,000,000 cm ÷ 100 = 100,000 m ÷ 1,000 = 100 km**!",
+     "who": "ryan"
+    },
+    {
+     "id": "shortcut",
+     "start": 221.744,
+     "end": 232.965,
+     "cap": "**Gauge:** Shortcut: **1 km = 100,000 cm**, so **1 cm/yr × 1 Myr = 10 km**. Check **4 cm/yr** for **5 Myr**: **4 × 5 × 10 = 200 km**.",
+     "who": "gauge"
+    },
+    {
+     "id": "three",
+     "start": 233.245,
+     "end": 239.517,
+     "cap": "**Ms Das:** Exam rule: name **all three forces** — convection currents, ridge push, slab pull — and highlight **slab pull** as strongest!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "divtrans",
+   "title": "Constructive & conservative margins",
+   "short": "Diverge & Transform",
+   "card": true,
+   "start": 240.417,
+   "end": 342.36,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 242.217,
+     "end": 249.449,
+     "cap": "**Ms Das:** Why does **Iceland** have quakes AND lava fountains, while California's **San Andreas Fault** has devastating quakes yet **ZERO volcanoes**?",
+     "who": "ms_das"
+    },
+    {
+     "id": "consproc",
+     "start": 249.729,
+     "end": 260.929,
+     "cap": "**Plate:** At a **constructive (divergent) margin**, plates **pull apart**. Dropping pressure triggers **decompression melting**, and runny **basaltic magma** cools into new oceanic crust.",
+     "who": "plate"
+    },
+    {
+     "id": "consland",
+     "start": 261.209,
+     "end": 276.911,
+     "cap": "**Biome:** Landforms: **Mid-Atlantic Ridge**, **Iceland** (North American & Eurasian — divers touch both at **Silfra Fissure**), gentle **shield volcanoes**, and **East African Rift Valley**. Hazards: **effusive** runny lava and mild quakes.",
+     "who": "biome"
+    },
+    {
+     "id": "icelandex",
+     "start": 277.191,
+     "end": 287.537,
+     "cap": "**Gauge:** Iceland math: **2.0 cm/yr** over **10,000 years** creates **20,000 cm ÷ 100 = 200 m** of new basalt — roughly **100 m** per plate edge.",
+     "who": "gauge"
+    },
+    {
+     "id": "transproc",
+     "start": 287.817,
+     "end": 299.423,
+     "cap": "**Plate:** At a **conservative (transform) margin**, plates **slide sideways** — opposite directions OR the **same direction at different speeds**. Crust is **neither created nor destroyed**.",
+     "who": "plate"
+    },
+    {
+     "id": "stickslip",
+     "start": 299.703,
+     "end": 307.255,
+     "cap": "**Ms Das:** The **stick-slip** cycle: jagged edges lock by **friction**, **pressure builds**, then rock fractures and jolts suddenly, releasing **seismic waves**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "sanandreas",
+     "start": 307.535,
+     "end": 324.089,
+     "cap": "**Gauge:** California's **San Andreas Fault** (Pacific sliding NW past North American at **3–5 cm/yr**): offset rivers, **San Francisco 1906 (M7.9)**, **Loma Prieta 1989 (M6.9)**, and **NO volcanoes**.",
+     "who": "gauge"
+    },
+    {
+     "id": "compare",
+     "start": 324.369,
+     "end": 332.817,
+     "cap": "**Ryan:** **Constructive** creates crust with runny **shield** volcanoes; **conservative** conserves crust with powerful shallow quakes and **ZERO volcanoes**!",
+     "who": "ryan"
+    },
+    {
+     "id": "voltest",
+     "start": 333.097,
+     "end": 341.46,
+     "cap": "**Ms Das:** **Volcano test**: runny basaltic lava on a rift means **constructive**; powerful shallow strike-slip quakes with no volcanoes means **conservative**.",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "destcoll",
+   "title": "Destructive & collision margins",
+   "short": "Subduct & Collide",
+   "card": true,
+   "start": 342.36,
+   "end": 458.233,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 344.16,
+     "end": 352.523,
+     "cap": "**Ms Das:** The **Andes** pack explosive volcanoes like **Cotopaxi**, yet the taller **Himalayas** have **NO active volcanoes**. Both are head-on collisions — why?",
+     "who": "ms_das"
+    },
+    {
+     "id": "destsub",
+     "start": 352.803,
+     "end": 368.525,
+     "cap": "**Plate:** At a **destructive (subduction) margin**, denser **oceanic crust** (**Nazca**) sinks under **continental crust** (**South American**), carving a deep **ocean trench** — like Peru-Chile or **Mariana Trench** (**10,984 m**, over **2 km** deeper than Everest).",
+     "who": "plate"
+    },
+    {
+     "id": "destmelt",
+     "start": 368.805,
+     "end": 384.357,
+     "cap": "**Biome:** Seawater squeezed from the wet slab triggers **flux melting** plus friction heat. Sticky **viscous** magma explodes **100–200 km** inland as steep **composite volcanoes (stratovolcanoes)** and **fold mountains** (**Andes**).",
+     "who": "biome"
+    },
+    {
+     "id": "benioff",
+     "start": 384.637,
+     "end": 399.613,
+     "cap": "**Gauge:** Grinding along the angled **Benioff zone** triggers **megathrust quakes** down to **700 km** and **M9.0+** (Japan). **Two oceanic plates** form a trench and **volcanic island arc** (Japan, Indonesia, Marianas).",
+     "who": "gauge"
+    },
+    {
+     "id": "collproc",
+     "start": 399.893,
+     "end": 411.755,
+     "cap": "**Plate:** At a **collision margin**, **two buoyant continental plates** crash — **Indian** into **Eurasian** at **~4.5 cm/yr** (**2.7 g/cm³**). Neither subducts, buckling skyward into the **Himalayas**!",
+     "who": "plate"
+    },
+    {
+     "id": "collhaz",
+     "start": 412.035,
+     "end": 425.667,
+     "cap": "**Gauge:** **Mount Everest** still rises **4–5 mm/yr**. Compression triggers fierce shallow quakes like **Nepal 2015 (M7.8)** — yet **NO trench** and **NO volcanoes**, since no oceanic slab subducts.",
+     "who": "gauge"
+    },
+    {
+     "id": "flowchart",
+     "start": 425.947,
+     "end": 437.381,
+     "cap": "**Ms Das:** Converging flowchart: **Oceanic plate involved?** **Yes** → **Destructive** (subduction, trench, composite volcanoes). **Both continental** → **Collision** (fold mountains, quakes, NO volcanoes).",
+     "who": "ms_das"
+    },
+    {
+     "id": "cdcc",
+     "start": 437.661,
+     "end": 448.563,
+     "cap": "**Ryan:** **C-D Erupts, C-C Shakes Only**! **C**onstructive and **D**estructive erupt; **C**onservative and **C**ollision shake with **ZERO volcanoes** — goodbye Everest volcano!",
+     "who": "ryan"
+    },
+    {
+     "id": "examseq",
+     "start": 448.843,
+     "end": 457.333,
+     "cap": "**Ms Das:** Never write just plates rub and melt — chain **oceanic subduction → trench → flux melting of viscous magma → explosive composite volcano**!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "title": "Global distribution, TEA & hotspots",
+   "short": "Ring of Fire & TEA",
+   "card": true,
+   "start": 458.233,
+   "end": 584.517,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 460.033,
+     "end": 469.313,
+     "cap": "**Ms Das:** Over **75%** of active volcanoes ring the Pacific, yet **Kīlauea** in **Hawaii** erupts **3,500 km** from any boundary. How?",
+     "who": "ms_das"
+    },
+    {
+     "id": "tea",
+     "start": 469.593,
+     "end": 475.353,
+     "cap": "**Gauge:** Never say dots everywhere or on the coast. Always use **T-E-A**: **T**rend, **E**vidence, **A**nomaly.",
+     "who": "gauge"
+    },
+    {
+     "id": "trend",
+     "start": 475.633,
+     "end": 490.844,
+     "cap": "**Biome:** **T — Trend**: hazards form **narrow, linear belts** along plate margins, leaving interiors like central Australia, Siberia, and eastern Brazil quiet. Quakes hit **all four** margins; volcanoes skip conservative and collision.",
+     "who": "biome"
+    },
+    {
+     "id": "ring",
+     "start": 491.124,
+     "end": 508.297,
+     "cap": "**Gauge:** **E — Evidence**: the **40,000 km Pacific Ring of Fire** (Pacific, Nazca, Cocos, Philippine Sea plates) holds **≈ 75% of active volcanoes** (**450+**) and **≈ 80–90% of quakes** — Chile, California, Japan, Indonesia, New Zealand.",
+     "who": "gauge"
+    },
+    {
+     "id": "otherbelts",
+     "start": 508.577,
+     "end": 521.74,
+     "cap": "**Plate:** Also name the **Mid-Atlantic Ridge** (Iceland) and **Alpide belt** (Turkey, Iran, Nepal, Tibet — collision quakes, volcanoes only at small subduction zones like Italy and Greece).",
+     "who": "plate"
+    },
+    {
+     "id": "hotspot",
+     "start": 522.02,
+     "end": 544.228,
+     "cap": "**Biome:** **A — Anomaly**: **intra-plate hotspots**! A **stationary mantle plume** burns through a moving plate like a blowtorch under a conveyor belt. Pacific Plate drifts NW (**8–10 cm/yr**): **Big Island** (**Kīlauea, Mauna Loa**) is active, **Kauaʻi** (**~5 Myr** NW) is extinct — plus **Yellowstone** and **Galápagos**.",
+     "who": "biome"
+    },
+    {
+     "id": "hawaiicalc",
+     "start": 544.508,
+     "end": 560.657,
+     "cap": "**Ryan:** Clock the plate! **Kauaʻi** is **500 km** NW and **5 Myr** old: **50,000,000 cm ÷ 5,000,000 yr = 10 cm/yr** (**500 ÷ 5 ÷ 10 = 10**). Youngest → oldest points **NW**!",
+     "who": "ryan"
+    },
+    {
+     "id": "singapore",
+     "start": 560.937,
+     "end": 572.521,
+     "cap": "**Ms Das:** **Singapore** sits safely inside the **Sunda Plate**, ~**500 km** NE of Sumatra's trench — spared direct ruptures, though giant Sumatran waves gently sway tall HDB towers.",
+     "who": "ms_das"
+    },
+    {
+     "id": "teasum",
+     "start": 572.801,
+     "end": 583.617,
+     "cap": "**Gauge:** Bonus: **35 km** SE of Big Island, a new hotspot volcano grows **975 m** underwater. Always write **Trend, Evidence, and Anomaly**.",
+     "who": "gauge"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 584.517,
+   "end": 664.825,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 586.317,
+     "end": 590.968,
+     "cap": "**Ms Das:** Final bell in Room G3 — four memory hooks and six Year 9 exam traps!",
+     "who": "ms_das"
+    },
+    {
+     "id": "hooks",
+     "start": 591.248,
+     "end": 600.101,
+     "cap": "**Ryan:** **I-O-M-C**! **B-O-D vs G-C-B**! **C-D Erupts, C-C Shakes Only**! And **T-E-A**: Trend, Evidence, Anomaly!",
+     "who": "ryan"
+    },
+    {
+     "id": "t1",
+     "start": 600.381,
+     "end": 609.747,
+     "cap": "**Biome:** Trap 1: the **mantle** is mostly **solid silicate rock**, NEVER liquid lava — and pressure keeps the **inner core solid**; only the **outer core** is liquid.",
+     "who": "biome"
+    },
+    {
+     "id": "t2",
+     "start": 610.027,
+     "end": 621.205,
+     "cap": "**Plate:** Trap 2: **oceanic crust** subducts by higher **density** (**3.0 vs 2.7**), NOT thickness — and separate rigid **lithosphere** from ductile **asthenosphere**.",
+     "who": "plate"
+    },
+    {
+     "id": "t3",
+     "start": 621.485,
+     "end": 633.347,
+     "cap": "**Plate:** Trap 3: never confuse **destructive** (Andes, volcanoes) with **collision** (Himalayas, NO volcanoes) — and conservative plates can move **same direction, different speeds**.",
+     "who": "plate"
+    },
+    {
+     "id": "t4",
+     "start": 633.627,
+     "end": 641.691,
+     "cap": "**Ms Das:** Trap 4: earthquakes need **friction → pressure build-up → sudden seismic waves** — and **Iceland** erupts runny **shield** volcanoes, not composite ones.",
+     "who": "ms_das"
+    },
+    {
+     "id": "t5",
+     "start": 641.971,
+     "end": 653.491,
+     "cap": "**Gauge:** Trap 5: always include an **anomaly** (**Hawaii**) in **T-E-A**, and use named places (**San Andreas Fault**, **Nazca–South American**, **Indian–Eurasian**), never vague America.",
+     "who": "gauge"
+    },
+    {
+     "id": "t6",
+     "start": 653.771,
+     "end": 663.925,
+     "cap": "**Ryan:** Trap 6: convert units (**1 cm/yr × 1 Myr = 10 km**), and remember **hotspots stay stationary** while plates drift over them!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 664.825,
+   "end": 785.161,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 666.625,
+     "end": 670.913,
+     "cap": "**Ryan:** Five quick-fire questions! Shout each answer before the timer runs out.",
+     "who": "ryan"
+    },
+    {
+     "id": "q1",
+     "start": 671.193,
+     "end": 678.617,
+     "cap": "**Biome:** Which crust — **oceanic** or **continental** — subducts at a destructive margin, and which **property** makes it sink?",
+     "who": "biome"
+    },
+    {
+     "id": "a1",
+     "start": 682.897,
+     "end": 689.937,
+     "cap": "**Biome:** **Oceanic crust** — because it is **denser** (**≈ 3.0** basalt vs **≈ 2.7 g/cm³** granite)!",
+     "who": "biome"
+    },
+    {
+     "id": "q2",
+     "start": 690.217,
+     "end": 696.66,
+     "cap": "**Plate:** Which **TWO** plate margins cause earthquakes with **NO active volcanoes** — plus one example?",
+     "who": "plate"
+    },
+    {
+     "id": "a2",
+     "start": 700.94,
+     "end": 705.207,
+     "cap": "**Plate:** **Conservative** (**San Andreas Fault**) and **Collision** (**Himalayas**)!",
+     "who": "plate"
+    },
+    {
+     "id": "q3",
+     "start": 705.487,
+     "end": 709.881,
+     "cap": "**Ms Das:** Compare the **volcano type** and **magma** at **Iceland** versus the **Andes**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "a3",
+     "start": 714.161,
+     "end": 722.46,
+     "cap": "**Ms Das:** Iceland: gentle **shield** volcanoes, runny **basaltic** lava. Andes: steep explosive **composite** volcanoes, thick **viscous** magma!",
+     "who": "ms_das"
+    },
+    {
+     "id": "q4",
+     "start": 722.74,
+     "end": 730.057,
+     "cap": "**Gauge:** Two plates diverge at **4 cm/yr**. How many **km** wider is the ocean after **5 million years**?",
+     "who": "gauge"
+    },
+    {
+     "id": "a4",
+     "start": 734.337,
+     "end": 739.201,
+     "cap": "**Gauge:** **200 km**! (**4 × 5 × 10 km = 200 km**!)",
+     "who": "gauge"
+    },
+    {
+     "id": "q5",
+     "start": 739.481,
+     "end": 747.289,
+     "cap": "**Ryan:** In **Hawaii**, why is **Big Island** (SE) active while **Kauaʻi** (NW) is extinct — and what moves?",
+     "who": "ryan"
+    },
+    {
+     "id": "a5",
+     "start": 751.569,
+     "end": 757.799,
+     "cap": "**Ryan:** The **mantle plume** stays **stationary** while the **Pacific Plate** drifts **northwest**, carrying Kauaʻi off the magma!",
+     "who": "ryan"
+    },
+    {
+     "id": "outro",
+     "start": 758.079,
+     "end": 763.135,
+     "cap": "**Ryan:** Nice work! Head to **Practise** now to lock in Earth's layers, plate margins, and hotspots!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting1",
+     "start": 763.415,
+     "end": 775.425,
+     "cap": "**Ryan:** Fixed diorama unveiled! Zero volcanoes on **Mount Everest**, trench and composite volcanoes in the **Andes**, the **San Andreas Fault** volcano-free, and a **stationary plume** under **Hawaii**!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting2",
+     "start": 775.705,
+     "end": 783.961,
+     "cap": "**Plate:** Hold on — Ryan even swapped liquid lava for warm-toffee mantle and labelled **slab pull**?! Stamp it now: **Geography Approved**!",
+     "who": "plate"
+    }
+   ]
+  }
+ ],
+ "total": 785.161
+}

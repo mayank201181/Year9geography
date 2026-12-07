@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Mop-Only Climate Plan",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 68.392,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.259,
+     "cap": "Room G3. Year 9 Geography, Singapore. Five minutes to showcase, and Ryan unveils his Climate Rescue Plan.",
+     "who": "narr"
+    },
+    {
+     "id": "ryan1",
+     "start": 8.559,
+     "end": 18.265,
+     "cap": "**Ryan:** Ready! Sea walls for mitigation, trees cancelling **37 billion tonnes** of CO₂, giant **hydro dams** in **Singapore**, and **Paris** legal fines!",
+     "who": "ryan"
+    },
+    {
+     "id": "biome1",
+     "start": 18.565,
+     "end": 30.171,
+     "cap": "**Biome:** Sea walls are **adaptation** — mopping, NOT **mitigation**! Leave the tap open and floods overwhelm every wall; trees alone can't cancel **37 billion tonnes** of CO₂!",
+     "who": "biome"
+    },
+    {
+     "id": "plate1",
+     "start": 30.471,
+     "end": 42.311,
+     "cap": "**Plate:** Hydro dams in **Singapore**?! At **~735 km²** with low winds and no big rivers or geothermal heat, we are **alternative-energy disadvantaged**!",
+     "who": "plate"
+    },
+    {
+     "id": "gauge1",
+     "start": 42.611,
+     "end": 51.805,
+     "cap": "**Gauge:** And the **Paris Agreement (2015)** has **NO legal fines** — voluntary pledges still head for **~2.5–2.7 °C** warming!",
+     "who": "gauge"
+    },
+    {
+     "id": "das1",
+     "start": 52.105,
+     "end": 62.388,
+     "cap": "**Ms Das:** Deep breath. Solving climate change needs **mitigation AND adaptation**, **Paris COP** diplomacy, **Singapore's Green Plan 2030**, and **systemic policy** with individual action!",
+     "who": "ms_das"
+    },
+    {
+     "id": "title",
+     "start": 62.688,
+     "end": 66.592,
+     "cap": "**FAULT LINE LIVE** — Episode 6: The Mop-Only Climate Plan.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "mitigate",
+   "title": "Mitigation: turning down the tap",
+   "short": "Mitigation",
+   "card": true,
+   "start": 68.392,
+   "end": 173.16,
+   "lines": [
+    {
+     "id": "bathtub",
+     "start": 70.192,
+     "end": 82.693,
+     "cap": "**Ms Das:** Turning down the tap is **mitigation** — cutting or removing CO₂ (**420+ ppm**) to fix the **root cause**. **Net zero** slashes inflow near zero and balances remainders with removal.",
+     "who": "ms_das"
+    },
+    {
+     "id": "clean",
+     "start": 82.993,
+     "end": 95.964,
+     "cap": "**Biome:** **Solar PV** and **wind** are cheapest with zero operational CO₂, yet **intermittent** — needing **batteries** and smart grids. **Hydro** and **geothermal** run steadily, though dams flood valleys.",
+     "who": "biome"
+    },
+    {
+     "id": "nuclear",
+     "start": 96.264,
+     "end": 110.003,
+     "cap": "**Plate:** **Nuclear fission** gives steady **baseload** power, yet brings high cost, waste, and safety worries (**Fukushima 2011**). Pair clean grids with **EVs**, **MRT**, LEDs, and smart cooling!",
+     "who": "plate"
+    },
+    {
+     "id": "ccs",
+     "start": 110.303,
+     "end": 121.268,
+     "cap": "**Gauge:** **Carbon Capture and Storage (CCS)** traps industrial CO₂ underground — useful for cement and steel, yet **expensive** and too small to replace phasing out fossil fuels!",
+     "who": "gauge"
+    },
+    {
+     "id": "sinks",
+     "start": 121.568,
+     "end": 133.963,
+     "cap": "**Biome:** **Afforestation** plants trees on non-forested land, while **reforestation** replants cleared forests — cheap CO₂ uptake, yet slow, land-hungry, and **wildfires** re-release carbon!",
+     "who": "biome"
+    },
+    {
+     "id": "methane",
+     "start": 134.263,
+     "end": 147.895,
+     "cap": "**Ms Das:** Farming drives ~¼ of emissions! Cut waste, eat **plant-rich diets** (beef emits **15–30×** more GHGs than tofu), add **red seaweed**, and drain rice! **Methane** lasts **12 yrs**, trapping **80×** heat!",
+     "who": "ms_das"
+    },
+    {
+     "id": "calc",
+     "start": 148.195,
+     "end": 164.109,
+     "cap": "**Ryan:** Shift **40%** of **500,000 MWh/yr** (**200,000 MWh**) from coal (**0.90**) to solar (**0.05**). Saving: **0.85 t/MWh × 200,000 = 170,000 tonnes CO₂/yr saved**!",
+     "who": "ryan"
+    },
+    {
+     "id": "causetest",
+     "start": 164.409,
+     "end": 172.26,
+     "cap": "**Gauge:** Apply the **Cause Test**: lowers CO₂ or methane = **mitigation**. And always evaluate with **one strength AND one limitation**.",
+     "who": "gauge"
+    }
+   ]
+  },
+  {
+   "id": "adapt",
+   "title": "Adaptation: coasts, farms & sponge cities",
+   "short": "Adaptation",
+   "card": true,
+   "start": 173.16,
+   "end": 282.344,
+   "lines": [
+    {
+     "id": "locked",
+     "start": 174.96,
+     "end": 184.56,
+     "cap": "**Ms Das:** Stop emissions tonight — do seas stop tomorrow? **No!** Existing CO₂ lingers for centuries and oceans keep expanding. So we need **adaptation** to build **resilience**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "hard",
+     "start": 184.86,
+     "end": 200.753,
+     "cap": "**Plate:** **Hard engineering**: **sea walls**, surge barriers (**Marina Barrage**, **Thames Barrier**), and **polders** (dike-ringed pumped land: **Netherlands** and **Pulau Tekong**). Instant protection, yet costly and deflects erosion!",
+     "who": "plate"
+    },
+    {
+     "id": "soft",
+     "start": 201.053,
+     "end": 214.685,
+     "cap": "**Biome:** **Soft engineering** restores **mangroves** — absorbing **50–70%** of wave energy AND storing **blue carbon** (a **WIN–WIN** for both!). Add **managed retreat** like **Hulhumalé** (Maldives, **~2 m**).",
+     "who": "biome"
+    },
+    {
+     "id": "hybrid",
+     "start": 214.985,
+     "end": 224.671,
+     "cap": "**Ms Das:** Best of all: **hybrid coastal defences**! Mangroves **in front of** a dike knock down **50–70%** of wave height first, allowing a shorter, cheaper, longer-lasting wall!",
+     "who": "ms_das"
+    },
+    {
+     "id": "farm",
+     "start": 224.971,
+     "end": 236.725,
+     "cap": "**Biome:** Farms use **drought-tolerant** maize (**Sahel**) and **salt-tolerant** rice (**Bangladesh**). **Drip irrigation** cuts water **50–70%** — backed by **NEWater** and desalination!",
+     "who": "biome"
+    },
+    {
+     "id": "dripcalc",
+     "start": 237.025,
+     "end": 251.02,
+     "cap": "**Ryan:** A Sahel farm uses **12,000 L/day**; drip cuts use **60%**. Saved: **7,200 L/day**. New daily use: **12,000 − 7,200 = 4,800 L/day**!",
+     "who": "ryan"
+    },
+    {
+     "id": "warn",
+     "start": 251.32,
+     "end": 265.549,
+     "cap": "**Gauge:** Low-cost life-saver: **early-warning systems** and **shelters**! After Cyclone Bhola killed **300,000+** in **Bangladesh (1970)**, radar, SMS alerts, and **76,000** volunteers cut tolls **under 100**!",
+     "who": "gauge"
+    },
+    {
+     "id": "sponge",
+     "start": 265.849,
+     "end": 281.444,
+     "cap": "**Plate:** **Sponge cities** use permeable paving and **bioswales** — **Bishan–Ang Mo Kio Park** replaced a **2.7 km** canal (**+40%** flood storage)! Trees and **white roofs** (higher **albedo**) cool cities **2–4 °C**!",
+     "who": "plate"
+    }
+   ]
+  },
+  {
+   "id": "paris",
+   "title": "Global cooperation: COP & Paris 2015",
+   "short": "Paris & COP",
+   "card": true,
+   "start": 282.344,
+   "end": 391.719,
+   "lines": [
+    {
+     "id": "commons",
+     "start": 284.144,
+     "end": 296.048,
+     "cap": "**Ms Das:** Earth's atmosphere is a **global commons** — like 195 factories sharing one lake! Without treaties, the **free-rider problem** tempts nations to pollute while others pay. Hence UN **COP** summits!",
+     "who": "ms_das"
+    },
+    {
+     "id": "paris",
+     "start": 296.348,
+     "end": 311.303,
+     "cap": "**Gauge:** At **COP21 (2015)**, **~195 parties** signed the **Paris Agreement**: hold warming **well below 2 °C**, pursuing **1.5 °C** — **\"1.5 to Stay Alive\"** for the Maldives! Today sits at **+1.2 °C**.",
+     "who": "gauge"
+    },
+    {
+     "id": "ndc",
+     "start": 311.603,
+     "end": 329.224,
+     "cap": "**Plate:** Unlike 1997's **Kyoto Protocol** (HICs only), Paris is bottom-up: **every** nation files a voluntary **NDC**, tightened by a **5-year ratchet** — helping cut solar and battery costs **over 80%**!",
+     "who": "plate"
+    },
+    {
+     "id": "finance",
+     "start": 329.524,
+     "end": 347.188,
+     "cap": "**Biome:** For **climate justice**, India cites **\"common but differentiated responsibilities\"**. HICs pledged **$100B/year** (rising post-2025) for LIC clean energy and adaptation, plus COP27/28's **Loss and Damage Fund**!",
+     "who": "biome"
+    },
+    {
+     "id": "gap",
+     "start": 347.488,
+     "end": 363.083,
+     "cap": "**Gauge:** Strengths: **~195 nations**, **1.5 °C / <2 °C** signal, 5-year peer pressure, and finance. Challenges: **no legal fines**, **~2.5–2.7 °C Ambition Gap**, free-riding, and development vs decarbonisation!",
+     "who": "gauge"
+    },
+    {
+     "id": "ndccalc",
+     "start": 363.383,
+     "end": 378.551,
+     "cap": "**Ryan:** Let's do NDC math! Country K emitted **240 Mt** and pledges a **35% cut** by 2030. Cut = **84 Mt**; new cap = **240 − 84 = 156 Mt** — never stop at **84 Mt**!",
+     "who": "ryan"
+    },
+    {
+     "id": "hook",
+     "start": 378.851,
+     "end": 390.819,
+     "cap": "**Ms Das:** Memorise **P-A-R-I-S**: **P**ledges (NDCs), **A**iming 1.5 °C (<2 °C), **R**atchet 5 yrs, **I**nternational finance, **S**hared commons — always argue both sides!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "sgplan",
+   "title": "Singapore Green Plan 2030",
+   "short": "SG Green Plan",
+   "card": true,
+   "start": 391.719,
+   "end": 507.557,
+   "lines": [
+    {
+     "id": "disadv",
+     "start": 393.519,
+     "end": 407.833,
+     "cap": "**Ms Das:** Tiny **Singapore** (**~735 km²**, **30%** below **5 m**, **alternative-energy disadvantaged**) targets **net zero by 2050** via **Green Plan 2030** (2021): **C-E-R-S** plus **Green Economy**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "nature",
+     "start": 408.133,
+     "end": 423.173,
+     "cap": "**Biome:** Pillar 1 — **City in Nature** (**BOTH**): plant **1 million more trees** by 2030 to absorb CO₂ and cool streets, grow parks **50%** (**10-min walk**), and restore **Sungei Buloh** and **Pulau Ubin** mangroves!",
+     "who": "biome"
+    },
+    {
+     "id": "energy",
+     "start": 423.473,
+     "end": 439.217,
+     "cap": "**Plate:** Pillar 2 — **Energy Reset** (**Mitigation**): **≥2 GWp** solar (**HDB roofs**, **Tengeh 60 MWp**), **~30%** **ASEAN Power Grid** imports, **100% cleaner new cars (2030)**, and **60,000 EV chargers**!",
+     "who": "plate"
+    },
+    {
+     "id": "tax",
+     "start": 439.517,
+     "end": 453.832,
+     "cap": "**Gauge:** Systemic lever: Singapore's rising **carbon tax** — **S$5/t** → **S$25/t** (2024) → **S$45/t** (2026–27) → **S$50–80/t** (2030) — rewarding firms that decarbonise early!",
+     "who": "gauge"
+    },
+    {
+     "id": "resilient",
+     "start": 454.132,
+     "end": 474.249,
+     "cap": "**Plate:** Pillar 3 — **Resilient Future** (**Adaptation**): **S$100B+** coastal defence — **Pulau Tekong polder**, **Marina Barrage**, and **\"Long Island\"** (~**800 ha** barrier + reservoir), plus local food (**20% fibre, 30% protein** by 2035)!",
+     "who": "plate"
+    },
+    {
+     "id": "living",
+     "start": 474.549,
+     "end": 490.101,
+     "cap": "**Biome:** Pillar 4 — **Sustainable Living**: expand **MRT to 360 km** (**8 in 10** within **10 min**), cut **Semakau Landfill** waste **30%** by 2030, and trim water to **130 L/person/day**!",
+     "who": "biome"
+    },
+    {
+     "id": "sgcalc",
+     "start": 490.401,
+     "end": 506.657,
+     "cap": "**Ryan:** Solar **0.4 → 2.0 GWp** = **+1.6 GWp** (**400%** rise, 5-fold)! And **40,000 t/yr** moving **S$25 → S$45/t** (**+S$20/t**) pays **S$800,000** extra tax/year!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "action",
+   "title": "Individual vs systemic action",
+   "short": "Who Acts?",
+   "card": true,
+   "start": 507.557,
+   "end": 569.164,
+   "lines": [
+    {
+     "id": "debate",
+     "start": 509.357,
+     "end": 518.744,
+     "cap": "**Ryan:** Honest question! If Year 9s recycle, turn off lights, take the MRT, and set air-con to **25 °C**, is individual action enough?",
+     "who": "ryan"
+    },
+    {
+     "id": "indiv",
+     "start": 519.044,
+     "end": 531.588,
+     "cap": "**Biome:** Individual habits matter! Taking the **MRT**, **25 °C** air-con, cutting food waste, plant-rich meals, and flying less shrink footprints, grow green demand, and signal voters' priorities!",
+     "who": "biome"
+    },
+    {
+     "id": "system",
+     "start": 531.888,
+     "end": 548.421,
+     "cap": "**Plate:** Yet alone it is **NOT enough**! No student can switch Singapore's **>90% gas** grid to solar, build **360 km** of MRT, levy a **S$50–80/t** carbon tax, or build **Long Island** — scale needs **systemic policy**!",
+     "who": "plate"
+    },
+    {
+     "id": "evgrid",
+     "start": 548.721,
+     "end": 559.601,
+     "cap": "**Gauge:** Look at **Singapore EVs**! An EV cuts CO₂ today — and as **≥2 GWp solar** and **ASEAN imports** arrive, that exact same car gets cleaner every year!",
+     "who": "gauge"
+    },
+    {
+     "id": "peel",
+     "start": 559.901,
+     "end": 568.264,
+     "cap": "**Ms Das:** Top **PEEL** judgement: **systemic government and corporate action** is the **primary driver** for scale — while **individual choices** play a **vital supporting role**!",
+     "who": "ms_das"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 569.164,
+   "end": 667.939,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 570.964,
+     "end": 576.148,
+     "cap": "**Ms Das:** Final bell in Room G3 — three memory hooks and seven Climate Solutions exam traps!",
+     "who": "ms_das"
+    },
+    {
+     "id": "hooks",
+     "start": 576.448,
+     "end": 588.373,
+     "cap": "**Ryan:** **M = Cause (Make less gas) · A = Aftermath (Adjust)**! **P-A-R-I-S** for COP21! And **C-E-R-S** (+ Green Economy) for **Green Plan 2030**!",
+     "who": "ryan"
+    },
+    {
+     "id": "t1",
+     "start": 588.673,
+     "end": 596.247,
+     "cap": "**Biome:** Trap 1: sea walls and polders are **adaptation**, NEVER mitigation! **Mangroves and urban trees** do BOTH!",
+     "who": "biome"
+    },
+    {
+     "id": "t2",
+     "start": 596.547,
+     "end": 603.992,
+     "cap": "**Plate:** Trap 2: stopping CO₂ tonight won't cool Earth tomorrow — locked-in warming means we MUST **mitigate AND adapt**!",
+     "who": "plate"
+    },
+    {
+     "id": "t3",
+     "start": 604.292,
+     "end": 615.833,
+     "cap": "**Gauge:** Trap 3: **Paris** has **NO legal fines** — cite **well below 2 °C, aiming 1.5 °C**, voluntary **NDCs**, and the **~2.5–2.7 °C ambition gap**!",
+     "who": "gauge"
+    },
+    {
+     "id": "t4",
+     "start": 616.133,
+     "end": 625.989,
+     "cap": "**Biome:** Trap 4: never evaluate one-sidedly — and trees alone can't offset **~37 billion tonnes** of CO₂! Give **one strength + one limitation**!",
+     "who": "biome"
+    },
+    {
+     "id": "t5",
+     "start": 626.289,
+     "end": 637.617,
+     "cap": "**Plate:** Trap 5: separate **hard engineering** (sea walls, coastal polders, Marina Barrage) from **soft engineering** (mangroves, rain gardens, managed retreat)!",
+     "who": "plate"
+    },
+    {
+     "id": "t6",
+     "start": 637.917,
+     "end": 654.003,
+     "cap": "**Ms Das:** Trap 6: cite Singapore as **alternative-energy disadvantaged** plus exact targets: **1M trees, ≥2 GWp solar, Tengeh, 60k chargers, 360 km MRT, −30% waste, ~800 ha Long Island**!",
+     "who": "ms_das"
+    },
+    {
+     "id": "t7",
+     "start": 654.303,
+     "end": 667.039,
+     "cap": "**Ryan:** Trap 7: in NDC cuts (**35% off 240 Mt**), give the **target cap (156 Mt)**, not the cut (**84 Mt**) — and balance **systemic** with **individual** action!",
+     "who": "ryan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 667.939,
+   "end": 816.695,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 669.739,
+     "end": 675.349,
+     "cap": "**Ryan:** Five quick-fire Room G3 questions! Say each answer out loud before time runs out.",
+     "who": "ryan"
+    },
+    {
+     "id": "q1",
+     "start": 675.649,
+     "end": 683.905,
+     "cap": "**Biome:** Classify **Pulau Tekong polder**, **Tengeh floating solar**, and **mangroves** as **mitigation**, **adaptation**, or **BOTH**!",
+     "who": "biome"
+    },
+    {
+     "id": "a1",
+     "start": 688.205,
+     "end": 697.379,
+     "cap": "**Biome:** Polder = **adaptation**; Tengeh solar = **mitigation**; Mangroves = **BOTH** (**50–70%** wave cut + **blue carbon**)!",
+     "who": "biome"
+    },
+    {
+     "id": "q2",
+     "start": 697.679,
+     "end": 705.081,
+     "cap": "**Gauge:** State the **Paris Agreement (2015)** temperature goal, how often **NDCs** ratchet up, and whether there are legal fines!",
+     "who": "gauge"
+    },
+    {
+     "id": "a2",
+     "start": 709.381,
+     "end": 717.595,
+     "cap": "**Gauge:** **Well below 2 °C**, pursuing **1.5 °C**; voluntary **NDCs** tighten every **5 years** with **NO legal fines**!",
+     "who": "gauge"
+    },
+    {
+     "id": "q3",
+     "start": 717.895,
+     "end": 729.564,
+     "cap": "**Plate:** A country emitted **300 Mt** in 2015 and pledges a **40% NDC cut** by 2030. What is its **2030 target cap**?",
+     "who": "plate"
+    },
+    {
+     "id": "a3",
+     "start": 733.864,
+     "end": 742.675,
+     "cap": "**Plate:** **180 Mt**! (**60% × 300 = 180 Mt** — NOT 120 Mt, which is the cut!)",
+     "who": "plate"
+    },
+    {
+     "id": "q4",
+     "start": 742.975,
+     "end": 751.892,
+     "cap": "**Ms Das:** A farm using **15,000 L/day** installs drip irrigation cutting water use **40%**. What is its **new** daily water use?",
+     "who": "ms_das"
+    },
+    {
+     "id": "a4",
+     "start": 756.192,
+     "end": 763.04,
+     "cap": "**Ms Das:** **9,000 L/day**! (**60% × 15,000 = 9,000 L/day**, saving **6,000 L/day**!)",
+     "who": "ms_das"
+    },
+    {
+     "id": "q5",
+     "start": 763.34,
+     "end": 770.359,
+     "cap": "**Ryan:** Why is **Singapore** **alternative-energy disadvantaged**, and what **two** clean-power strategies overcome it?",
+     "who": "ryan"
+    },
+    {
+     "id": "a5",
+     "start": 774.659,
+     "end": 786.584,
+     "cap": "**Ryan:** Tiny area (**~735 km²**), low winds, no big rivers → **rooftop & floating solar (≥2 GWp)** plus **ASEAN Power Grid imports**!",
+     "who": "ryan"
+    },
+    {
+     "id": "outro",
+     "start": 786.884,
+     "end": 795.268,
+     "cap": "**Ryan:** How many did you nail? Head to **Practise** now to lock in mitigation, adaptation, Paris diplomacy, and Singapore's Green Plan 2030!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting1",
+     "start": 795.568,
+     "end": 806.512,
+     "cap": "**Ryan:** Fixed Twin-Track Plan unveiled! Solar, EVs, methane cuts, and carbon tax — PLUS mangroves, **Long Island**, sponge parks, and ZERO Singapore hydro dams!",
+     "who": "ryan"
+    },
+    {
+     "id": "sting2",
+     "start": 806.812,
+     "end": 815.495,
+     "cap": "**Biome:** Wait — he kept mitigation separate from adaptation AND balanced systemic policy with individual action?! Official stamp: **Climate Ready**!",
+     "who": "biome"
+    }
+   ]
+  }
+ ],
+ "total": 816.695
+}
