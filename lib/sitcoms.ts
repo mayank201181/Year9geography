@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Volcano on Mount Everest",
     "dek": "Ryan sticks a volcano onto Mount Everest, claims plates float on liquid lava, and mixes up all four margins — until Plate, Biome, Gauge, and Ms Das rebuild Earth's layers, plate boundaries, the Pacific Ring of Fire, and Hawaii's hotspot — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "D6hxoJbPYLo"
   },
   "earthquakes-nepal-2015": {
     "href": "/lessons/sitcom-earthquakes-nepal-2015.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Earthquake Crystal Ball",
     "dek": "Ryan claims his seismometer predicts exact earthquake dates, puts the epicentre underground, and calls Nepal's Everest avalanche a primary effect — until Plate, Biome, Gauge, and Ms Das unpack seismic waves, logarithmic scales, the 2015 Gorkha quake, and the 3 Ps — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "yTUHyE-SVSU"
   },
   "volcanoes-living-with-risk": {
     "href": "/lessons/sitcom-volcanoes-living-with-risk.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Lava-Proof Villa",
     "dek": "Ryan pitches a flat-roofed villa in a steep volcanic valley, swaps shield and composite cones, and insists only lava kills — until Plate, Biome, Gauge, and Ms Das unpack viscosity, pyroclastic flows, lahars, why 800 million live near volcanoes, and the 3 Ps of prediction and preparation — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "GPeVJzb8rO8"
   },
   "tsunamis-japan-2011": {
     "href": "/lessons/sitcom-tsunamis-japan-2011.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The 40-Metre Tidal Wave",
     "dek": "Ryan brings a surfboard to Room G3, calls tsunamis giant tidal waves, blames skyscraper collapse in Japan 2011, and insists Nepal 2015 suffered less damage — until Plate, Biome, Gauge, and Ms Das unpack coastal shoaling, Tōhoku's impacts and responses, and the HIC vs LIC paradox — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "cXkAMiNAYEU"
   },
   "climate-change-science-impacts": {
     "href": "/lessons/sitcom-climate-change-science-impacts.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Ozone Hole Heater",
     "dek": "Ryan blames the ozone hole for global warming, claims a rainy morning paused climate change, and drops an ice cube in water to explain sea-level rise — until Biome, Plate, Gauge, and Ms Das unpack greenhouse physics, natural vs human causes, 800,000-year ice cores, positive feedback loops, and climate injustice — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "X8fc2cWtZ_4"
   },
   "solving-climate-crisis": {
     "href": "/lessons/sitcom-solving-climate-crisis.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Mop-Only Climate Plan",
     "dek": "Ryan labels sea walls as mitigation, plans giant hydro dams in Singapore, and claims the Paris Agreement fines cheaters — until Biome, Plate, Gauge, and Ms Das unpack mitigation, layered adaptation, COP diplomacy, Singapore's Green Plan 2030, and systemic versus individual action — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "zAEP2qvByUE"
   },
   "consumption-food-water": {
     "href": "/lessons/sitcom-consumption-food-water.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Four-Earth Lunchbox",
     "dek": "Ryan boasts his local beef lunchbox and plastic recycling bin make him one-Earth sustainable, insists deserts alone suffer water scarcity, and claims rainy Singapore has zero water stress — until Biome, Plate, Gauge, and Ms Das unpack ecological footprints, circular economies, food miles, Singapore's agri-tech targets, virtual water, and the Four National Taps — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "ocd9Gt1mJVQ"
   },
   "fast-fashion-interconnections": {
     "href": "/lessons/sitcom-fast-fashion-interconnections.html",
@@ -73,6 +81,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The $15 World Tour",
     "dek": "Ryan parades a $15 mall T-shirt claiming polyester fixes fashion's footprint, charity bins erase waste, doubling 50 shirts to 100 is a 50% rise, and choropleth maps show every town's exact score — until Biome, Plate, Gauge, and Ms Das trace TNC supply chains, the Aral Sea, Rana Plaza, slow fashion, thematic maps, TEA graphs, numeracy, and PEEL evaluation — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "9ecQj_2rYxA"
   }
 };
